@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Radar · Mon 30 Nov 2026</title><link rel="alternate" type="application/rss+xml" title="AI Engineering Radar" href="feed.xml"><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--link:#1f5fbf;--rule:#e4e2dc}
+@media (prefers-color-scheme: dark){:root{--bg:#141416;--fg:#ececef;--muted:#a1a1a8;--link:#8ab4ff;--rule:#2c2c31}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
+a{color:var(--link)}h1{font-size:1.6rem;line-height:1.25;margin:.2rem 0 1rem}
+h2,h3{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--rule)}
+li{margin:0 0 1rem}ul{padding-left:1.2rem}nav,footer,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem}
+code{font-size:.85em;word-break:break-word}
+</style></head><body><main>
+<nav><a href="index.html">All days</a> <a href="2026-11-29.html">← 2026-11-29</a></nav>
+<h1>AI Engineering Radar · Mon 30 Nov 2026</h1>
+<p class="muted">8 links worth a look</p>
+<h2>Tools &amp; repos</h2>
+<ul>
+<li><strong><a href="https://www.producthunt.com/products/rystic" rel="noopener">Rystic</a></strong> — Product Hunt AI
+  Rystic provides realistic API simulators for testing agents.
+  <em>Why it matters:</em> Teams can test agent behavior against realistic API responses before production, reducing integration surprises and validating error handling.</li>
+</ul>
+<h2>Agentic coding &amp; workflows</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.35635" rel="noopener">GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects</a></strong> — arXiv cs.SE
+  GUITAR-Bench benchmarks GUI agents for traversal testing with synthesized defects, addressing verification beyond code-level tests.
+  <em>Why it matters:</em> Teams building or testing visual agents need eval frameworks that catch GUI-level defects; provides methodology for measuring GUI agent reliability.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.35800" rel="noopener">Specializing LLM Agents for Natural Language GUI Test Execution</a></strong> — arXiv cs.SE
+  Five-agent framework decomposes GUI test execution into specialized agents, assigning LLMs based on measured capability differences for lower cost and better performance.
+  <em>Why it matters:</em> Teams can optimize agent cost and reliability by decomposing tasks into specialized agents and matching models to capabilities, with per-agent performance measurement.</p>
+</li>
+</ul>
+<h2>Practices &amp; patterns</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.36449" rel="noopener">Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development</a></strong> — arXiv cs.SE
+  Mixed-methods study of Bangladeshi developers using AI-assisted code generation found that responsibility moved to new bottlenecks: planning, delegation boundaries, token cost management, and verification, rather than being eliminated.
+  <em>Why it matters:</em> Essential reading on where real effort goes in AI-assisted development. Teams should expect verification, planning, and cost management to absorb effort removed from code writing—plan your workflows and team skills accordingly.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.36322" rel="noopener">Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks</a></strong> — arXiv cs.SE
+  Paper proposes compiling repeated agent traces into typed workflows, cutting cost and latency for recurring digital tasks by moving from full agent runs to structured execution.
+  <em>Why it matters:</em> Teams can identify and optimize repetitive agent workflows by compiling traces into cheaper, faster procedures; practical for recurring operations like rescheduling or updates.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-agent-data-reliability/" rel="noopener">Why giving AI agents more data can actually make them less reliable</a></strong> — The New Stack
+  The New Stack article argues that giving agents access to all data can reduce reliability, challenging the assumption that more context always helps.
+  <em>Why it matters:</em> Teams should evaluate context pruning and selective data exposure as reliability practices for agents, not automatically load everything available.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/attribute-aws-ai-spend/" rel="noopener">Three AI agents share one IAM role. Which one ran up the bill?</a></strong> — The New Stack
+  AWS Bedrock now supports charging inference to specific IAM roles, allowing Cost Explorer to track which agent ran up the bill.
+  <em>Why it matters:</em> Teams can now track AI agent costs by role, making it easier to monitor and optimize per-agent spending in production systems.</p>
+</li>
+<li>
+<p><strong><a href="https://leaddev.com/management/ai-agents-have-production-access-but-no-manager?utm_source=leaddev&amp;utm_medium=RSS" rel="noopener">AI agents have production access but no manager</a></strong> — LeadDev
+  LeadDev article suggesting to treat AI agents with production access like new hires.
+  <em>Why it matters:</em> Frames governance and oversight strategy for agentic systems in production, though article text is missing.</p>
+</li>
+</ul>
+<footer>Summaries are AI-assisted; every link goes to the original. <a href="feed.xml">RSS feed</a></footer>
+</main></body></html>
