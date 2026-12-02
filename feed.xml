@@ -2,7 +2,94 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Mon 30 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-30.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-30.html</guid><pubDate>Mon, 30 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Wed 02 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-02.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-02.html</guid><pubDate>Wed, 02 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/1/ty/" rel="noopener"&gt;ty 1.0&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Astral's ty type checker reaches 1.0 and production recommendation. It is now the default at OpenAI, providing 24x speedup and 73% peak memory reduction on internal use.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams using Python can adopt ty as a faster, production-ready type checker; measured gains at scale (OpenAI millions of lines) show practical speedup for CI/CD.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/sherwinvishesh/clara" rel="noopener"&gt;sherwinvishesh/clara&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 682
+  sherwinvishesh/clara is project management for teams working with coding agents, where the board is Markdown stored in the repo and accessed via CLI, web UI, and agent MCP endpoints.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams coordinating human and agent work can store workflow state in repo Markdown and let agents read it via MCP, reducing friction between agent actions and team visibility.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/mocasus/unprompted" rel="noopener"&gt;mocasus/unprompted&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 517
+  mocasus/unprompted is an art-directed web design engine and anti-slop filter for AI coding agents, with WCAG archetypes, Tailwind v4 and shadcn exporters, a 25-rule CLI gate, and an MCP server.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams using coding agents to generate UI can adopt the CLI gate and auto-fixer to enforce design and accessibility rules; MCP integration enables agents to learn from guardrails.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/itsthecsguy/ratchet" rel="noopener"&gt;itsthecsguy/ratchet&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 361
+  itsthecsguy/ratchet typehecks agent skills by converting CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams can codify skill constraints as rules and enforce them deterministically, reducing agent drift and catching violations early instead of discovering them in generated code.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.01448" rel="noopener"&gt;Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost, Autonomy, and What the Instrumentation Missed&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  Five-month production measurement of autonomous issue-to-merge pipeline cost: $961.24 per API key plus $256.80 for earlier period. Reports actual costs against live application, not benchmark tasks.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams planning agentic engineering need real production cost data, not benchmarks. This shows actual spend to run autonomous pipelines on real code with reviewers and users.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" rel="noopener"&gt;Lenny's Podcast: Coding is solved—now what do we do?&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Simon Willison discusses on Lenny Rachitsky's podcast how software engineering has changed in the past year with coding agent adoption, emphasizing skills around understanding what is possible to build and design tradeoffs.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Working perspective on how team roles shift when agents handle routine coding; discusses judgment and architecture skills that remain human-led and cannot be automated.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.01434" rel="noopener"&gt;Software Engineering After Human Comprehension? Review the Checks Instead of Code&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  Paper argues that reviewing agent-written code is unscalable and proposes acceptance based on independently established verification criteria rather than manual code inspection.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Reframes code review bottleneck: instead of humans reading code, automate verification checks that must pass independently of the diff.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://newsletter.getdx.com/p/we-figured-out-how-to-measure-agent" rel="noopener"&gt;We figured out how to measure agent effectiveness&lt;/a&gt;&lt;/strong&gt; — DX newsletter
+  A DX newsletter piece presents a new method to measure the quality of context that AI agents work with and quantify friction caused by poor context.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams need metrics to evaluate whether context engineering improves agent performance; this addresses a gap in evals for agent workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" rel="noopener"&gt;More agents, fewer blind spots: Inside GitHub Copilot code review&lt;/a&gt;&lt;/strong&gt; — GitHub Blog
+  GitHub published how Copilot code review combines independent AI reviewers to find more bugs with less noise.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams can learn how multiple independent agent perspectives reduce false positives in automated review; a concrete pattern for improving code review reliability.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/" rel="noopener"&gt;How can you trust your code when you didn’t write it?&lt;/a&gt;&lt;/strong&gt; — Stack Overflow blog
+  Stack Overflow recorded a panel discussion with engineers from Momentic, Qodo, and Zerops about building software factories to verify AI-generated code, fighting code decay with AI, and whether models can develop intuition.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Practical frameworks for teams deploying coding agents: verification strategies, automated bug detection, and when to trust AI output without manual review.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Research&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.01019" rel="noopener"&gt;FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  FineCR is a benchmark that evaluates LLMs on both writing code review comments and resolving them, using 500 real comments from Python repositories.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams can measure LLM performance on actual code review workflows; reveals whether models succeed at both critique and remediation.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.01110" rel="noopener"&gt;Codit-Bench - Can Large Language Models Find Bugs in Code Auditing?&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  Codit-Bench evaluates LLM ability to find unknown bugs through code auditing using real GitHub issues converted into tasks with hidden ground truth.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Tests whether models can audit code without execution; practical measure of code review capability before shipping.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Industry &amp;amp; adoption&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/" rel="noopener"&gt;Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation&lt;/a&gt;&lt;/strong&gt; — Stack Overflow blog
+  Stack Overflow interviews Docusign's CTO on measuring AI impact with rigorous ROI thinking, why PR count metrics fail with AI coding, and designing platforms for deprecation rather than permanence.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Practical advice on metrics that matter: how to cut through AI hype with 'so what?' questions, and architectural thinking for teams expecting AI tools to evolve and be replaced.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation" rel="noopener"&gt;Inside Ramp's AI Transformation&lt;/a&gt;&lt;/strong&gt; — Pragmatic Engineer
+  Pragmatic Engineer examines seven key decisions that helped Ramp become AI-native in two years, presented as a potential blueprint for AI adoption.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Detailed case study of how one company integrated AI into engineering practices; engineering leaders can benchmark their own adoption against these decisions.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/engineers-become-process-engineers/" rel="noopener"&gt;AI agents write code faster than humans ever could. So why does it still take so long to ship?&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  New Stack explores why AI agents write code faster than humans but shipping still takes time, noting that software industry processes assumed human coding was the scarce resource.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Identifies a workflow gap: code generation speed is no longer the bottleneck; teams need to rethink deployment, review, and integration processes built around slower human coding.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Mon 30 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-30.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-30.html</guid><pubDate>Mon, 30 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://www.producthunt.com/products/rystic" rel="noopener"&gt;Rystic&lt;/a&gt;&lt;/strong&gt; — Product Hunt AI
   Rystic provides realistic API simulators for testing agents.
@@ -1969,73 +2056,4 @@ list I keep for that.
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://registerspill.thorstenball.com/p/joy-and-curiosity-104" rel="noopener"&gt;Joy &amp;amp; Curiosity #104&lt;/a&gt;&lt;/strong&gt; — Thorsten Ball
   Interesting &amp;amp; joyful things from the previous week&lt;/p&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sat 31 Oct 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-10-31.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-10-31.html</guid><pubDate>Sat, 31 Oct 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Oct/30/nesformer/" rel="noopener"&gt;dbreunig/nesformer&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  dbreunig/nesformer Inspired by qwenputer by Divyansh Agrawal, Drew Breunig baked a working emulator for a Nintendo Entertainment System 6502 CPU into the weights of Qwen3.5-4B. You can now play NES ROMs such as Super Mario…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2610.39302" rel="noopener"&gt;Proving and Improving the Platonic Representation Hypothesis with JEPAs&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 55 upvotes
-  Whether models trained on different modalities converge to the same representation of the world is central to AI. The Platonic Representation Hypothesis (PRH) conjectures that they do as they scale, but without a proof it…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2610.39301" rel="noopener"&gt;Youtu-Parsing-Omni: One Encoder, One Schema, All Modalities&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 136 upvotes
-  We present Youtu-Parsing-Omni, an omni-modal parser that converts documents, images, audio, and video into structured records grounded in space and time, providing a perception layer for agents that read, locate, and cite evidence across modalities.…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2610.40647" rel="noopener"&gt;Read, Allocate, Route: Role-Coupled Tokenization for Pixel-Space Generative Transformers&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 36 upvotes
-  Pixel-space generative Transformers typically use one token per image patch, so capturing finer detail requires more tokens and makes global attention increasingly expensive. We observe that finer detail does not necessarily require more global communication…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/boardshogunfluctuate/Capri-AI" rel="noopener"&gt;boardshogunfluctuate/Capri-AI&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 286
-  ⚡ Tell your PC what to do. Capri is a cyberpunk AI agent that works with your files, projects and code through Claude Code, Codex or Antigravity. Windows installer, no terminal. Fan-made, not affiliated with…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/jmanico/grim-prompter" rel="noopener"&gt;jmanico/grim-prompter&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 283
-  Threat modeling for AI coding agents: point Claude Code, Codex or any agent at your repo and get an evidence-traced threat model. 36 architectures, 29 methods, MIT. · topics: ai-agents, appsec, claude-code, codex, linddun, llm&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/Pluviobyte/douyin-comments" rel="noopener"&gt;Pluviobyte/douyin-comments&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 284
-  抓取抖音单条视频完整评论区（一级 + 楼中楼）的 Agent Skill：在已登录的 Chrome 里照抄页面真实请求，签名交给页面 SDK · JavaScript · topics: agent-skill, claude-code, comments-scraper, douyin&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/yjid/kensaku" rel="noopener"&gt;yjid/kensaku&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 334
-  Search inside documents, code, and even screenshots - instantly and locally. A free, open-source file launcher with OCR, semantic search, and MCP agent access. · Rust · topics: ai-agents, desktop, desktop-search, file-search, full-text-search, launcher&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/" rel="noopener"&gt;Sleep framework: A new way for LLMs to retain knowledge in continual learning&lt;/a&gt;&lt;/strong&gt; — Hacker News · 231 points · 33 comments · &lt;a href="https://news.ycombinator.com/item?id=50272479" rel="noopener"&gt;discussion&lt;/a&gt;
-  https://arxiv.org/pdf/2606.03979&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://phorion.io/blog/offical-claude-code-vsx-compromise/" rel="noopener"&gt;Backdoor in Claude Code for VS Code extension on the Cursor Marketplace&lt;/a&gt;&lt;/strong&gt; — Hacker News · 908 points · 533 comments · &lt;a href="https://news.ycombinator.com/item?id=50300683" rel="noopener"&gt;discussion&lt;/a&gt;
-  https://cursor.com/blog/claude-code-extension-security-notic...&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2" rel="noopener"&gt;Claude Code VS Code extension with backdoor released on Cursor marketplace&lt;/a&gt;&lt;/strong&gt; — Hacker News · 399 points · 1 comments · &lt;a href="https://news.ycombinator.com/item?id=50301983" rel="noopener"&gt;discussion&lt;/a&gt;
-  Claude Code VS Code extension with backdoor released on Cursor marketplace&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://cyberplace.social/@GossiTheDog/117528831681803563" rel="noopener"&gt;Backdoors in official Claude Code extensions&lt;/a&gt;&lt;/strong&gt; — Hacker News · 655 points · 17 comments · &lt;a href="https://news.ycombinator.com/item?id=50302334" rel="noopener"&gt;discussion&lt;/a&gt;
-  Backdoors in official Claude Code extensions&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://newsletter.getdx.com/p/robloxs-approach-to-tripling-ai-code" rel="noopener"&gt;Roblox’s approach to tripling AI code review acceptance rates&lt;/a&gt;&lt;/strong&gt; — DX newsletter
-  Andrew Swerdlow shares how Roblox is building trust in AI agents to autonomously review, test, and deploy code and what that means for engineers.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/10/doordash-ai-grocery-reorder/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;DoorDash Cuts Grocery Reorder Latency from 16 to 2 Seconds with AI Agents&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
-  DoorDash reduced grocery reorder latency from 16 to 2 seconds by precomputing recurring purchase needs using batch LLM inference and deterministic validation. Live catalog resolution keeps product selections current, while an editable shopping interface avoids…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.316" rel="noopener"&gt;v2.1.316&lt;/a&gt;&lt;/strong&gt; — Claude Code releases
-  What's changed Added CLAUDE_CODE_DISABLE_ULTRATHINK , which turns the ultrathink keyword off Added pooled group budgets to the Claude apps gateway: one monthly budget that a group's members share, on top of each member's own limit…&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>

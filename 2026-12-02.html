@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Radar · Wed 02 Dec 2026</title><link rel="alternate" type="application/rss+xml" title="AI Engineering Radar" href="feed.xml"><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--link:#1f5fbf;--rule:#e4e2dc}
+@media (prefers-color-scheme: dark){:root{--bg:#141416;--fg:#ececef;--muted:#a1a1a8;--link:#8ab4ff;--rule:#2c2c31}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
+a{color:var(--link)}h1{font-size:1.6rem;line-height:1.25;margin:.2rem 0 1rem}
+h2,h3{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--rule)}
+li{margin:0 0 1rem}ul{padding-left:1.2rem}nav,footer,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem}
+code{font-size:.85em;word-break:break-word}
+</style></head><body><main>
+<nav><a href="index.html">All days</a> <a href="2026-11-30.html">← 2026-11-30</a></nav>
+<h1>AI Engineering Radar · Wed 02 Dec 2026</h1>
+<p class="muted">15 links worth a look</p>
+<h2>Tools &amp; repos</h2>
+<ul>
+<li>
+<p><strong><a href="https://simonwillison.net/2026/Dec/1/ty/" rel="noopener">ty 1.0</a></strong> — Simon Willison
+  Astral's ty type checker reaches 1.0 and production recommendation. It is now the default at OpenAI, providing 24x speedup and 73% peak memory reduction on internal use.
+  <em>Why it matters:</em> Teams using Python can adopt ty as a faster, production-ready type checker; measured gains at scale (OpenAI millions of lines) show practical speedup for CI/CD.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/sherwinvishesh/clara" rel="noopener">sherwinvishesh/clara</a></strong> — GitHub new repos · ★ 682
+  sherwinvishesh/clara is project management for teams working with coding agents, where the board is Markdown stored in the repo and accessed via CLI, web UI, and agent MCP endpoints.
+  <em>Why it matters:</em> Teams coordinating human and agent work can store workflow state in repo Markdown and let agents read it via MCP, reducing friction between agent actions and team visibility.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/mocasus/unprompted" rel="noopener">mocasus/unprompted</a></strong> — GitHub new repos · ★ 517
+  mocasus/unprompted is an art-directed web design engine and anti-slop filter for AI coding agents, with WCAG archetypes, Tailwind v4 and shadcn exporters, a 25-rule CLI gate, and an MCP server.
+  <em>Why it matters:</em> Teams using coding agents to generate UI can adopt the CLI gate and auto-fixer to enforce design and accessibility rules; MCP integration enables agents to learn from guardrails.</p>
+</li>
+</ul>
+<h2>Agentic coding &amp; workflows</h2>
+<ul>
+<li><strong><a href="https://github.com/itsthecsguy/ratchet" rel="noopener">itsthecsguy/ratchet</a></strong> — GitHub new repos · ★ 361
+  itsthecsguy/ratchet typehecks agent skills by converting CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
+  <em>Why it matters:</em> Teams can codify skill constraints as rules and enforce them deterministically, reducing agent drift and catching violations early instead of discovering them in generated code.</li>
+</ul>
+<h2>Practices &amp; patterns</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.01448" rel="noopener">Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost, Autonomy, and What the Instrumentation Missed</a></strong> — arXiv cs.SE
+  Five-month production measurement of autonomous issue-to-merge pipeline cost: $961.24 per API key plus $256.80 for earlier period. Reports actual costs against live application, not benchmark tasks.
+  <em>Why it matters:</em> Teams planning agentic engineering need real production cost data, not benchmarks. This shows actual spend to run autonomous pipelines on real code with reviewers and users.</p>
+</li>
+<li>
+<p><strong><a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" rel="noopener">Lenny's Podcast: Coding is solved—now what do we do?</a></strong> — Simon Willison
+  Simon Willison discusses on Lenny Rachitsky's podcast how software engineering has changed in the past year with coding agent adoption, emphasizing skills around understanding what is possible to build and design tradeoffs.
+  <em>Why it matters:</em> Working perspective on how team roles shift when agents handle routine coding; discusses judgment and architecture skills that remain human-led and cannot be automated.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.01434" rel="noopener">Software Engineering After Human Comprehension? Review the Checks Instead of Code</a></strong> — arXiv cs.SE
+  Paper argues that reviewing agent-written code is unscalable and proposes acceptance based on independently established verification criteria rather than manual code inspection.
+  <em>Why it matters:</em> Reframes code review bottleneck: instead of humans reading code, automate verification checks that must pass independently of the diff.</p>
+</li>
+<li>
+<p><strong><a href="https://newsletter.getdx.com/p/we-figured-out-how-to-measure-agent" rel="noopener">We figured out how to measure agent effectiveness</a></strong> — DX newsletter
+  A DX newsletter piece presents a new method to measure the quality of context that AI agents work with and quantify friction caused by poor context.
+  <em>Why it matters:</em> Teams need metrics to evaluate whether context engineering improves agent performance; this addresses a gap in evals for agent workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" rel="noopener">More agents, fewer blind spots: Inside GitHub Copilot code review</a></strong> — GitHub Blog
+  GitHub published how Copilot code review combines independent AI reviewers to find more bugs with less noise.
+  <em>Why it matters:</em> Teams can learn how multiple independent agent perspectives reduce false positives in automated review; a concrete pattern for improving code review reliability.</p>
+</li>
+<li>
+<p><strong><a href="https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/" rel="noopener">How can you trust your code when you didn’t write it?</a></strong> — Stack Overflow blog
+  Stack Overflow recorded a panel discussion with engineers from Momentic, Qodo, and Zerops about building software factories to verify AI-generated code, fighting code decay with AI, and whether models can develop intuition.
+  <em>Why it matters:</em> Practical frameworks for teams deploying coding agents: verification strategies, automated bug detection, and when to trust AI output without manual review.</p>
+</li>
+</ul>
+<h2>Research</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.01019" rel="noopener">FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution</a></strong> — arXiv cs.SE
+  FineCR is a benchmark that evaluates LLMs on both writing code review comments and resolving them, using 500 real comments from Python repositories.
+  <em>Why it matters:</em> Teams can measure LLM performance on actual code review workflows; reveals whether models succeed at both critique and remediation.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.01110" rel="noopener">Codit-Bench - Can Large Language Models Find Bugs in Code Auditing?</a></strong> — arXiv cs.SE
+  Codit-Bench evaluates LLM ability to find unknown bugs through code auditing using real GitHub issues converted into tasks with hidden ground truth.
+  <em>Why it matters:</em> Tests whether models can audit code without execution; practical measure of code review capability before shipping.</p>
+</li>
+</ul>
+<h2>Industry &amp; adoption</h2>
+<ul>
+<li>
+<p><strong><a href="https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/" rel="noopener">Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation</a></strong> — Stack Overflow blog
+  Stack Overflow interviews Docusign's CTO on measuring AI impact with rigorous ROI thinking, why PR count metrics fail with AI coding, and designing platforms for deprecation rather than permanence.
+  <em>Why it matters:</em> Practical advice on metrics that matter: how to cut through AI hype with 'so what?' questions, and architectural thinking for teams expecting AI tools to evolve and be replaced.</p>
+</li>
+<li>
+<p><strong><a href="https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation" rel="noopener">Inside Ramp's AI Transformation</a></strong> — Pragmatic Engineer
+  Pragmatic Engineer examines seven key decisions that helped Ramp become AI-native in two years, presented as a potential blueprint for AI adoption.
+  <em>Why it matters:</em> Detailed case study of how one company integrated AI into engineering practices; engineering leaders can benchmark their own adoption against these decisions.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/engineers-become-process-engineers/" rel="noopener">AI agents write code faster than humans ever could. So why does it still take so long to ship?</a></strong> — The New Stack
+  New Stack explores why AI agents write code faster than humans but shipping still takes time, noting that software industry processes assumed human coding was the scarce resource.
+  <em>Why it matters:</em> Identifies a workflow gap: code generation speed is no longer the bottleneck; teams need to rethink deployment, review, and integration processes built around slower human coding.</p>
+</li>
+</ul>
+<footer>Summaries are AI-assisted; every link goes to the original. <a href="feed.xml">RSS feed</a></footer>
+</main></body></html>
