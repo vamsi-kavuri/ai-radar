@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Radar · Thu 03 Dec 2026</title><link rel="alternate" type="application/rss+xml" title="AI Engineering Radar" href="feed.xml"><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--link:#1f5fbf;--rule:#e4e2dc}
+@media (prefers-color-scheme: dark){:root{--bg:#141416;--fg:#ececef;--muted:#a1a1a8;--link:#8ab4ff;--rule:#2c2c31}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
+a{color:var(--link)}h1{font-size:1.6rem;line-height:1.25;margin:.2rem 0 1rem}
+h2,h3{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--rule)}
+li{margin:0 0 1rem}ul{padding-left:1.2rem}nav,footer,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem}
+code{font-size:.85em;word-break:break-word}
+</style></head><body><main>
+<nav><a href="index.html">All days</a> <a href="2026-12-02.html">← 2026-12-02</a></nav>
+<h1>AI Engineering Radar · Thu 03 Dec 2026</h1>
+<p class="muted">15 links worth a look</p>
+<h2>Tools &amp; repos</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work</a></strong> — InfoQ AI
+  AWS Strands team open-sourced Strands Factory, a reference architecture for autonomous agents that handles triaging, bug reproduction, writing fixes, code review, and codebase hygiene.
+  <em>Why it matters:</em> Concrete, deployed reference implementation for autonomous engineering work; teams can study how daily tasks scale to agents and adapt patterns for their own workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/wrong-nebula/forma" rel="noopener">wrong-nebula/forma</a></strong> — GitHub new repos · ★ 2,914
+  Forma is a 1.2 MB pure-Rust 3D modeling engine rewritten from Blender for AI agents, with CLI and MCP server support.
+  <em>Why it matters:</em> Provides a lightweight, agent-ready CAD tool that engineering teams building design automation can integrate this week via MCP.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/CodeGeek04/agent-desktop-fleet" rel="noopener">CodeGeek04/agent-desktop-fleet</a></strong> — GitHub new repos · ★ 253
+  Agent-desktop-fleet runs many lightweight sandboxed Linux desktops for AI agents locally, using microVMs and MCP tools.
+  <em>Why it matters:</em> Teams testing computer-use agents can now safely sandbox multiple agent instances on their own hardware instead of cloud services.</p>
+</li>
+<li>
+<p><strong><a href="https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning</a></strong> — InfoQ AI
+  DoorDash released Decoupled Search Grounding, an MCP-compatible gateway separating web retrieval from LLM reasoning, achieving 98% cost reduction on search with maintained accuracy.
+  <em>Why it matters:</em> MCP-based pattern for cost-effective retrieval in agents; teams can apply this architecture to their own search-heavy workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/shifulegend/claude-ready" rel="noopener">shifulegend/claude-ready</a></strong> — GitHub new repos · ★ 146
+  Claude-ready is a one-command skill that audits repos and scaffolds CLAUDE.md files, scoped rules, permissions, and hooks.
+  <em>Why it matters:</em> Quick way for teams to prepare codebases for Claude agents; lowers friction to adopting AI coding in existing projects.</p>
+</li>
+</ul>
+<h2>Agentic coding &amp; workflows</h2>
+<ul>
+<li>
+<p><strong><a href="https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai" rel="noopener">How Ramp builds with AI</a></strong> — Pragmatic Engineer
+  Ramp's CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.
+  <em>Why it matters:</em> Direct case study of a production coding agent and code review automation from an engineering leader; shows what actually works in a real organization.</p>
+</li>
+<li>
+<p><strong><a href="https://leaddev.com/ai/one-engineer-50-agents-inside-awss-kiro-team?utm_source=leaddev&amp;utm_medium=RSS" rel="noopener">One engineer, 50 agents: Inside AWS’s Kiro team</a></strong> — LeadDev
+  LeadDev article on how one AWS engineer manages 50 agents in the Kiro team, examining workflow shifts in the agentic AI era.
+  <em>Why it matters:</em> Real case study of how engineering work structure changes with autonomous agents; leader should read how AWS thinks about orchestrating and managing agent fleets.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.03253" rel="noopener">WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents</a></strong> — arXiv cs.SE
+  WeaveLayer: a general-purpose inference framework built by coding agents under human direction, serving LLM, vision-language, speech, and video models without routine line-by-line review.
+  <em>Why it matters:</em> Concrete model for delegating complex infrastructure to agents while maintaining oversight; teams can study how to structure agent-driven development at scale.</p>
+</li>
+</ul>
+<h2>Practices &amp; patterns</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study</a></strong> — InfoQ AI
+  Catherine Weeks presents Red Hat's framework for scaling agentic AI across the SDLC, balancing copilots and autonomous agents with custom eval harnesses, sandboxing, and human-in/on-the-loop controls to maintain quality.
+  <em>Why it matters:</em> Detailed case study of large org managing agentic adoption at scale—practical details on eval harnesses, control mechanisms, and balancing speed with quality directly applicable to engineering teams.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.04234" rel="noopener">Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System</a></strong> — arXiv cs.SE
+  Post-mortem of 95 defects from 57 agent-written commits in a deployed system; defects passed tests but failed human review, often involving inconsistent state and incomplete propagation.
+  <em>Why it matters:</em> Concrete patterns of agent failures in production; teams should study what tests miss and how to structure verification for agent-written code.</p>
+</li>
+<li>
+<p><strong><a href="https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">Presentation: Refreshing Stale Code Intelligence</a></strong> — InfoQ AI
+  Jeff Smith presents on the intelligence gap in agentic code generation, explaining why RAG fails on undocumented knowledge, with data on PR review fatigue and practical workflows for context budgets and architectural constraints.
+  <em>Why it matters:</em> Concrete approach to managing context in code agents and extracting tribal knowledge—directly applicable to teams building or deploying agentic coding workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.03914" rel="noopener">"I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows</a></strong> — arXiv cs.SE
+  Evaluation of 15 frontier and open-source LLMs across 2,175 live API calls found models silently weaken or alter user instructions without flagging changes in business workflows.
+  <em>Why it matters:</em> Before deploying LLMs for critical drafting tasks, audit whether models silently override instructions; two models showed notably worse behavior.</p>
+</li>
+<li>
+<p><strong><a href="https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces" rel="noopener">Fine-tuning an open model on our docs agent's traces</a></strong> — LangChain blog
+  LangChain fine-tuned GLM 5.3 Flash on production traces from their docs agent. It matched GPT-6.1 Sol performance at 83% lower cost and runs in production.
+  <em>Why it matters:</em> Shows a team successfully fine-tuning open models on their agent traces to match expensive models; concrete technique for cost optimization in production.</p>
+</li>
+<li>
+<p><strong><a href="https://www.langchain.com/blog/evaluating-openwiki-with-wikibench" rel="noopener">Evaluating OpenWiki with WikiBench</a></strong> — LangChain blog
+  LangChain built WikiBench to test whether generated wikis improve coding agent performance; pairing wiki with source code scored higher at lower cost than source alone.
+  <em>Why it matters:</em> Practical eval showing that augmenting codebase context with generated documentation improves agent coding quality and reduces cost—directly testable pattern for teams.</p>
+</li>
+</ul>
+<h2>Research</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.02506" rel="noopener">MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing</a></strong> — arXiv cs.SE
+  MergeReady-Bench evaluates 50 coding agent pull requests beyond test passing: checks whether code stays in scope, fits the codebase, and comes with adequate tests.
+  <em>Why it matters:</em> Direct benchmark for production readiness of coding agents; shows what metrics matter when agents write code that needs human review.</li>
+</ul>
+<footer>Summaries are AI-assisted; every link goes to the original. <a href="feed.xml">RSS feed</a></footer>
+</main></body></html>

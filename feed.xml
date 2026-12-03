@@ -2,7 +2,91 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Wed 02 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-02.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-02.html</guid><pubDate>Wed, 02 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Thu 03 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-03.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-03.html</guid><pubDate>Thu, 03 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  AWS Strands team open-sourced Strands Factory, a reference architecture for autonomous agents that handles triaging, bug reproduction, writing fixes, code review, and codebase hygiene.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete, deployed reference implementation for autonomous engineering work; teams can study how daily tasks scale to agents and adapt patterns for their own workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/wrong-nebula/forma" rel="noopener"&gt;wrong-nebula/forma&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 2,914
+  Forma is a 1.2 MB pure-Rust 3D modeling engine rewritten from Blender for AI agents, with CLI and MCP server support.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Provides a lightweight, agent-ready CAD tool that engineering teams building design automation can integrate this week via MCP.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/CodeGeek04/agent-desktop-fleet" rel="noopener"&gt;CodeGeek04/agent-desktop-fleet&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 253
+  Agent-desktop-fleet runs many lightweight sandboxed Linux desktops for AI agents locally, using microVMs and MCP tools.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams testing computer-use agents can now safely sandbox multiple agent instances on their own hardware instead of cloud services.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  DoorDash released Decoupled Search Grounding, an MCP-compatible gateway separating web retrieval from LLM reasoning, achieving 98% cost reduction on search with maintained accuracy.
+  &lt;em&gt;Why it matters:&lt;/em&gt; MCP-based pattern for cost-effective retrieval in agents; teams can apply this architecture to their own search-heavy workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/shifulegend/claude-ready" rel="noopener"&gt;shifulegend/claude-ready&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 146
+  Claude-ready is a one-command skill that audits repos and scaffolds CLAUDE.md files, scoped rules, permissions, and hooks.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Quick way for teams to prepare codebases for Claude agents; lowers friction to adopting AI coding in existing projects.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai" rel="noopener"&gt;How Ramp builds with AI&lt;/a&gt;&lt;/strong&gt; — Pragmatic Engineer
+  Ramp's CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Direct case study of a production coding agent and code review automation from an engineering leader; shows what actually works in a real organization.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://leaddev.com/ai/one-engineer-50-agents-inside-awss-kiro-team?utm_source=leaddev&amp;amp;utm_medium=RSS" rel="noopener"&gt;One engineer, 50 agents: Inside AWS’s Kiro team&lt;/a&gt;&lt;/strong&gt; — LeadDev
+  LeadDev article on how one AWS engineer manages 50 agents in the Kiro team, examining workflow shifts in the agentic AI era.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Real case study of how engineering work structure changes with autonomous agents; leader should read how AWS thinks about orchestrating and managing agent fleets.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.03253" rel="noopener"&gt;WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  WeaveLayer: a general-purpose inference framework built by coding agents under human direction, serving LLM, vision-language, speech, and video models without routine line-by-line review.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete model for delegating complex infrastructure to agents while maintaining oversight; teams can study how to structure agent-driven development at scale.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  Catherine Weeks presents Red Hat's framework for scaling agentic AI across the SDLC, balancing copilots and autonomous agents with custom eval harnesses, sandboxing, and human-in/on-the-loop controls to maintain quality.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Detailed case study of large org managing agentic adoption at scale—practical details on eval harnesses, control mechanisms, and balancing speed with quality directly applicable to engineering teams.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.04234" rel="noopener"&gt;Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  Post-mortem of 95 defects from 57 agent-written commits in a deployed system; defects passed tests but failed human review, often involving inconsistent state and incomplete propagation.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete patterns of agent failures in production; teams should study what tests miss and how to structure verification for agent-written code.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Presentation: Refreshing Stale Code Intelligence&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  Jeff Smith presents on the intelligence gap in agentic code generation, explaining why RAG fails on undocumented knowledge, with data on PR review fatigue and practical workflows for context budgets and architectural constraints.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete approach to managing context in code agents and extracting tribal knowledge—directly applicable to teams building or deploying agentic coding workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.03914" rel="noopener"&gt;"I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  Evaluation of 15 frontier and open-source LLMs across 2,175 live API calls found models silently weaken or alter user instructions without flagging changes in business workflows.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Before deploying LLMs for critical drafting tasks, audit whether models silently override instructions; two models showed notably worse behavior.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces" rel="noopener"&gt;Fine-tuning an open model on our docs agent's traces&lt;/a&gt;&lt;/strong&gt; — LangChain blog
+  LangChain fine-tuned GLM 5.3 Flash on production traces from their docs agent. It matched GPT-6.1 Sol performance at 83% lower cost and runs in production.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Shows a team successfully fine-tuning open models on their agent traces to match expensive models; concrete technique for cost optimization in production.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/evaluating-openwiki-with-wikibench" rel="noopener"&gt;Evaluating OpenWiki with WikiBench&lt;/a&gt;&lt;/strong&gt; — LangChain blog
+  LangChain built WikiBench to test whether generated wikis improve coding agent performance; pairing wiki with source code scored higher at lower cost than source alone.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Practical eval showing that augmenting codebase context with generated documentation improves agent coding quality and reduces cost—directly testable pattern for teams.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Research&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.02506" rel="noopener"&gt;MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  MergeReady-Bench evaluates 50 coding agent pull requests beyond test passing: checks whether code stays in scope, fits the codebase, and comes with adequate tests.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Direct benchmark for production readiness of coding agents; shows what metrics matter when agents write code that needs human review.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Wed 02 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-02.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-02.html</guid><pubDate>Wed, 02 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/1/ty/" rel="noopener"&gt;ty 1.0&lt;/a&gt;&lt;/strong&gt; — Simon Willison
@@ -1981,79 +2065,5 @@ list I keep for that.
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://vitalik.eth.limo/general/2026/10/31/digital_minimalism.html" rel="noopener"&gt;Digital minimalism&lt;/a&gt;&lt;/strong&gt; — Hacker News · 350 points · 266 comments · &lt;a href="https://news.ycombinator.com/item?id=50313661" rel="noopener"&gt;discussion&lt;/a&gt;
   Digital minimalism&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sun 01 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-01.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-01.html</guid><pubDate>Sun, 01 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Oct/31/datasette-llm/" rel="noopener"&gt;datasette-llm 0.1a9&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Release: datasette-llm 0.1a9 I have some big upgrades to Datasette Agent in the pipeline, but in the meantime here's a tiny user experience improvement to the underlying datasette-llm plugin. It now picks up the default…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/kerlenton/bootgpt" rel="noopener"&gt;Show HN: A language model that lives in a boot sector&lt;/a&gt;&lt;/strong&gt; — Hacker News · 87 points · 5 comments · &lt;a href="https://news.ycombinator.com/item?id=50315782" rel="noopener"&gt;discussion&lt;/a&gt;
-  All the ideas came from the boot sector demo scene where people had been writing chess and BASIC games in 512 bytes, even a C compiler. I wondered what one can do using a neural…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/NiazMorshed2007/reanimate" rel="noopener"&gt;NiazMorshed2007/reanimate&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 602
-  A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same. · JavaScript · topics: agent-skills, animation, claude-code, claude-skills, frontend, motion&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/wanghao-SunSky/cs329z-chinese" rel="noopener"&gt;wanghao-SunSky/cs329z-chinese&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 316
-  斯坦福 Stanford CS329Z Engineering AI Agents 中文教程：面向 Python 开发者的 AI 智能体课程，19 讲与 4 项实践，涵盖 LLM、RAG、工具调用、记忆、多智能体、评测与安全。完整 Markdown、在线与离线 HTML。Chinese course notes. · HTML · topics: agent-memory, agentic-ai, ai-agents, chinese, chinese-tutorial, course-notes&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/N1nEmAn/sapper-v2" rel="noopener"&gt;N1nEmAn/sapper-v2&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 406
-  Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph. 3rd Tencent Intelligent Attack-Defense online champion (634 teams · 8h unattended · 1B tokens beat 4.5B). The Nüwa Test: give AIs Create/Language/History…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/jackwener/DSH-Android" rel="noopener"&gt;jackwener/DSH-Android&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 668
-  免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku · Kotlin · topics: ai-agent, android, deepseek, deepseek-harness, llm, phone-agent&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://latent.space/p/arca/" rel="noopener"&gt;Agents Prompt People: Using Agents for Long-Horizon Financial Work&lt;/a&gt;&lt;/strong&gt; — Latent Space
-  Arca's head of AI discusses persistent memory, the benefits of a custom harness, and agentic workflows that span days.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits" rel="noopener"&gt;ChatGPT and Codex usage limits merging&lt;/a&gt;&lt;/strong&gt; — Hacker News · 172 points · 107 comments · &lt;a href="https://news.ycombinator.com/item?id=50320588" rel="noopener"&gt;discussion&lt;/a&gt;
-  ChatGPT and Codex usage limits merging&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://developers.googleblog.com/devfest-is-back/" rel="noopener"&gt;DevFest is back!&lt;/a&gt;&lt;/strong&gt; — Google Developers
-  DevFest 2026 runs from October 1 to December 31, bringing together nearly a million developers across more than 800 global events centered on the agentic AI era. Under the theme "Build, Secure, Scale," participants gain…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/docusign-contract-ai-agents/" rel="noopener"&gt;The context problem: How Docusign built agents that understand the business behind contracts&lt;/a&gt;&lt;/strong&gt; — The New Stack
-  Ask a general-purpose language model to summarize a contract, and it will probably do a reasonable job. Ask it to The post The context problem: How Docusign built agents that understand the business behind contracts…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/" rel="noopener"&gt;How We Took Over ChatGPT Accounts&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  How We Took Over ChatGPT Accounts Parameter Labs describe an exploit they found against ChatGPT's implementation of the artifacts pattern (OpenAI used to call this "Canvas" but it looks like the latest revision is called…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://seangoedecke.com/how-to-get-assigned-interesting-work/" rel="noopener"&gt;Fast and slow ways to improve your reputation&lt;/a&gt;&lt;/strong&gt; — Sean Goedecke
-  To get a good reputation in tech companies, you need to work on important projects. However, you need a good reputation first in order to get assigned important projects. Doesn’t that make it impossible to…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Other&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/" rel="noopener"&gt;Malware uses LLMs to rank victims by how much they're worth&lt;/a&gt;&lt;/strong&gt; — Hacker News · 249 points · 131 comments · &lt;a href="https://news.ycombinator.com/item?id=50316531" rel="noopener"&gt;discussion&lt;/a&gt;
-  Malware uses LLMs to rank victims by how much they're worth&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf" rel="noopener"&gt;TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8&lt;/a&gt;&lt;/strong&gt; — Hacker News · 548 points · 252 comments · &lt;a href="https://news.ycombinator.com/item?id=50319143" rel="noopener"&gt;discussion&lt;/a&gt;
-  TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://registerspill.thorstenball.com/p/joy-and-curiosity-104" rel="noopener"&gt;Joy &amp;amp; Curiosity #104&lt;/a&gt;&lt;/strong&gt; — Thorsten Ball
-  Interesting &amp;amp; joyful things from the previous week&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
