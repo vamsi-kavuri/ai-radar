@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Radar · Fri 04 Dec 2026</title><link rel="alternate" type="application/rss+xml" title="AI Engineering Radar" href="feed.xml"><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--link:#1f5fbf;--rule:#e4e2dc}
+@media (prefers-color-scheme: dark){:root{--bg:#141416;--fg:#ececef;--muted:#a1a1a8;--link:#8ab4ff;--rule:#2c2c31}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
+a{color:var(--link)}h1{font-size:1.6rem;line-height:1.25;margin:.2rem 0 1rem}
+h2,h3{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--rule)}
+li{margin:0 0 1rem}ul{padding-left:1.2rem}nav,footer,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem}
+code{font-size:.85em;word-break:break-word}
+</style></head><body><main>
+<nav><a href="index.html">All days</a> <a href="2026-12-03.html">← 2026-12-03</a></nav>
+<h1>AI Engineering Radar · Fri 04 Dec 2026</h1>
+<p class="muted">15 links worth a look</p>
+<h2>Models &amp; releases</h2>
+<ul>
+<li><strong><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336" rel="noopener">v2.1.336</a></strong> — Claude Code releases
+  Claude Code v2.1.336 adds hooks and status line for organization-managed settings from Anthropic Enterprise Admin Console, base URL support for Amazon Bedrock, Mantle, Google Cloud Agent Platform, and Microsoft Foundry, plus identity provider sign-in.
+  <em>Why it matters:</em> Enterprise governance and multi-cloud connectivity now built in; teams can standardize Claude Code across cloud providers without custom glue.</li>
+</ul>
+<h2>Tools &amp; repos</h2>
+<ul>
+<li>
+<p><strong><a href="https://sourcegraph.com/blog/your-mcp-server-has-a-user-experience" rel="noopener">Your MCP server has a user experience</a></strong> — Sourcegraph blog
+  Sourcegraph explores what user experience means for MCP servers, drawing insights from questions, unfinished work, and stopping agents.
+  <em>Why it matters:</em> MCP tool design directly affects how coding agents function. Learning what makes tools delegatable is practical for teams building agent workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine" rel="noopener">Toward goal-oriented agent improvement with LangSmith Engine</a></strong> — LangChain blog
+  LangChain introduces Goals in LangSmith Engine, allowing users to specify objectives in natural language for directing agent investigation and improvements.
+  <em>Why it matters:</em> Goal-oriented agent improvement could help teams measure and prioritize where agents need refinement in their own systems.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/CityChampionBoutique/orca-community" rel="noopener">CityChampionBoutique/orca-community</a></strong> — GitHub new repos · ★ 210
+  Community fork of Orca lets teams run multiple coding agents (Claude Code, Codex, Grok) on personal subscriptions across desktop, mobile, and remote runtimes.
+  <em>Why it matters:</em> Useful if your team wants to test multi-agent setups against the same subscription without vendor lock-in.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/aws-strands-stash-context/" rel="noopener">AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder</a></strong> — The New Stack
+  AWS open-sourced Strands Stash, allowing Claude Code and Codex to pull context from a single folder instead of full documents or databases.
+  <em>Why it matters:</em> Context engineering tool: reduce context overhead by letting agents extract only needed content. Test to measure token savings on your workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/vercel-mcp-inference-tools/" rel="noopener">Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key</a></strong> — The New Stack
+  Vercel AI Gateway now lets Claude Code, Codex, and other coding agents call image, extraction, and scoring models without exposing personal API keys.
+  <em>Why it matters:</em> Reduces credential sprawl; agents can use rich model capabilities without key management overhead.</p>
+</li>
+</ul>
+<h2>Practices &amp; patterns</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.04951" rel="noopener">The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve</a></strong> — arXiv cs.SE
+  Controlled evaluation of LLM program search spanning 20 tasks and six domains shows how budget, model choice, and search method interact; prior work varied one at a time, so could not show allocation tradeoffs.
+  <em>Why it matters:</em> Teams running code search must know whether to invest budget in a stronger model, better search method, or more compute; this study reveals practical tradeoffs across six domains.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.05657" rel="noopener">HarnessTax: How Much Does the Harness Matter for Coding Agents?</a></strong> — arXiv cs.SE
+  HarnessTax is the first systematic study of what production coding-agent harnesses add: evaluates eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks to isolate harness impact.
+  <em>Why it matters:</em> Teams choosing or building coding agents must understand which harness components cost most and which enable models to solve new tasks; this provides empirical guidance across production systems.</p>
+</li>
+<li>
+<p><strong><a href="https://drawsolve.com/blog/building-with-ai" rel="noopener">I quit big tech to build with AI</a></strong> — Hacker News · 660 points · 322 comments · <a href="https://news.ycombinator.com/item?id=50754860" rel="noopener">discussion</a>
+  Career hardware engineer left Big Tech to build a physics engine solo with coding agents. Newer frontier models obsoleted their 5-month 89-step pipeline, allowing refactor to 15 steps and deletion of 1,000+ lines across 300k LOC with 75%-size test suite.
+  <em>Why it matters:</em> Concrete example: frontier models changing what pipelines need; shows agents handling large codebases and test coverage, worth studying workflow shifts when upgrading models.</p>
+</li>
+<li>
+<p><strong><a href="https://www.thoughtworks.com/insights/articles/judgment-checkpoints" rel="noopener">Judgment checkpoints: Using AI feedback to turn tacit knowledge into explicit knowledge</a></strong> — Thoughtworks
+  Thoughtworks describes using AI feedback checkpoints where human judgment catches AI errors, turning corrections into explicit rules over time.
+  <em>Why it matters:</em> This pattern converts tacit knowledge into measurable rules and shows when to remove checkpoints. Directly applicable to code review and testing workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/" rel="noopener">Catch token misuse with Agent Anomaly Detection</a></strong> — Google Developers
+  Google Agent Anomaly Detection includes Token Misuse detector using two-stage statistical and LLM-based analysis to identify runaway agent token waste. Evaluation showed recall 29% to 76%, precision 98%, zero false positives on heavy legitimate workflows.
+  <em>Why it matters:</em> Practical reliability pattern: detect agents wasting tokens (recursive loops, token spikes) without blocking power users; directly applicable to agent cost governance.</p>
+</li>
+<li>
+<p><strong><a href="https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/" rel="noopener">Making an AI agent cite a source for every claim</a></strong> — Stack Overflow blog
+  Stack Overflow addresses making AI agents cite sources for every claim.
+  <em>Why it matters:</em> Source attribution in agent outputs affects reliability and trust in production. Worth examining how to build this into coding agents.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/webflow-agent-code-review/" rel="noopener">What it takes to make a platform agent-ready, according to Webflow’s CTO</a></strong> — The New Stack
+  Webflow's CTO discusses requirements for making a platform agent-ready, including verification before publishing agent changes.
+  <em>Why it matters:</em> Learning what it takes to design systems agents can safely modify is relevant for teams building agent workflows in their own tooling.</p>
+</li>
+</ul>
+<h2>Research</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.04613" rel="noopener">Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It</a></strong> — arXiv cs.SE
+  arXiv study of 6,790 agent-task pairs across 14 public agents on SWE-bench Verified found AI coding agents routinely over-engineer solutions with unrequested tests, documentation, refactoring, and error handling. Over-Engineering Score formalizes this problem; median OES between 0.67 and 8.20.
+  <em>Why it matters:</em> Addresses practical issue teams face: agents adding unnecessary code. Research shows short prompts reduce this; pattern to test in your review practices.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.05271" rel="noopener">VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?</a></strong> — arXiv cs.SE
+  VeilPRBench benchmark evaluates code review agents on 192 manually constructed attack PRs across 14 projects. Tests whether agents block logic vulnerabilities in PRs that resolve reported issues while accepting benign repairs.
+  <em>Why it matters:</em> Essential for teams using code review agents: measures false negatives on real security flaws. Use benchmark to audit your agent's review reliability before deploying.</p>
+</li>
+</ul>
+<footer>Summaries are AI-assisted; every link goes to the original. <a href="feed.xml">RSS feed</a></footer>
+</main></body></html>
