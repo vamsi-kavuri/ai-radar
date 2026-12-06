@@ -2,7 +2,32 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Sat 05 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-05.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-05.html</guid><pubDate>Sat, 05 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Sun 06 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-06.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-06.html</guid><pubDate>Sun, 06 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/claude-ship-verification-bottleneck/" rel="noopener"&gt;Anthropic packaged the software factory. Verification is the piece you need to build.&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  Anthropic introduced Claude Ship, a set of agents that move pull requests from open to approved. The article argues verification is the missing piece teams need to build.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Claude Ship automates PR workflows. Teams should evaluate how to add verification layers for safe automation in their CI/CD pipelines.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" rel="noopener"&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Simon Willison demonstrates Datasette Agent, an AI assistant for exploring and analyzing SQLite databases, including integration with Datasette Charts for adding annotations.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Shows how agents can explore and explain data in real time. Teams could evaluate this pattern for internal data analysis tools.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/review-decisions-not-diffs/" rel="noopener"&gt;Why are we still fighting agents over code review?&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  The New Stack article argues engineers and agents are fighting over the wrong territory in code review; engineers should stop defending turf and rethink how agents fit into review workflows.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Questions assumptions about where agents add value in code review. Teams should read this to reframe whether they're blocking agents on the wrong tasks.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/ai-agent-trust-gap/" rel="noopener"&gt;We have high output but low confidence: 11 leaders on the AI agent trust problem&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  The New Stack podcast with 11 leaders discussing the AI agent trust problem: high output but low confidence in reliability. Recorded at AGNTCon and MCPCon.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Direct insight from practitioners on the gap between agent capability and reliability. Useful for teams wrestling with agent confidence in production.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sat 05 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-05.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-05.html</guid><pubDate>Sat, 05 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/okimesem1983/blender-ai-mcp-addon" rel="noopener"&gt;okimesem1983/blender-ai-mcp-addon&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 600
@@ -2022,74 +2047,4 @@ list I keep for that.
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.04418" rel="noopener"&gt;VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 25 upvotes
   The advancement of multimodal learning is heavily constrained by the scarcity and high annotation cost of high-quality instruction data. While raw videos offer an abundant and dynamic source of visual knowledge, transforming them into precise…&lt;/p&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Wed 04 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-04.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-04.html</guid><pubDate>Wed, 04 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://uncracked.city" rel="noopener"&gt;Show HN: Uncracked City, detective game where you question LLM suspects that lie&lt;/a&gt;&lt;/strong&gt; — Hacker News · 83 points · 39 comments · &lt;a href="https://news.ycombinator.com/item?id=50358352" rel="noopener"&gt;discussion&lt;/a&gt;
-  To give you some context on the project. I'm a solo founder and I use AI heavily in my work. The idea came from wanting players to discover cities. Each city has its own history…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.04814" rel="noopener"&gt;Think Less, Locally: Local Preference Learning for Reasoning Compression&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 50 upvotes
-  Large reasoning models achieve strong performance on challenging tasks, but their long chain-of-thought often incurs substantial inference costs by continuing to deliberate after sufficient information has been obtained. Existing reasoning compression methods primarily operate on…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/" rel="noopener"&gt;Qwen 3.8 27B on my laptop can interpret model weights, too&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Yesterday's hot paper was Sparks of Weight-Space Programming: LLMs can natively read &amp;amp; write neural network weights by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. The paper (OK, the authors classify is as…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/mhfed/vn-law-check" rel="noopener"&gt;mhfed/vn-law-check&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 399
-  Audit pháp lý website theo luật Việt Nam (BVDLCN 91/2025, TMĐT 122/2025, ANM 116/2025, AI 134/2025) cho Claude Code, Cursor, Copilot, Windsurf, Cline · Shell · topics: agent-md, agent-skills, claude-code, claude-plugin, claude-skills, compliance&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/KKKKhazix/agent-autoloop" rel="noopener"&gt;KKKKhazix/agent-autoloop&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 1,972
-  让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 · TypeScript · topics: ai-agents, automation, claude-code, cli, codex, event-driven&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.02737" rel="noopener"&gt;MoviEdit: Long-form Multi-Shot Video Editing Made Easy&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 53 upvotes
-  Long-form multi-shot video editing requires an intended edit to remain coherent across abrupt changes in scene, viewpoint, and subject appearance, while processing substantially longer visual context than conventional single-shot editors. We introduce MoviEdit, an end-to-end…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/lexifina/global-law" rel="noopener"&gt;lexifina/global-law&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 1,784
-  The world's law in git: any provision, any country, any date, and the law that wrote each word. · HTML · topics: git, law, legal-tech, legislation, mcp, open-data&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50352757" rel="noopener"&gt;OpenAI seems to be silently re-enabling model training on Codex chats&lt;/a&gt;&lt;/strong&gt; — Hacker News · 491 points · 148 comments
-  My company is pretty paranoid about leaking IP to the frontier labs through prompts, so we've all been diligent about disabling data sharing in Codex/Claude Code/etc. But yesterday my coworkers and I noticed that the…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/finic-ai/kairos" rel="noopener"&gt;Show HN: Kairos – Open-source risk and fraud decisioning platform&lt;/a&gt;&lt;/strong&gt; — Hacker News · 97 points · 26 comments · &lt;a href="https://news.ycombinator.com/item?id=50358314" rel="noopener"&gt;discussion&lt;/a&gt;
-  Hey HN, Ayan here from Finic. We’re launching Kairos, an open source alternative to Sift, Sardine, and other real-time fraud decisioning platforms. Kairos addresses two of the biggest problems facing traditional decisioning tools: a lack…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50354336" rel="noopener"&gt;Gitbook Breached&lt;/a&gt;&lt;/strong&gt; — Hacker News · 161 points · 37 comments
-  We opened a ticket with support about Gitbook availability issues and got this in reply. We have yet to see any official customer communication or breach notification. Apologies for the formatting, did the best I…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.318" rel="noopener"&gt;v2.1.318&lt;/a&gt;&lt;/strong&gt; — Claude Code releases
-  What's changed Added a record of your answer when Claude Code asks to turn on the mods it writes in a session Added assume_role on mantle upstreams of the Claude apps gateway, for a role…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/" rel="noopener"&gt;Agentic cheminformatics with Google Antigravity&lt;/a&gt;&lt;/strong&gt; — Google DeepMind
-  Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/techniques/summary/graph-grounded-codebase-reasoning" rel="noopener"&gt;Graph-grounded codebase reasoning&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Trial · Techniques
-  Trial (new) · Techniques · Technology Radar Vol. 35, November 2026. As context-heavy workflows become more common, sending full source files or unstructured text to LLMs increases token costs. Graph-grounded codebase reasoning addresses this by…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.04916" rel="noopener"&gt;Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 47 upvotes
-  Video generation has progressed from isolated clips to coherent short-form audiovisual sequences, and the bottleneck is shifting from rendering to semantic control. This report summarizes the observations and insights on multimodal understanding gained from successive…&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Research&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.05275" rel="noopener"&gt;Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 87 upvotes
-  Artificial general intelligence (AGI) requires a method that can understand, generate, reason, and act across diverse domains and modalities. Rather than relying on a single model to master every capability, a promising path toward AGI…&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
