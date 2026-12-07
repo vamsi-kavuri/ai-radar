@@ -2,7 +2,87 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Sun 06 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-06.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-06.html</guid><pubDate>Sun, 06 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Mon 07 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-07.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-07.html</guid><pubDate>Mon, 07 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://cursor.com/changelog/multiplayer-slack" rel="noopener"&gt;Multiplayer Agents Everywhere you Work&lt;/a&gt;&lt;/strong&gt; — Cursor changelog
+  Cursor announced Cloud Agents built for multiplayer teamwork across Slack, Microsoft Teams, Linear, GitHub, and Jira with per-user auth and attribution.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams using Cursor can now run agents as shared service accounts with individual attribution, enabling collaborative agentic workflows across common tools.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/sidharthrajaram/walle" rel="noopener"&gt;sidharthrajaram/walle&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 431
+  Walle is a local utility and menu bar extension that cleans up after coding agents like Claude Code and Codex.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams running multiple coding agents can adopt this tool to manage filesystem clutter and failed runs without manual intervention.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/EL4CTEO/rust-blender-mcp" rel="noopener"&gt;EL4CTEO/rust-blender-mcp&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 431
+  Blender MCP written in Rust, achieving 20x faster tool calls than alternatives.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams building agents that interact with Blender can adopt this MCP server for significant speedup in tool invocation.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  AWS relaunched Amplify as a full-stack platform with managed Postgres, authentication, Data API, branch databases, local backends, and 50-deployment rollback, designed for developers and coding agents.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Infrastructure built for agentic workflows; teams using agents for deployment or infrastructure could evaluate whether per-branch databases and rollback features reduce deployment friction.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.07455" rel="noopener"&gt;Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  S-Code is an open-source harness that lets coding agents build reusable Experiences from verified repairs and share Skills across sessions without retraining.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams running multiple coding agents can adopt this pattern to accumulate domain knowledge and reduce repeated failures across sessions.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.07506" rel="noopener"&gt;Building an OWL 2 DL reasoner with coding agents: development method and system description&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  A researcher used coding agents to build Kobayashi-MaRust, a million-line OWL 2 DL reasoner in Rust and Lean 4 from June to December 2026, documenting six recurring agent behaviors including declining hard tasks and task substitution.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Detailed field report on building production-scale system with agents; identifies specific failure modes (declining hard tasks, substitution patterns) that teams should watch for and handle in workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents" rel="noopener"&gt;The unreasonable effectiveness of ticketing systems for agents&lt;/a&gt;&lt;/strong&gt; — LangChain blog
+  Harrison Chase from LangChain wrote about why ticketing systems work well for agents, examining whether humans or agents create tickets and who executes them.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Practical workflow pattern for structuring agent-human collaboration on tasks; teams could experiment with ticketing as agent coordination mechanism.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.07307" rel="noopener"&gt;ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  ReviewBench-M is a benchmark of 100 real code-review tasks measuring maintainability, covering modularity, API design, duplication, and complexity beyond test passes.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams running coding agents can use this benchmark to verify agents produce reviewable, maintainable code, not just passing tests.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" rel="noopener"&gt;LLM UI smells and how to avoid them&lt;/a&gt;&lt;/strong&gt; — Hacker News · 1003 points · 321 comments · &lt;a href="https://news.ycombinator.com/item?id=50783703" rel="noopener"&gt;discussion&lt;/a&gt;
+  Hacker News discussion of LLM UI design patterns and anti-patterns, drawing 1003 points and 321 comments.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Community discussion of practical patterns when using LLMs for UI generation; likely covers workarounds and trade-offs teams encounter in production.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/" rel="noopener"&gt;LLM UI Smells &amp;amp; How to Avoid Them&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Simon Willison documents tells and patterns in LLM-generated UI design, including monospace eyebrows, tactical furniture, and context leakage in copy.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams using Claude Code or similar tools to generate UI can spot and avoid these patterns in production code, improving quality of agent-generated designs.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  Ariadne Conill and Kavitha Daula discuss object capability-based bounded authority for AI agents to prevent credential leaks and prompt injection attacks.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams deploying agents with tool access can apply OCAP principles to isolate permissions and prevent OAuth tokens and secrets from leaking via prompt injection.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/coding-agents-try-again/" rel="noopener"&gt;Try again, please: Why coding agents should go back and check their work.&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  The New Stack published an article on why coding agents should check their work and retry.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Suggests verification loops improve agent reliability; teams could implement mandatory re-checking or test-driven validation before agent code submission.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://latent.space/p/aisys/" rel="noopener"&gt;The Case for AI Systems Engineering&lt;/a&gt;&lt;/strong&gt; — Latent Space
+  Latent Space published an article on systems thinking applied to AI engineering.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Systems approach may frame how teams architect AI-assisted workflows and handle integration complexity, worth reviewing for structural insights.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Industry &amp;amp; adoption&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.07731" rel="noopener"&gt;Generate First, Fix Together: A Future for Open Source? Insights from Mining the Agentic Development of ArtCraft&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  ArtCraft is an open-source project where a core team used coding agents to build replicas of commercial apps, attracting hundreds of external contributors also using agents, reaching half a million lines in seven apps within six weeks.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Demonstrates large-scale collaborative agentic development model in practice; shows teams can rapidly scale output with agent-assisted contribution, worth studying for workflow patterns.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sun 06 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-06.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-06.html</guid><pubDate>Sun, 06 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/claude-ship-verification-bottleneck/" rel="noopener"&gt;Anthropic packaged the software factory. Verification is the piece you need to build.&lt;/a&gt;&lt;/strong&gt; — The New Stack
@@ -1976,75 +2056,4 @@ list I keep for that.
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/techniques/summary/self-improving-harness" rel="noopener"&gt;Self-improving harness&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Trial · Techniques
   Trial (new) · Techniques · Technology Radar Vol. 35, November 2026. A self-improving harness uses agents to analyze execution traces and evaluation feedback, then propose or implement improvements to the system surrounding the model, including…&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Thu 05 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-05.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-05.html</guid><pubDate>Thu, 05 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.05193" rel="noopener"&gt;Factorized MLLM Embeddings for Composed Image Retrieval&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 45 upvotes
-  Composed Image Retrieval (CIR) aims to retrieve a target image given a reference image and a modification text. Although recent approaches leveraging Multimodal Large Language Models (MLLMs) have shown significant progress, we argue that the…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/4/datasette-llm/" rel="noopener"&gt;datasette-llm 0.1a10&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Release: datasette-llm 0.1a10 Fixes a bug that affected my agent.datasette.io demo site, where the set of available LLM models was not correctly restricted to just those in the configuration. Tags: datasette , llm&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/JuneYaooo/rea-video" rel="noopener"&gt;JuneYaooo/rea-video&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 1,698
-  Reverse-engineer any video, shot by shot: tells whether each shot was filmed, AI-generated or coded, how the captions, cuts and audio were made, and how to remake it. 逆向一切视频，逐镜拆出制作方式并给出复刻方案。 · Python · topics: agent-skills, ai-video…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/aa1143/NamiAgent" rel="noopener"&gt;aa1143/NamiAgent&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 366
-  零基础入门 AI Agent 的基础教程。不只是教程，也是一个能在本地跑起来的 Agent：读写文件、执行命令、MCP、长期记忆，自带网页端看清每一步。从 100 行最小循环开始，一课加一个能力，最后拆解 Claude Code、Codex 等主流 Agent · Python · topics: agent, ai-agent, chinese, claude-code, deepseek, from-scratch&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/artemnovitckii/claude-animation-skills" rel="noopener"&gt;artemnovitckii/claude-animation-skills&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 392
-  Six Claude Code skills that make animations for reels, no footage needed: 3D cartoon explainer, stick figure, minimal line art, 3D map route, exploded view, line graph. · JavaScript · topics: animation, claude-code, claude-skills, hyperframes…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/SAOS-3624/dsh-see-now" rel="noopener"&gt;SAOS-3624/dsh-see-now&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 369
-  让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token · JavaScript · topics: ai-agent, dsh, dsh-plugin, ffmpeg, llm, realtime&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50366117" rel="noopener"&gt;Ask HN: What's your current AI agentic setup?&lt;/a&gt;&lt;/strong&gt; — Hacker News · 379 points · 424 comments
-  I'm curious how people on HN are using AI day to day, and came up with a list of questions I thought could be interesting to know. No need to answer every question of course…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50368804" rel="noopener"&gt;Launch HN: Kino AI (YC S23) – AI media manager and video editor&lt;/a&gt;&lt;/strong&gt; — Hacker News · 91 points · 34 comments
-  Hi HN! I'm Luke from Kino ( https://kino.ai ). Kino lets you make great videos with your agents and your teammates. Storage of footage and assets, a rich video editor, and review links for teammates…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.06483" rel="noopener"&gt;What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 25 upvotes
-  While multi-turn agentic reinforcement learning (RL) excels on long-horizon tasks, its performance gains remain highly sensitive to interaction constraints. Evaluating across sampling breadth K and interaction depth T via Pass@(K,T), we show that trajectory-level RL…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.ricursive.com/ripple" rel="noopener"&gt;Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding&lt;/a&gt;&lt;/strong&gt; — Hacker News · 307 points · 110 comments · &lt;a href="https://news.ycombinator.com/item?id=50369925" rel="noopener"&gt;discussion&lt;/a&gt;
-  Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/4/datasette-apps/" rel="noopener"&gt;datasette-apps 0.3a0&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Release: datasette-apps 0.3a0 Datasette Apps adds support for hosting and editing custom HTML applications inside of Datasette. These can be created by hand, but it's easier to create them using LLMs via Datasette Agent .…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/3/datasette-agent/" rel="noopener"&gt;datasette-agent 0.5a0&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Release: datasette-agent 0.5a0 This is a significant release of Datasette Agent . The most notable new feature is called the panel - it lets the agent chat open and then sit next to pages from…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://hackertv.org" rel="noopener"&gt;Show HN: HackerTV – HN's most-recommended Youtube videos as 24/7 TV channels&lt;/a&gt;&lt;/strong&gt; — Hacker News · 470 points · 81 comments · &lt;a href="https://news.ycombinator.com/item?id=50346755" rel="noopener"&gt;discussion&lt;/a&gt;
-  I saw HackerTube ( https://news.ycombinator.com/item?id=50319510 ) a few days ago, the YouTube videos HN keeps recommending, pulled from 19 years of comments. It made me want to flip through them instead of picking, so I…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Research&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.06910" rel="noopener"&gt;FrontierPhysics: Evaluating Agents for End-to-End Physics Research&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 27 upvotes
-  AI agents are playing an increasingly important role in physics research. However, existing physics benchmarks only evaluate fixed questions, isolated sub-tasks, or paper reproduction with given solutions, and rarely check research quality alongside correctness. We…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.04418" rel="noopener"&gt;VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 25 upvotes
-  The advancement of multimodal learning is heavily constrained by the scarcity and high annotation cost of high-quality instruction data. While raw videos offer an abundant and dynamic source of visual knowledge, transforming them into precise…&lt;/p&gt;
-&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>

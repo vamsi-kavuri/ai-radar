@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Radar · Mon 07 Dec 2026</title><link rel="alternate" type="application/rss+xml" title="AI Engineering Radar" href="feed.xml"><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--link:#1f5fbf;--rule:#e4e2dc}
+@media (prefers-color-scheme: dark){:root{--bg:#141416;--fg:#ececef;--muted:#a1a1a8;--link:#8ab4ff;--rule:#2c2c31}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
+a{color:var(--link)}h1{font-size:1.6rem;line-height:1.25;margin:.2rem 0 1rem}
+h2,h3{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--rule)}
+li{margin:0 0 1rem}ul{padding-left:1.2rem}nav,footer,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem}
+code{font-size:.85em;word-break:break-word}
+</style></head><body><main>
+<nav><a href="index.html">All days</a> <a href="2026-12-06.html">← 2026-12-06</a></nav>
+<h1>AI Engineering Radar · Mon 07 Dec 2026</h1>
+<p class="muted">14 links worth a look</p>
+<h2>Models &amp; releases</h2>
+<ul>
+<li><strong><a href="https://cursor.com/changelog/multiplayer-slack" rel="noopener">Multiplayer Agents Everywhere you Work</a></strong> — Cursor changelog
+  Cursor announced Cloud Agents built for multiplayer teamwork across Slack, Microsoft Teams, Linear, GitHub, and Jira with per-user auth and attribution.
+  <em>Why it matters:</em> Teams using Cursor can now run agents as shared service accounts with individual attribution, enabling collaborative agentic workflows across common tools.</li>
+</ul>
+<h2>Tools &amp; repos</h2>
+<ul>
+<li>
+<p><strong><a href="https://github.com/sidharthrajaram/walle" rel="noopener">sidharthrajaram/walle</a></strong> — GitHub new repos · ★ 431
+  Walle is a local utility and menu bar extension that cleans up after coding agents like Claude Code and Codex.
+  <em>Why it matters:</em> Teams running multiple coding agents can adopt this tool to manage filesystem clutter and failed runs without manual intervention.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/EL4CTEO/rust-blender-mcp" rel="noopener">EL4CTEO/rust-blender-mcp</a></strong> — GitHub new repos · ★ 431
+  Blender MCP written in Rust, achieving 20x faster tool calls than alternatives.
+  <em>Why it matters:</em> Teams building agents that interact with Blender can adopt this MCP server for significant speedup in tool invocation.</p>
+</li>
+<li>
+<p><strong><a href="https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys</a></strong> — InfoQ AI
+  AWS relaunched Amplify as a full-stack platform with managed Postgres, authentication, Data API, branch databases, local backends, and 50-deployment rollback, designed for developers and coding agents.
+  <em>Why it matters:</em> Infrastructure built for agentic workflows; teams using agents for deployment or infrastructure could evaluate whether per-branch databases and rollback features reduce deployment friction.</p>
+</li>
+</ul>
+<h2>Agentic coding &amp; workflows</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.07455" rel="noopener">Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents</a></strong> — arXiv cs.SE
+  S-Code is an open-source harness that lets coding agents build reusable Experiences from verified repairs and share Skills across sessions without retraining.
+  <em>Why it matters:</em> Teams running multiple coding agents can adopt this pattern to accumulate domain knowledge and reduce repeated failures across sessions.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.07506" rel="noopener">Building an OWL 2 DL reasoner with coding agents: development method and system description</a></strong> — arXiv cs.SE
+  A researcher used coding agents to build Kobayashi-MaRust, a million-line OWL 2 DL reasoner in Rust and Lean 4 from June to December 2026, documenting six recurring agent behaviors including declining hard tasks and task substitution.
+  <em>Why it matters:</em> Detailed field report on building production-scale system with agents; identifies specific failure modes (declining hard tasks, substitution patterns) that teams should watch for and handle in workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents" rel="noopener">The unreasonable effectiveness of ticketing systems for agents</a></strong> — LangChain blog
+  Harrison Chase from LangChain wrote about why ticketing systems work well for agents, examining whether humans or agents create tickets and who executes them.
+  <em>Why it matters:</em> Practical workflow pattern for structuring agent-human collaboration on tasks; teams could experiment with ticketing as agent coordination mechanism.</p>
+</li>
+</ul>
+<h2>Practices &amp; patterns</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.07307" rel="noopener">ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</a></strong> — arXiv cs.SE
+  ReviewBench-M is a benchmark of 100 real code-review tasks measuring maintainability, covering modularity, API design, duplication, and complexity beyond test passes.
+  <em>Why it matters:</em> Teams running coding agents can use this benchmark to verify agents produce reviewable, maintainable code, not just passing tests.</p>
+</li>
+<li>
+<p><strong><a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" rel="noopener">LLM UI smells and how to avoid them</a></strong> — Hacker News · 1003 points · 321 comments · <a href="https://news.ycombinator.com/item?id=50783703" rel="noopener">discussion</a>
+  Hacker News discussion of LLM UI design patterns and anti-patterns, drawing 1003 points and 321 comments.
+  <em>Why it matters:</em> Community discussion of practical patterns when using LLMs for UI generation; likely covers workarounds and trade-offs teams encounter in production.</p>
+</li>
+<li>
+<p><strong><a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/" rel="noopener">LLM UI Smells &amp; How to Avoid Them</a></strong> — Simon Willison
+  Simon Willison documents tells and patterns in LLM-generated UI design, including monospace eyebrows, tactical furniture, and context leakage in copy.
+  <em>Why it matters:</em> Teams using Claude Code or similar tools to generate UI can spot and avoid these patterns in production code, improving quality of agent-generated designs.</p>
+</li>
+<li>
+<p><strong><a href="https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes</a></strong> — InfoQ AI
+  Ariadne Conill and Kavitha Daula discuss object capability-based bounded authority for AI agents to prevent credential leaks and prompt injection attacks.
+  <em>Why it matters:</em> Teams deploying agents with tool access can apply OCAP principles to isolate permissions and prevent OAuth tokens and secrets from leaking via prompt injection.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/coding-agents-try-again/" rel="noopener">Try again, please: Why coding agents should go back and check their work.</a></strong> — The New Stack
+  The New Stack published an article on why coding agents should check their work and retry.
+  <em>Why it matters:</em> Suggests verification loops improve agent reliability; teams could implement mandatory re-checking or test-driven validation before agent code submission.</p>
+</li>
+<li>
+<p><strong><a href="https://latent.space/p/aisys/" rel="noopener">The Case for AI Systems Engineering</a></strong> — Latent Space
+  Latent Space published an article on systems thinking applied to AI engineering.
+  <em>Why it matters:</em> Systems approach may frame how teams architect AI-assisted workflows and handle integration complexity, worth reviewing for structural insights.</p>
+</li>
+</ul>
+<h2>Industry &amp; adoption</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.07731" rel="noopener">Generate First, Fix Together: A Future for Open Source? Insights from Mining the Agentic Development of ArtCraft</a></strong> — arXiv cs.SE
+  ArtCraft is an open-source project where a core team used coding agents to build replicas of commercial apps, attracting hundreds of external contributors also using agents, reaching half a million lines in seven apps within six weeks.
+  <em>Why it matters:</em> Demonstrates large-scale collaborative agentic development model in practice; shows teams can rapidly scale output with agent-assisted contribution, worth studying for workflow patterns.</li>
+</ul>
+<footer>Summaries are AI-assisted; every link goes to the original. <a href="feed.xml">RSS feed</a></footer>
+</main></body></html>
