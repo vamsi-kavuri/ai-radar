@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Radar · Wed 09 Dec 2026</title><link rel="alternate" type="application/rss+xml" title="AI Engineering Radar" href="feed.xml"><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--link:#1f5fbf;--rule:#e4e2dc}
+@media (prefers-color-scheme: dark){:root{--bg:#141416;--fg:#ececef;--muted:#a1a1a8;--link:#8ab4ff;--rule:#2c2c31}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
+a{color:var(--link)}h1{font-size:1.6rem;line-height:1.25;margin:.2rem 0 1rem}
+h2,h3{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--rule)}
+li{margin:0 0 1rem}ul{padding-left:1.2rem}nav,footer,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem}
+code{font-size:.85em;word-break:break-word}
+</style></head><body><main>
+<nav><a href="index.html">All days</a> <a href="2026-12-07.html">← 2026-12-07</a></nav>
+<h1>AI Engineering Radar · Wed 09 Dec 2026</h1>
+<p class="muted">12 links worth a look</p>
+<h2>Models &amp; releases</h2>
+<ul>
+<li>
+<p><strong><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" rel="noopener">Copilot Fusion</a></strong> — Hacker News · 205 points · 124 comments · also on GitHub Blog · <a href="https://news.ycombinator.com/item?id=50811663" rel="noopener">discussion</a>
+  GitHub released Copilot Fusion, an agentic coding agent that dynamically selects models, workflows, and reasoning effort per turn, ranking first on the Artificial Analysis Coding Agent Index at one-third the cost of competitors.
+  <em>Why it matters:</em> Demonstrates cost-efficiency improvements and adaptive reasoning allocation for production coding agents. Teams should evaluate if dynamic effort selection reduces token spend on their workloads.</p>
+</li>
+<li>
+<p><strong><a href="https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model</a></strong> — InfoQ AI
+  Amazon released Ergo, a 1.1 trillion parameter open-weight mixture-of-experts agentic model that outperforms other open-weight models on seven coding benchmarks.
+  <em>Why it matters:</em> Major open-weight coding model option. Teams evaluating self-hosted or cost-controlled agents can benchmark Ergo against proprietary models for their use cases.</p>
+</li>
+</ul>
+<h2>Tools &amp; repos</h2>
+<ul>
+<li>
+<p><strong><a href="https://github.com/wrong-nebula/sculta" rel="noopener">wrong-nebula/sculta</a></strong> — GitHub new repos · ★ 14,772
+  Sculta is a 1.2 MB pure-Rust 3D modeling engine for AI agents with B-rep modeling, CLI, and MCP server support, as an alternative to headless Blender.
+  <em>Why it matters:</em> Lightweight, agent-friendly 3D tool with MCP integration. Useful for teams building spatial reasoning agents or model-generated CAD workflows without Blender overhead.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/NVlabs/nanolize" rel="noopener">NVlabs/nanolize</a></strong> — GitHub new repos · ★ 627
+  Nanolize reduces a repository to half its code size while preserving selected behaviors, designed for use with AI agents and coding tools.
+  <em>Why it matters:</em> Helps agents work with smaller, cleaner codebases for faster context loading and cheaper token usage. Teams migrating large repos to agent-assisted workflows could measure iteration speed gains.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/boracomet/go-anything" rel="noopener">boracomet/go-anything</a></strong> — GitHub new repos · ★ 335
+  Go-Anything automatically rewrites applications from TypeScript, Python, Rust, and other languages to Go piece-by-piece, with verification against the original after each step.
+  <em>Why it matters:</em> Incremental language migration with automated validation. Teams modernizing legacy codebases can trial this workflow to measure safety and velocity compared to manual migration.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/agnogad/ohmyrust" rel="noopener">agnogad/ohmyrust</a></strong> — GitHub new repos · ★ 298
+  Ohmyrust is a CLI toolkit for Rust agents covering build caching, Clippy lints, GPU GUI, and verified porting.
+  <em>Why it matters:</em> Agent-focused Rust tooling. Teams using Claude Code or similar tools for Rust work can test whether these skills improve build times and lint compliance.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340" rel="noopener">v2.1.340</a></strong> — Claude Code releases
+  Claude Code v2.1.340 added managed effort level locking for organizations, Google sign-in for Vertex AI, plugin installation warnings, and gateway-level security checks.
+  <em>Why it matters:</em> Admin controls for effort level and security gating. Teams rolling out Claude Code across orgs should update to enforce consistent agent behavior and audit signed-in users.</p>
+</li>
+</ul>
+<h2>Practices &amp; patterns</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.11767" rel="noopener">Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents</a></strong> — arXiv cs.SE
+  An open checklist of 110 test designs for tool-using agent actions covering terminal state, dependency ordering, authorization, prompt injection, tool allowlists, state drift, and metamorphic consistency, with an offline deterministic test runner.
+  <em>Why it matters:</em> Comprehensive test taxonomy for agent-based systems. Teams deploying agents in production should use this checklist to design security and behavioral validation before launch.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.11850" rel="noopener">Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent</a></strong> — arXiv cs.SE
+  XON's production analysis of token spend in their puq coding agent reveals that the harness (not the model) controls most token costs through cache layout, context selection, and other optimizations, with measurements across 504 benchmark sessions.
+  <em>Why it matters:</em> Practical breakdown of where tokens go in production agents. Teams billing by token should analyze their own harness overhead using these levers to cut costs by orders of magnitude.</p>
+</li>
+<li>
+<p><strong><a href="https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">How Uber Tests Whether Agent Skills Improve Results</a></strong> — InfoQ AI
+  Uber Engineering describes testing agent skills by running prompts with and without each skill in isolation, using a blind judge to pick the better result, and removing skill parts to track what still helps as models evolve.
+  <em>Why it matters:</em> Concrete methodology for validating whether custom agent skills actually improve results. Teams can adopt this A/B testing pattern to measure skill ROI without confounding variables.</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=50796504" rel="noopener">Ask HN: Is AI "Skill" Irrelevant?</a></strong> — Hacker News · 487 points · 440 comments
+  A Hacker News discussion where an engineer argues that AI skill is largely irrelevant to output quality, with domain knowledge and model capability being the main drivers, aside from basic competence with tool context.
+  <em>Why it matters:</em> Questions assumptions about whether specialized AI prompting skills transfer across tasks or if generic domain expertise suffices. Worth reading for calibrating expectations about team training needs.</p>
+</li>
+</ul>
+<h2>Research</h2>
+<ul>
+<li><strong><a href="https://huggingface.co/papers/2612.12838" rel="noopener">RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research</a></strong> — HF Daily Papers · 44 upvotes
+  RSI-Exam 1.0 is a benchmark of 80 research tasks measuring whether LLM agents can improve an already-working method such that gains hold on unseen data, addressing overfitting in autonomous research loops.
+  <em>Why it matters:</em> Tests whether agents' observed improvements generalize or overfit—critical for teams running automated optimization and research workflows. Exposes gap between local metrics and real-world validation.</li>
+</ul>
+<footer>Summaries are AI-assisted; every link goes to the original. <a href="feed.xml">RSS feed</a></footer>
+</main></body></html>

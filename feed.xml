@@ -2,7 +2,76 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Mon 07 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-07.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-07.html</guid><pubDate>Mon, 07 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Wed 09 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-09.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-09.html</guid><pubDate>Wed, 09 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" rel="noopener"&gt;Copilot Fusion&lt;/a&gt;&lt;/strong&gt; — Hacker News · 205 points · 124 comments · also on GitHub Blog · &lt;a href="https://news.ycombinator.com/item?id=50811663" rel="noopener"&gt;discussion&lt;/a&gt;
+  GitHub released Copilot Fusion, an agentic coding agent that dynamically selects models, workflows, and reasoning effort per turn, ranking first on the Artificial Analysis Coding Agent Index at one-third the cost of competitors.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Demonstrates cost-efficiency improvements and adaptive reasoning allocation for production coding agents. Teams should evaluate if dynamic effort selection reduces token spend on their workloads.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  Amazon released Ergo, a 1.1 trillion parameter open-weight mixture-of-experts agentic model that outperforms other open-weight models on seven coding benchmarks.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Major open-weight coding model option. Teams evaluating self-hosted or cost-controlled agents can benchmark Ergo against proprietary models for their use cases.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/wrong-nebula/sculta" rel="noopener"&gt;wrong-nebula/sculta&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 14,772
+  Sculta is a 1.2 MB pure-Rust 3D modeling engine for AI agents with B-rep modeling, CLI, and MCP server support, as an alternative to headless Blender.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Lightweight, agent-friendly 3D tool with MCP integration. Useful for teams building spatial reasoning agents or model-generated CAD workflows without Blender overhead.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/NVlabs/nanolize" rel="noopener"&gt;NVlabs/nanolize&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 627
+  Nanolize reduces a repository to half its code size while preserving selected behaviors, designed for use with AI agents and coding tools.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Helps agents work with smaller, cleaner codebases for faster context loading and cheaper token usage. Teams migrating large repos to agent-assisted workflows could measure iteration speed gains.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/boracomet/go-anything" rel="noopener"&gt;boracomet/go-anything&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 335
+  Go-Anything automatically rewrites applications from TypeScript, Python, Rust, and other languages to Go piece-by-piece, with verification against the original after each step.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Incremental language migration with automated validation. Teams modernizing legacy codebases can trial this workflow to measure safety and velocity compared to manual migration.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/agnogad/ohmyrust" rel="noopener"&gt;agnogad/ohmyrust&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 298
+  Ohmyrust is a CLI toolkit for Rust agents covering build caching, Clippy lints, GPU GUI, and verified porting.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Agent-focused Rust tooling. Teams using Claude Code or similar tools for Rust work can test whether these skills improve build times and lint compliance.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340" rel="noopener"&gt;v2.1.340&lt;/a&gt;&lt;/strong&gt; — Claude Code releases
+  Claude Code v2.1.340 added managed effort level locking for organizations, Google sign-in for Vertex AI, plugin installation warnings, and gateway-level security checks.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Admin controls for effort level and security gating. Teams rolling out Claude Code across orgs should update to enforce consistent agent behavior and audit signed-in users.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.11767" rel="noopener"&gt;Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  An open checklist of 110 test designs for tool-using agent actions covering terminal state, dependency ordering, authorization, prompt injection, tool allowlists, state drift, and metamorphic consistency, with an offline deterministic test runner.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Comprehensive test taxonomy for agent-based systems. Teams deploying agents in production should use this checklist to design security and behavioral validation before launch.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.11850" rel="noopener"&gt;Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  XON's production analysis of token spend in their puq coding agent reveals that the harness (not the model) controls most token costs through cache layout, context selection, and other optimizations, with measurements across 504 benchmark sessions.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Practical breakdown of where tokens go in production agents. Teams billing by token should analyze their own harness overhead using these levers to cut costs by orders of magnitude.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;How Uber Tests Whether Agent Skills Improve Results&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  Uber Engineering describes testing agent skills by running prompts with and without each skill in isolation, using a blind judge to pick the better result, and removing skill parts to track what still helps as models evolve.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete methodology for validating whether custom agent skills actually improve results. Teams can adopt this A/B testing pattern to measure skill ROI without confounding variables.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50796504" rel="noopener"&gt;Ask HN: Is AI "Skill" Irrelevant?&lt;/a&gt;&lt;/strong&gt; — Hacker News · 487 points · 440 comments
+  A Hacker News discussion where an engineer argues that AI skill is largely irrelevant to output quality, with domain knowledge and model capability being the main drivers, aside from basic competence with tool context.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Questions assumptions about whether specialized AI prompting skills transfer across tasks or if generic domain expertise suffices. Worth reading for calibrating expectations about team training needs.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Research&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.12838" rel="noopener"&gt;RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 44 upvotes
+  RSI-Exam 1.0 is a benchmark of 80 research tasks measuring whether LLM agents can improve an already-working method such that gains hold on unseen data, addressing overfitting in autonomous research loops.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Tests whether agents' observed improvements generalize or overfit—critical for teams running automated optimization and research workflows. Exposes gap between local metrics and real-world validation.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Mon 07 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-07.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-07.html</guid><pubDate>Mon, 07 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://cursor.com/changelog/multiplayer-slack" rel="noopener"&gt;Multiplayer Agents Everywhere you Work&lt;/a&gt;&lt;/strong&gt; — Cursor changelog
   Cursor announced Cloud Agents built for multiplayer teamwork across Slack, Microsoft Teams, Linear, GitHub, and Jira with per-user auth and attribution.
@@ -1987,73 +2056,4 @@ list I keep for that.
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://www.tomshardware.com/pc-components/cpus/amd-expects-to-outsell-intel-in-q4-for-the-first-time-in-history-usd17b-guidance-would-exceed-intels-projections" rel="noopener"&gt;AMD expects to outsell Intel in Q4 for the first time in history&lt;/a&gt;&lt;/strong&gt; — Hacker News · 588 points · 223 comments · &lt;a href="https://news.ycombinator.com/item?id=50367125" rel="noopener"&gt;discussion&lt;/a&gt;
   AMD expects to outsell Intel in Q4 for the first time in history&lt;/p&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Fri 06 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-06.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-06.html</guid><pubDate>Fri, 06 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.06741" rel="noopener"&gt;TailSteer: Trajectory-Tail Steering for Drift-Resistant Multi-turn Image Editing&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 33 upvotes
-  Strong single-turn editing performance does not guarantee reliable multi-turn interaction: as edited outputs are repeatedly reused, small unintended changes can accumulate into severe visual drift. This long-term drift is often mitigated through training on multi-turn…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.07392" rel="noopener"&gt;WeLM-Image: A Unified Image Generation Model towards Visual Intelligence&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 33 upvotes
-  We present WeLM-Image, a unified image foundation model that integrates multimodal understanding into text-to-image generation, instruction-guided editing, and multi-reference synthesis. Designed for single-GPU deployment in WeChat's large-scale consumer applications, the model processes text, reference images…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.06518" rel="noopener"&gt;EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 23 upvotes
-  Group Relative Policy Optimization (GRPO) has advanced generative model post-training in verifiable domains such as code and mathematics, but evaluating video quality, especially emotional expression, often depends on subjective aesthetics and has no uniquely correct…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.08373" rel="noopener"&gt;SLA: Scaling Spatial-Language-Action Model via Continual Pre-training&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 24 upvotes
-  Reliable robotic manipulation requires both semantic understanding and precise control in three-dimensional space. However, vision-language-action (VLA) foundations largely inherit visual representations from 2D vision-language pre-training, while spatial supervision is often introduced only during task-specific adaptation.…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/HerdBuilderEstimate/roblox-studio-mcp" rel="noopener"&gt;HerdBuilderEstimate/roblox-studio-mcp&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 427
-  Model Context Protocol server for Roblox Studio. Connect AI assistants (Claude, Cursor) to read object trees, edit scripts, and run playtests safely. Open-source and lightweight · Python · topics: ai-tools, automation, claude, cursor, developer-tools, game-development&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/JosssphZhou/poki" rel="noopener"&gt;JosssphZhou/poki&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 348
-  Let AI agents operate a real iPhone. Local MCP server and agent, no jailbreak, no extra hardware. · JavaScript · topics: ai-agents, automation, ios, iphone, mcp, model-context-protocol&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/mrhlaingbwardev/agentic-hacking-skills" rel="noopener"&gt;mrhlaingbwardev/agentic-hacking-skills&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 345
-  AI-Powered Web Security &amp;amp; Automation - Official bonus skills, agents &amp;amp; MCP configs for the 'Agentic Hacking' ebook (28 SKILL.md templates) · JavaScript · topics: agents, ai, automation, hacking, mcp, opencode&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/claude-code/issues/107757" rel="noopener"&gt;Claude Code sends your email address to websites&lt;/a&gt;&lt;/strong&gt; — Hacker News · 1241 points · 395 comments · &lt;a href="https://news.ycombinator.com/item?id=50385272" rel="noopener"&gt;discussion&lt;/a&gt;
-  Claude Code sends your email address to websites&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/rivet-dev/rivet" rel="noopener"&gt;Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3&lt;/a&gt;&lt;/strong&gt; — Hacker News · 103 points · 53 comments · &lt;a href="https://news.ycombinator.com/item?id=50381687" rel="noopener"&gt;discussion&lt;/a&gt;
-  Hey HN, this is Nathan and Nicholas from Rivet ( https://rivet.dev ) – a fast, high-density, and scalable orchestrator for agentic workloads using the actor model. Rather than running a heavyweight sandbox per agent, each…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://mcp-explained.com/" rel="noopener"&gt;MCP Explained&lt;/a&gt;&lt;/strong&gt; — Hacker News · 310 points · 130 comments · &lt;a href="https://news.ycombinator.com/item?id=50379249" rel="noopener"&gt;discussion&lt;/a&gt;
-  MCP Explained&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/AGGIB/Stroq" rel="noopener"&gt;Show HN: Stroq – a local audit of what your coding agent did and why&lt;/a&gt;&lt;/strong&gt; — Hacker News · 88 points · 33 comments · &lt;a href="https://news.ycombinator.com/item?id=50380704" rel="noopener"&gt;discussion&lt;/a&gt;
-  Show HN: Stroq – a local audit of what your coding agent did and why&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/techniques/summary/enterprise-harness" rel="noopener"&gt;Enterprise harness&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Assess · Techniques
-  Assess (new) · Techniques · Technology Radar Vol. 35, November 2026. An enterprise harness An enterprise harness is the organization-wide layer of what coding agents consume managed collectively. It includes skills, tools, connectors to internal…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/techniques/summary/harness-quality-evaluation" rel="noopener"&gt;Harness quality evaluation&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Assess · Techniques
-  Assess (new) · Techniques · Technology Radar Vol. 35, November 2026. Nowadays, organizations and teams come up with custom harnesses tailored to their projects, including agent skills, plugins, AGENTS.md and deterministic guardrails. Harness quality evaluation…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/platforms/summary/agentgateway" rel="noopener"&gt;agentgateway&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Assess · Platforms
-  Assess (new) · Platforms · Technology Radar Vol. 35, November 2026. agentgateway is a high-performance gateway for LLM-related traffic, hosted by the Linux Foundation. It supports LLM inference, MCP and A2A communication through a common…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/techniques/summary/self-improving-harness" rel="noopener"&gt;Self-improving harness&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Trial · Techniques
-  Trial (new) · Techniques · Technology Radar Vol. 35, November 2026. A self-improving harness uses agents to analyze execution traces and evaluation feedback, then propose or implement improvements to the system surrounding the model, including…&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
