@@ -2,7 +2,92 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Wed 09 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-09.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-09.html</guid><pubDate>Wed, 09 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Thu 10 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-10.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-10.html</guid><pubDate>Thu, 10 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/DrCintas/quantum-safe" rel="noopener"&gt;DrCintas/quantum-safe&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 309
+  An agent skill for Claude Code that migrates codebases to post-quantum cryptography (ML-KEM, ML-DSA, SLH-DSA), finds weak crypto, fixes it, and verifies via tests and TLS checks.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Practical tool your team can run this week to audit and upgrade crypto. Demonstrates how agent skills can automate security-critical refactoring at scale.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/9/running-local-llms/" rel="noopener"&gt;Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Simon Willison demonstrates datasette-llama-server, a new Datasette plugin that serves local LLMs like Qwen through llama.cpp, enabling offline data exploration and dashboard building through Datasette Agent.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams can run local models for data analysis and agent-driven tasks entirely offline. Try running Qwen 4 locally to explore product data without external API costs or latency.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/9/datasette-llama-server/" rel="noopener"&gt;datasette-llama-server 0.1a0&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  datasette-llama-server 0.1a0 release bundles llama.cpp to serve local GGUF models through Datasette with OpenAI-compatible API, model management UI, and integration with Datasette Agent.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Practical tool for running local inference. Install and immediately get a UI for managing models and querying data. Lower barrier than setting up llama.cpp alone.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/" rel="noopener"&gt;Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM&lt;/a&gt;&lt;/strong&gt; — Google Developers
+  Google released Agent Development Kit for Kotlin 2.0, offering graph-based workflows, typed function nodes, human-in-the-loop checkpoints, Claude and OpenAI adapters, and Dev UI visualization for the JVM.
+  &lt;em&gt;Why it matters:&lt;/em&gt; JVM teams can now build and orchestrate agents with idiomatic Kotlin; provides production-ready workflow patterns and observability out of the box.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/liebridunin1973/meshmuse" rel="noopener"&gt;liebridunin1973/meshmuse&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 1,424
+  Meshmuse is an open-source AI assistant and MCP bridge for Blender that lets models build objects, materials, and lights, with external AI client connections.
+  &lt;em&gt;Why it matters:&lt;/em&gt; An MCP-based tool shows how to integrate AI into creative workflows via standard protocols; engineers can explore MCP patterns for domain-specific agent integration.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/mingzi206-gh/GemBridge" rel="noopener"&gt;mingzi206-gh/GemBridge&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 306
+  GemBridge bridges cloud AI clients (Gemini Web, Claude Web) to local repos via HTTPS with native Remote MCP, Local MCP Hub, and automatic checkpoints. Runs with uvx gembridge up.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Enables teams to use Claude Web or Gemini Web with local MCP servers. Bridges gap between cloud agents and local context. Try uvx for quick setup.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/building-persistent-agents" rel="noopener"&gt;Building Persistent Agents&lt;/a&gt;&lt;/strong&gt; — LangChain blog
+  LangChain published guidance on building persistent agents that work toward goals, stay always on, improve over time, and span teams and tools, covering design, observation, and governance.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams deploying long-running agents need patterns for state persistence, monitoring, and governance. Directly applicable to agentic coding workflows.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/" rel="noopener"&gt;Longitudinal simulations for evaluating AI health agents&lt;/a&gt;&lt;/strong&gt; — Google Developers
+  Google describes an evaluation framework for personal AI health agents using virtual clocks and simulated weeks to audit multi-week behavior and catch regressions.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams can test long-horizon agent behavior offline; shows how to build evals for stateful agents over extended timescales with automated regression detection.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://leaddev.com/ai/engineering-has-an-agent-ownership-problem?utm_source=leaddev&amp;amp;utm_medium=RSS" rel="noopener"&gt;Engineering has an agent ownership problem&lt;/a&gt;&lt;/strong&gt; — LeadDev
+  LeadDev reports that 59% of organizations have experienced the same agent incident twice, suggesting an agent ownership and incident tracking problem.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams operating agents in production need clear ownership models and incident postmortems; majority of orgs have not solved this.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder?utm_source=leaddev&amp;amp;utm_medium=RSS" rel="noopener"&gt;AI coding tools broke the engineering career ladder&lt;/a&gt;&lt;/strong&gt; — LeadDev
+  LeadDev published 'AI coding tools broke the engineering career ladder,' questioning where senior engineers will come from as junior tasks shift to AI.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Engineering leaders need to rethink career development and skill-building when coding tools handle entry-level tasks; directly relevant to team structure and hiring.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Research&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.13254" rel="noopener"&gt;Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 28 upvotes
+  Spec2Repo benchmarks coding agents building software from scratch using natural language specifications, evaluated only by unit tests without providing design constraints or function signatures.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Tests whether agents can own full design decisions for real repositories. Directly applicable for assessing coding agents in your own projects; use this benchmark to measure team readiness.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.13082" rel="noopener"&gt;OpticsLab: Can LLM Agents Run Laboratory Experiments?&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 40 upvotes
+  OpticsLab is a benchmark testing whether LLM agents can run real laboratory experiments using noisy instruments with finite budgets, moving beyond reasoning to hands-on experimentation.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Evaluates agents on real-world constraints teams face: cost, instrument noise, measurement error. Relevant for teams building agents that must handle resource constraints and uncertainty.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.13699" rel="noopener"&gt;TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 33 upvotes
+  TWMI-Bench is a benchmark of 1,349 tasks testing multimodal agents that transform and coordinate operations across multiple images, with eight capability categories and difficulty levels.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Evaluates multi-image reasoning and tool use—critical for agents analyzing screenshots, diagrams, or design files. Useful for benchmarking your team's visual agents.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.11116" rel="noopener"&gt;ClickWise: From Target Presence to Actionability in GUI Grounding&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 26 upvotes
+  ClickWise is a GUI grounding benchmark of 3,473 tasks from 97 real applications testing whether agents know when not to click—distinguishing between targets that exist but are blocked or disabled.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Critical for agents automating UI tasks. Tests actionability, not just localization. If your team builds agents for UI automation, measure against this to find gaps in reliability.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Industry &amp;amp; adoption&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/" rel="noopener"&gt;The real economics of AI inference&lt;/a&gt;&lt;/strong&gt; — Stack Overflow blog
+  Ryan interviews Dan Fu from Together AI on why AI inference costs dominate over training, and cost-reduction techniques like quantization and speculative decoding.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Practical breakdown of inference economics; engineering teams building with AI agents need to understand per-query cost drivers and optimization levers.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Wed 09 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-09.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-09.html</guid><pubDate>Wed, 09 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" rel="noopener"&gt;Copilot Fusion&lt;/a&gt;&lt;/strong&gt; — Hacker News · 205 points · 124 comments · also on GitHub Blog · &lt;a href="https://news.ycombinator.com/item?id=50811663" rel="noopener"&gt;discussion&lt;/a&gt;
@@ -1984,76 +2069,5 @@ list I keep for that.
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/7/link-rel-next/" rel="noopener"&gt;datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages&lt;/a&gt;&lt;/strong&gt; — Simon Willison
   datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages I was looking at the Firefox network panel today when I noticed that requests to a Datasette table page were triggering an…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sat 07 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-07.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-07.html</guid><pubDate>Sat, 07 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.07854" rel="noopener"&gt;Towards Foundation Decision Models: Drex&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 20 upvotes
-  Autoregressive approaches with large language models, such as long chain-of-thought reasoning, have become the default for new AI applications because they reach higher accuracy on a wide range of tasks. In production, however, they give…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/platforms/summary/llm-d" rel="noopener"&gt;llm-d&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Assess · Platforms
-  Assess (new) · Platforms · Technology Radar Vol. 35, November 2026. llm-d is an open-source distributed inference serving stack designed to operate model servers such as vLLM and SGLang across multiple Kubernetes nodes. Traditional web…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.08449" rel="noopener"&gt;VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 98 upvotes
-  Models for physical AI tasks, such as robotics and autonomous driving, need not reason solely in language. They can use visual plans--points, bounding boxes, and trajectories--to represent spatial goals and anticipate motion. However, autoregressive vision-language…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/duyunzhoudyz/dyz-med-paper-skills" rel="noopener"&gt;duyunzhoudyz/dyz-med-paper-skills&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 276
-  医学论文写作与科研助手：面向中国医生和医学研究生的 32 个 Agent Skills，适用于 Claude Code、Codex，覆盖选题、PubMed 文献检索、中英写作、选刊投稿与审稿修回。Medical writing &amp;amp; research skills. · Python · topics: academic-writing, agent-skills, ai-agents, biostatistics, claude-code, clinical-research&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/voyager-so/vork" rel="noopener"&gt;voyager-so/vork&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 630
-  Headless 3D and VFX engine for agents. Research preview. · Rust · topics: 3d, ai-agents, gpu, metal, ray-tracing, rendering&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/Sandflow-ai/sand3d" rel="noopener"&gt;Sandflow-ai/sand3d&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 929
-  3D modeling in Python, built for LLMs. · HTML · topics: 3d, blender, cad, llm, procedural-modeling, python&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.319" rel="noopener"&gt;v2.1.319&lt;/a&gt;&lt;/strong&gt; — Claude Code releases
-  What's changed Changed auto mode with telemetry or feature flags off, including behind LLM gateways: calls the server can't check are asked about or denied, with no fallback to the built-in classifier; set CLAUDE_CODE_AUTO_MODE_SERVER=0 to…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/6/nilay-patel/" rel="noopener"&gt;Quoting Nilay Patel&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  The products aren't good enough to sell people on the costs. You cannot tell people that you have to listen to the whine of a data center in their backyard for AI overviews and some…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/platforms/summary/claude-managed-agents" rel="noopener"&gt;Claude Managed Agents&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Assess · Platforms
-  Assess (new) · Platforms · Technology Radar Vol. 35, November 2026. Claude Managed Agents is Anthropic's hosted service for running general-purpose agents. Teams define each agent's model, prompt, tools, MCP servers and skills. Anthropic provides…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/platforms/summary/omnigent" rel="noopener"&gt;Omnigent&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Assess · Platforms
-  Assess (new) · Platforms · Technology Radar Vol. 35, November 2026. Omnigent is an open-source meta-harness, released by Databricks, that sits above coding agents such as Claude Code, OpenAI Codex and Pi, as well as…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/tools/summary/openai-codex" rel="noopener"&gt;OpenAI Codex&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Adopt · Tools
-  Adopt (moved in) · Tools · Technology Radar Vol. 35, November 2026. OpenAI Codex moves to Adopt, joining Claude Code and OpenCode as CLI-first coding agents our teams use day to day. Its desktop app…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/" rel="noopener"&gt;YC's Garry Tan uses AI agents so much, he spends up to $200K a year on tokens&lt;/a&gt;&lt;/strong&gt; — Hacker News · 109 points · 176 comments · &lt;a href="https://news.ycombinator.com/item?id=50366971" rel="noopener"&gt;discussion&lt;/a&gt;
-  YC's Garry Tan uses AI agents so much, he spends up to $200K a year on tokens&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Other&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2610.21375" rel="noopener"&gt;Memorilla: Latent Semantic Memory for LLMs&lt;/a&gt;&lt;/strong&gt; — Hacker News · 108 points · 13 comments · &lt;a href="https://news.ycombinator.com/item?id=50395919" rel="noopener"&gt;discussion&lt;/a&gt;
-  Memorilla: Latent Semantic Memory for LLMs&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://hightouch.com/blog/llm-judges-identity-resolution" rel="noopener"&gt;A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost&lt;/a&gt;&lt;/strong&gt; — Hacker News · 507 points · 121 comments · &lt;a href="https://news.ycombinator.com/item?id=50397429" rel="noopener"&gt;discussion&lt;/a&gt;
-  A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.tomshardware.com/pc-components/cpus/amd-expects-to-outsell-intel-in-q4-for-the-first-time-in-history-usd17b-guidance-would-exceed-intels-projections" rel="noopener"&gt;AMD expects to outsell Intel in Q4 for the first time in history&lt;/a&gt;&lt;/strong&gt; — Hacker News · 588 points · 223 comments · &lt;a href="https://news.ycombinator.com/item?id=50367125" rel="noopener"&gt;discussion&lt;/a&gt;
-  AMD expects to outsell Intel in Q4 for the first time in history&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>

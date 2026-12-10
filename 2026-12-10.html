@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Radar · Thu 10 Dec 2026</title><link rel="alternate" type="application/rss+xml" title="AI Engineering Radar" href="feed.xml"><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--link:#1f5fbf;--rule:#e4e2dc}
+@media (prefers-color-scheme: dark){:root{--bg:#141416;--fg:#ececef;--muted:#a1a1a8;--link:#8ab4ff;--rule:#2c2c31}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
+a{color:var(--link)}h1{font-size:1.6rem;line-height:1.25;margin:.2rem 0 1rem}
+h2,h3{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--rule)}
+li{margin:0 0 1rem}ul{padding-left:1.2rem}nav,footer,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem}
+code{font-size:.85em;word-break:break-word}
+</style></head><body><main>
+<nav><a href="index.html">All days</a> <a href="2026-12-09.html">← 2026-12-09</a></nav>
+<h1>AI Engineering Radar · Thu 10 Dec 2026</h1>
+<p class="muted">15 links worth a look</p>
+<h2>Tools &amp; repos</h2>
+<ul>
+<li>
+<p><strong><a href="https://github.com/DrCintas/quantum-safe" rel="noopener">DrCintas/quantum-safe</a></strong> — GitHub new repos · ★ 309
+  An agent skill for Claude Code that migrates codebases to post-quantum cryptography (ML-KEM, ML-DSA, SLH-DSA), finds weak crypto, fixes it, and verifies via tests and TLS checks.
+  <em>Why it matters:</em> Practical tool your team can run this week to audit and upgrade crypto. Demonstrates how agent skills can automate security-critical refactoring at scale.</p>
+</li>
+<li>
+<p><strong><a href="https://simonwillison.net/2026/Dec/9/running-local-llms/" rel="noopener">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong> — Simon Willison
+  Simon Willison demonstrates datasette-llama-server, a new Datasette plugin that serves local LLMs like Qwen through llama.cpp, enabling offline data exploration and dashboard building through Datasette Agent.
+  <em>Why it matters:</em> Teams can run local models for data analysis and agent-driven tasks entirely offline. Try running Qwen 4 locally to explore product data without external API costs or latency.</p>
+</li>
+<li>
+<p><strong><a href="https://simonwillison.net/2026/Dec/9/datasette-llama-server/" rel="noopener">datasette-llama-server 0.1a0</a></strong> — Simon Willison
+  datasette-llama-server 0.1a0 release bundles llama.cpp to serve local GGUF models through Datasette with OpenAI-compatible API, model management UI, and integration with Datasette Agent.
+  <em>Why it matters:</em> Practical tool for running local inference. Install and immediately get a UI for managing models and querying data. Lower barrier than setting up llama.cpp alone.</p>
+</li>
+<li>
+<p><strong><a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/" rel="noopener">Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM</a></strong> — Google Developers
+  Google released Agent Development Kit for Kotlin 2.0, offering graph-based workflows, typed function nodes, human-in-the-loop checkpoints, Claude and OpenAI adapters, and Dev UI visualization for the JVM.
+  <em>Why it matters:</em> JVM teams can now build and orchestrate agents with idiomatic Kotlin; provides production-ready workflow patterns and observability out of the box.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/liebridunin1973/meshmuse" rel="noopener">liebridunin1973/meshmuse</a></strong> — GitHub new repos · ★ 1,424
+  Meshmuse is an open-source AI assistant and MCP bridge for Blender that lets models build objects, materials, and lights, with external AI client connections.
+  <em>Why it matters:</em> An MCP-based tool shows how to integrate AI into creative workflows via standard protocols; engineers can explore MCP patterns for domain-specific agent integration.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/mingzi206-gh/GemBridge" rel="noopener">mingzi206-gh/GemBridge</a></strong> — GitHub new repos · ★ 306
+  GemBridge bridges cloud AI clients (Gemini Web, Claude Web) to local repos via HTTPS with native Remote MCP, Local MCP Hub, and automatic checkpoints. Runs with uvx gembridge up.
+  <em>Why it matters:</em> Enables teams to use Claude Web or Gemini Web with local MCP servers. Bridges gap between cloud agents and local context. Try uvx for quick setup.</p>
+</li>
+</ul>
+<h2>Agentic coding &amp; workflows</h2>
+<ul>
+<li><strong><a href="https://www.langchain.com/blog/building-persistent-agents" rel="noopener">Building Persistent Agents</a></strong> — LangChain blog
+  LangChain published guidance on building persistent agents that work toward goals, stay always on, improve over time, and span teams and tools, covering design, observation, and governance.
+  <em>Why it matters:</em> Teams deploying long-running agents need patterns for state persistence, monitoring, and governance. Directly applicable to agentic coding workflows.</li>
+</ul>
+<h2>Practices &amp; patterns</h2>
+<ul>
+<li>
+<p><strong><a href="https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/" rel="noopener">Longitudinal simulations for evaluating AI health agents</a></strong> — Google Developers
+  Google describes an evaluation framework for personal AI health agents using virtual clocks and simulated weeks to audit multi-week behavior and catch regressions.
+  <em>Why it matters:</em> Teams can test long-horizon agent behavior offline; shows how to build evals for stateful agents over extended timescales with automated regression detection.</p>
+</li>
+<li>
+<p><strong><a href="https://leaddev.com/ai/engineering-has-an-agent-ownership-problem?utm_source=leaddev&amp;utm_medium=RSS" rel="noopener">Engineering has an agent ownership problem</a></strong> — LeadDev
+  LeadDev reports that 59% of organizations have experienced the same agent incident twice, suggesting an agent ownership and incident tracking problem.
+  <em>Why it matters:</em> Teams operating agents in production need clear ownership models and incident postmortems; majority of orgs have not solved this.</p>
+</li>
+<li>
+<p><strong><a href="https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder?utm_source=leaddev&amp;utm_medium=RSS" rel="noopener">AI coding tools broke the engineering career ladder</a></strong> — LeadDev
+  LeadDev published 'AI coding tools broke the engineering career ladder,' questioning where senior engineers will come from as junior tasks shift to AI.
+  <em>Why it matters:</em> Engineering leaders need to rethink career development and skill-building when coding tools handle entry-level tasks; directly relevant to team structure and hiring.</p>
+</li>
+</ul>
+<h2>Research</h2>
+<ul>
+<li>
+<p><strong><a href="https://huggingface.co/papers/2612.13254" rel="noopener">Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications</a></strong> — HF Daily Papers · 28 upvotes
+  Spec2Repo benchmarks coding agents building software from scratch using natural language specifications, evaluated only by unit tests without providing design constraints or function signatures.
+  <em>Why it matters:</em> Tests whether agents can own full design decisions for real repositories. Directly applicable for assessing coding agents in your own projects; use this benchmark to measure team readiness.</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/papers/2612.13082" rel="noopener">OpticsLab: Can LLM Agents Run Laboratory Experiments?</a></strong> — HF Daily Papers · 40 upvotes
+  OpticsLab is a benchmark testing whether LLM agents can run real laboratory experiments using noisy instruments with finite budgets, moving beyond reasoning to hands-on experimentation.
+  <em>Why it matters:</em> Evaluates agents on real-world constraints teams face: cost, instrument noise, measurement error. Relevant for teams building agents that must handle resource constraints and uncertainty.</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/papers/2612.13699" rel="noopener">TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images</a></strong> — HF Daily Papers · 33 upvotes
+  TWMI-Bench is a benchmark of 1,349 tasks testing multimodal agents that transform and coordinate operations across multiple images, with eight capability categories and difficulty levels.
+  <em>Why it matters:</em> Evaluates multi-image reasoning and tool use—critical for agents analyzing screenshots, diagrams, or design files. Useful for benchmarking your team's visual agents.</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/papers/2612.11116" rel="noopener">ClickWise: From Target Presence to Actionability in GUI Grounding</a></strong> — HF Daily Papers · 26 upvotes
+  ClickWise is a GUI grounding benchmark of 3,473 tasks from 97 real applications testing whether agents know when not to click—distinguishing between targets that exist but are blocked or disabled.
+  <em>Why it matters:</em> Critical for agents automating UI tasks. Tests actionability, not just localization. If your team builds agents for UI automation, measure against this to find gaps in reliability.</p>
+</li>
+</ul>
+<h2>Industry &amp; adoption</h2>
+<ul>
+<li><strong><a href="https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/" rel="noopener">The real economics of AI inference</a></strong> — Stack Overflow blog
+  Ryan interviews Dan Fu from Together AI on why AI inference costs dominate over training, and cost-reduction techniques like quantization and speculative decoding.
+  <em>Why it matters:</em> Practical breakdown of inference economics; engineering teams building with AI agents need to understand per-query cost drivers and optimization levers.</li>
+</ul>
+<footer>Summaries are AI-assisted; every link goes to the original. <a href="feed.xml">RSS feed</a></footer>
+</main></body></html>
