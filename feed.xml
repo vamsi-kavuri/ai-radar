@@ -2,7 +2,91 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Thu 10 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-10.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-10.html</guid><pubDate>Thu, 10 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Fri 11 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-11.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-11.html</guid><pubDate>Fri, 11 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;PayPal MCP Gateway Handles 3.6M Tool Calls across Nearly 200 Servers&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  PayPal built an enterprise MCP gateway handling 3.6 million tool calls across nearly 200 servers and 3,318 tools, with semantic search and permission preservation.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Example of scaling MCP to production: centralizing tool connectivity and reducing tool definitions exposed to models shows patterns for enterprise agentic workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/warpdotdev/open-factory-spec" rel="noopener"&gt;warpdotdev/open-factory-spec&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 405
+  Warp's open specification for declarative software factories. Covers agentic systems, agent coordination, and automation workflows.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Reference spec for building factory-style tooling and understanding how teams coordinate coding agents at scale.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" rel="noopener"&gt;Unpatched critical vulnerabilities in orjson&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Trail of Bits found critical unpatched vulnerabilities in orjson, the 155th most popular PyPI package with 227 million monthly downloads. Switching to meteorjson fork recommended.
+  &lt;em&gt;Why it matters:&lt;/em&gt; If your team uses orjson to parse JSON from untrusted sources, you need to audit dependencies now and consider migration to avoid production security risk.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.15607" rel="noopener"&gt;Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  Industrial case study: team rebuilt Broker WorkBench (specialty insurance platform) using LLM coding agents, moving from Scrum to continuous agent-assisted lifecycle with four emergent practices.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Real team that abandoned estimation and Scrum for agent-driven development. Shows what workflows actually changed and what roles agents replaced.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/bash-only-agent-harness/" rel="noopener"&gt;A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  Google DeepMind engineer Philipp Schmid deleted 90% of his AI agent harness, reducing tools from 16 and system instructions from 12,400 tokens, cutting inference costs in half.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Direct case study showing aggressive pruning of agent tools and instructions cuts costs and likely improves reliability; concrete approach to try in your own workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://latent.space/p/lovable/" rel="noopener"&gt;Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special&lt;/a&gt;&lt;/strong&gt; — Latent Space
+  Latent Space podcast: interview with Lovable cofounder on engineering a $13B coding machine. Discusses running 100 coding agents and filtering by compilation success.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Working team perspective on scaling coding agents, filtering strategies, and what works at Lovable's production scale.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://seangoedecke.com/software-factories-should-have-a-low-output-volume/" rel="noopener"&gt;Software factories should have a low output volume&lt;/a&gt;&lt;/strong&gt; — Sean Goedecke
+  Sean Goedecke argues software factories should produce low output volume, not torrents of code. Questions the typical factory design philosophy.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Direct pushback on how most teams think about agentic systems. Practical reflection on whether high-volume code generation is actually the goal.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  Anthropic's 'Unhobbling Agent Harnesses' recommends removing old scaffolding from agent harnesses, since frontier models handle verification and long tasks natively.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Direct guidance on simplifying agent prompts and harnesses to cut costs without hurting accuracy. Includes audit tools for Claude Code.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.16993" rel="noopener"&gt;From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  Case study: nano-vLLM team moved from vibe-coding to verified-coding. Domain expert architects, AI drafts proofs, human audits, AI assembles verified components.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete workflow for verification at scale: division of labor between human design, AI proof, human audit. Shows vibe-coding limits and verification strategy.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2604.22750" rel="noopener"&gt;How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  Paper analyzes token consumption across twelve frontier LLMs in two coding-agent harnesses and four agentic tasks, addressing how agents spend tokens and which models are more efficient.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Essential for teams deploying coding agents to understand and predict token costs, enabling budget alerts and model selection based on efficiency metrics.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/ai-agents-outpacing-testing/" rel="noopener"&gt;Your test suite got outpaced by AI coding agents: Here is how to catch up.&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  The New Stack discusses test suite strategies for teams using AI coding agents, citing an e-commerce example with 200 tests.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Direct guidance on test coverage strategy when agents accelerate code generation; practical patterns teams need to adopt to maintain reliability.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/ai-coding-agent-autonomy/" rel="noopener"&gt;The 5 levels of AI coding agent autonomy end at verification&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  The New Stack outlines five levels of AI coding agent autonomy, with verification as the final level, addressing how much automation teams can safely enable.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Framework for thinking through autonomy vs. verification tradeoffs on your team; concrete levels help define guardrails for different agent workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.16085" rel="noopener"&gt;Rethinking Mutation Testing When the Natural Language Specification Is the Program&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  Paper proposing SpecMut: inject faults into NL specs, regenerate code, run tests, measure specification coverage. Maps killed mutants to spec clauses and tests.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Testing approach specifically for spec-driven development where code regenerates from specs. Tells you if tests actually verify what specs claim.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://latent.space/p/decision-models-security/" rel="noopener"&gt;Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double&lt;/a&gt;&lt;/strong&gt; — Latent Space
+  Latent Space tested Gemini, Jev, and Clef decision models for blocking hijacked tool calls without blocking legitimate ones.
+  &lt;em&gt;Why it matters:&lt;/em&gt; If you run agentic coding workflows with tool calling, test which model best blocks adversarial inputs without false positives; affects reliability and security.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Research&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.16984" rel="noopener"&gt;Can Coding Agents Build Search Engines?&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 28 upvotes
+  Paper introducing Search-Engine Bench, first benchmark for evaluating coding agents' ability to build search engines. 47 realistic tasks across modern search stack.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete way to measure whether coding agents handle end-to-end system design. Tests their capability on real infrastructure challenges beyond toy problems.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Thu 10 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-10.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-10.html</guid><pubDate>Thu, 10 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/DrCintas/quantum-safe" rel="noopener"&gt;DrCintas/quantum-safe&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 309
@@ -2001,73 +2085,4 @@ list I keep for that.
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://www.polso.info/why-i-will-not-be-using-llms-coding" rel="noopener"&gt;Why I will not be using LLMs in my coding&lt;/a&gt;&lt;/strong&gt; — Hacker News · 116 points · 232 comments · &lt;a href="https://news.ycombinator.com/item?id=50412591" rel="noopener"&gt;discussion&lt;/a&gt;
   Why I will not be using LLMs in my coding&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sun 08 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-08.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-08.html</guid><pubDate>Sun, 08 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://caleb.software/posts/claude-to-pi.html" rel="noopener"&gt;Goodbye Claude, Hello Pi&lt;/a&gt;&lt;/strong&gt; — Hacker News · 377 points · 239 comments · &lt;a href="https://news.ycombinator.com/item?id=50410107" rel="noopener"&gt;discussion&lt;/a&gt;
-  Goodbye Claude, Hello Pi&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/shanselman/sandbox-mcp" rel="noopener"&gt;shanselman/sandbox-mcp&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 305
-  Fresh, throwaway Windows machines for testing your apps: an MCP server and CLI that automate Windows Sandbox · JavaScript · topics: ai-agents, mcp, mcp-server, testing, ui-automation, windows&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/yucezerey/turkish-anti-ai-skill" rel="noopener"&gt;yucezerey/turkish-anti-ai-skill&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 265
-  Türkçe metinlerdeki yapay zeka izlerini (AI slop, translationese, çeviri kokan cümle mimarisi ve TDK hatalarını) temizleyen Agent Skill ve Humanizer paketi. · Python · topics: agent-skills, ai-skills, ai-writing, claude-code, codex, cursor-rules&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/piercefreeman/waymark" rel="noopener"&gt;Show HN: Waymark – A workflow engine that compiles jobs instead of replaying&lt;/a&gt;&lt;/strong&gt; — Hacker News · 82 points · 45 comments · &lt;a href="https://news.ycombinator.com/item?id=50379221" rel="noopener"&gt;discussion&lt;/a&gt;
-  Hey everyone! @mozgiii and I have been working on Waymark for the better part of the last year. Waymark’s an open source durable execution library with similar functionality to Temporal or DBOS. I fell in…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/Glen-Web-App/best-agent-memory-mcp" rel="noopener"&gt;Glen-Web-App/best-agent-memory-mcp&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 254
-  Best Agent Memory MCP servers, ranked and compared: long-term memory for Claude Code, Codex, Cursor and any MCP client. Glen, Mem0, Supermemory, Zep, Hindsight, Basic Memory, claude-mem, Graphiti, Cognee, the official memory server and more…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/tools/summary/git-ai" rel="noopener"&gt;Git AI&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Trial · Tools
-  Trial (moved in) · Tools · Technology Radar Vol. 35, November 2026. Git AI is an open-source Git extension designed to track AI-generated code in repositories. It links AI-written lines to the agents, models and…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/tools/summary/pi" rel="noopener"&gt;Pi&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Trial · Tools
-  Trial (moved in) · Tools · Technology Radar Vol. 35, November 2026. Pi is a minimal, open-source agent harness written in TypeScript. This blip covers the whole toolkit: the multi-provider LLM API (pi-ai), the agent…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again" rel="noopener"&gt;Claude Code's "Don't Ask Again" exposes passwords in 1,122 public GitHub files&lt;/a&gt;&lt;/strong&gt; — Hacker News · 438 points · 298 comments · &lt;a href="https://news.ycombinator.com/item?id=50407882" rel="noopener"&gt;discussion&lt;/a&gt;
-  Claude Code's "Don't Ask Again" exposes passwords in 1,122 public GitHub files&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://seangoedecke.com/llms-are-terrible-at-designing-ai-systems/" rel="noopener"&gt;LLMs are terrible at designing AI systems&lt;/a&gt;&lt;/strong&gt; — Sean Goedecke
-  LLMs don’t know how to design software that uses LLMs. They’re comfortable writing normal programs, but if you throw an AI-shaped problem at them, they will usually screw it up. Why is that? Going down…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/tools/summary/agent-package-manager" rel="noopener"&gt;Agent Package Manager&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Trial · Tools
-  Trial (new) · Tools · Technology Radar Vol. 35, November 2026. Agent Package Manager is an open-source dependency manager for AI agent configuration. It works via a manifest that declares plugins, skills, instructions and MCP…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/tools/summary/mattpocock-skills" rel="noopener"&gt;mattpocock/skills&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Trial · Tools
-  Trial (new) · Tools · Technology Radar Vol. 35, November 2026. mattpocock/skills ("Skills For Real Engineers") is a collection of agent skills for agentic software engineering. The skills provide a suggested workflow but are explicitly…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science" rel="noopener"&gt;Measuring how AI agents handle everyday wet-lab science&lt;/a&gt;&lt;/strong&gt; — OpenAI news
-  OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.producthunt.com/products/agent-clan" rel="noopener"&gt;Agent Clan&lt;/a&gt;&lt;/strong&gt; — Product Hunt AI
-  Command your Claude Code and Codex agents with gestures Discussion | Link&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Other&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://mceglowski.substack.com/p/how-long-can-life-wait" rel="noopener"&gt;How Long Can Life Wait?&lt;/a&gt;&lt;/strong&gt; — Hacker News · 139 points · 85 comments · &lt;a href="https://news.ycombinator.com/item?id=50405789" rel="noopener"&gt;discussion&lt;/a&gt;
-  How Long Can Life Wait?&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/7/link-rel-next/" rel="noopener"&gt;datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages I was looking at the Firefox network panel today when I noticed that requests to a Datasette table page were triggering an…&lt;/p&gt;
-&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Radar · Fri 11 Dec 2026</title><link rel="alternate" type="application/rss+xml" title="AI Engineering Radar" href="feed.xml"><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--link:#1f5fbf;--rule:#e4e2dc}
+@media (prefers-color-scheme: dark){:root{--bg:#141416;--fg:#ececef;--muted:#a1a1a8;--link:#8ab4ff;--rule:#2c2c31}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
+a{color:var(--link)}h1{font-size:1.6rem;line-height:1.25;margin:.2rem 0 1rem}
+h2,h3{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--rule)}
+li{margin:0 0 1rem}ul{padding-left:1.2rem}nav,footer,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem}
+code{font-size:.85em;word-break:break-word}
+</style></head><body><main>
+<nav><a href="index.html">All days</a> <a href="2026-12-10.html">← 2026-12-10</a></nav>
+<h1>AI Engineering Radar · Fri 11 Dec 2026</h1>
+<p class="muted">15 links worth a look</p>
+<h2>Tools &amp; repos</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">PayPal MCP Gateway Handles 3.6M Tool Calls across Nearly 200 Servers</a></strong> — InfoQ AI
+  PayPal built an enterprise MCP gateway handling 3.6 million tool calls across nearly 200 servers and 3,318 tools, with semantic search and permission preservation.
+  <em>Why it matters:</em> Example of scaling MCP to production: centralizing tool connectivity and reducing tool definitions exposed to models shows patterns for enterprise agentic workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/warpdotdev/open-factory-spec" rel="noopener">warpdotdev/open-factory-spec</a></strong> — GitHub new repos · ★ 405
+  Warp's open specification for declarative software factories. Covers agentic systems, agent coordination, and automation workflows.
+  <em>Why it matters:</em> Reference spec for building factory-style tooling and understanding how teams coordinate coding agents at scale.</p>
+</li>
+<li>
+<p><strong><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" rel="noopener">Unpatched critical vulnerabilities in orjson</a></strong> — Simon Willison
+  Trail of Bits found critical unpatched vulnerabilities in orjson, the 155th most popular PyPI package with 227 million monthly downloads. Switching to meteorjson fork recommended.
+  <em>Why it matters:</em> If your team uses orjson to parse JSON from untrusted sources, you need to audit dependencies now and consider migration to avoid production security risk.</p>
+</li>
+</ul>
+<h2>Agentic coding &amp; workflows</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.15607" rel="noopener">Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market</a></strong> — arXiv cs.SE
+  Industrial case study: team rebuilt Broker WorkBench (specialty insurance platform) using LLM coding agents, moving from Scrum to continuous agent-assisted lifecycle with four emergent practices.
+  <em>Why it matters:</em> Real team that abandoned estimation and Scrum for agent-driven development. Shows what workflows actually changed and what roles agents replaced.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/bash-only-agent-harness/" rel="noopener">A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half</a></strong> — The New Stack
+  Google DeepMind engineer Philipp Schmid deleted 90% of his AI agent harness, reducing tools from 16 and system instructions from 12,400 tokens, cutting inference costs in half.
+  <em>Why it matters:</em> Direct case study showing aggressive pruning of agent tools and instructions cuts costs and likely improves reliability; concrete approach to try in your own workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://latent.space/p/lovable/" rel="noopener">Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special</a></strong> — Latent Space
+  Latent Space podcast: interview with Lovable cofounder on engineering a $13B coding machine. Discusses running 100 coding agents and filtering by compilation success.
+  <em>Why it matters:</em> Working team perspective on scaling coding agents, filtering strategies, and what works at Lovable's production scale.</p>
+</li>
+</ul>
+<h2>Practices &amp; patterns</h2>
+<ul>
+<li>
+<p><strong><a href="https://seangoedecke.com/software-factories-should-have-a-low-output-volume/" rel="noopener">Software factories should have a low output volume</a></strong> — Sean Goedecke
+  Sean Goedecke argues software factories should produce low output volume, not torrents of code. Questions the typical factory design philosophy.
+  <em>Why it matters:</em> Direct pushback on how most teams think about agentic systems. Practical reflection on whether high-volume code generation is actually the goal.</p>
+</li>
+<li>
+<p><strong><a href="https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses</a></strong> — InfoQ AI
+  Anthropic's 'Unhobbling Agent Harnesses' recommends removing old scaffolding from agent harnesses, since frontier models handle verification and long tasks natively.
+  <em>Why it matters:</em> Direct guidance on simplifying agent prompts and harnesses to cut costs without hurting accuracy. Includes audit tools for Claude Code.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.16993" rel="noopener">From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM</a></strong> — arXiv cs.SE
+  Case study: nano-vLLM team moved from vibe-coding to verified-coding. Domain expert architects, AI drafts proofs, human audits, AI assembles verified components.
+  <em>Why it matters:</em> Concrete workflow for verification at scale: division of labor between human design, AI proof, human audit. Shows vibe-coding limits and verification strategy.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2604.22750" rel="noopener">How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks</a></strong> — arXiv cs.SE
+  Paper analyzes token consumption across twelve frontier LLMs in two coding-agent harnesses and four agentic tasks, addressing how agents spend tokens and which models are more efficient.
+  <em>Why it matters:</em> Essential for teams deploying coding agents to understand and predict token costs, enabling budget alerts and model selection based on efficiency metrics.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-agents-outpacing-testing/" rel="noopener">Your test suite got outpaced by AI coding agents: Here is how to catch up.</a></strong> — The New Stack
+  The New Stack discusses test suite strategies for teams using AI coding agents, citing an e-commerce example with 200 tests.
+  <em>Why it matters:</em> Direct guidance on test coverage strategy when agents accelerate code generation; practical patterns teams need to adopt to maintain reliability.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-coding-agent-autonomy/" rel="noopener">The 5 levels of AI coding agent autonomy end at verification</a></strong> — The New Stack
+  The New Stack outlines five levels of AI coding agent autonomy, with verification as the final level, addressing how much automation teams can safely enable.
+  <em>Why it matters:</em> Framework for thinking through autonomy vs. verification tradeoffs on your team; concrete levels help define guardrails for different agent workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.16085" rel="noopener">Rethinking Mutation Testing When the Natural Language Specification Is the Program</a></strong> — arXiv cs.SE
+  Paper proposing SpecMut: inject faults into NL specs, regenerate code, run tests, measure specification coverage. Maps killed mutants to spec clauses and tests.
+  <em>Why it matters:</em> Testing approach specifically for spec-driven development where code regenerates from specs. Tells you if tests actually verify what specs claim.</p>
+</li>
+<li>
+<p><strong><a href="https://latent.space/p/decision-models-security/" rel="noopener">Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</a></strong> — Latent Space
+  Latent Space tested Gemini, Jev, and Clef decision models for blocking hijacked tool calls without blocking legitimate ones.
+  <em>Why it matters:</em> If you run agentic coding workflows with tool calling, test which model best blocks adversarial inputs without false positives; affects reliability and security.</p>
+</li>
+</ul>
+<h2>Research</h2>
+<ul>
+<li><strong><a href="https://huggingface.co/papers/2612.16984" rel="noopener">Can Coding Agents Build Search Engines?</a></strong> — HF Daily Papers · 28 upvotes
+  Paper introducing Search-Engine Bench, first benchmark for evaluating coding agents' ability to build search engines. 47 realistic tasks across modern search stack.
+  <em>Why it matters:</em> Concrete way to measure whether coding agents handle end-to-end system design. Tests their capability on real infrastructure challenges beyond toy problems.</li>
+</ul>
+<footer>Summaries are AI-assisted; every link goes to the original. <a href="feed.xml">RSS feed</a></footer>
+</main></body></html>
