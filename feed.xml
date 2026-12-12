@@ -2,7 +2,78 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Fri 11 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-11.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-11.html</guid><pubDate>Fri, 11 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Sat 12 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-12.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-12.html</guid><pubDate>Sat, 12 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" rel="noopener"&gt;GPT-6.3 Astra&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50840628" rel="noopener"&gt;Show HN: Cekura – Benchmarking emotional intelligence in voice AI&lt;/a&gt;&lt;/strong&gt; — Hacker News · 81 points · 46 comments
+  Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" rel="noopener"&gt;Dario Amodei wants to destroy open LLMs through the TRACE Act?&lt;/a&gt;&lt;/strong&gt; — Hacker News · 2008 points · 969 comments · &lt;a href="https://news.ycombinator.com/item?id=50852005" rel="noopener"&gt;discussion&lt;/a&gt;
+  See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" rel="noopener"&gt;Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://twitter.com/jcenters/status/2131159012800626885" rel="noopener"&gt;Claude suspected I was removing DRM from Kindle books I own and shut itself down&lt;/a&gt;&lt;/strong&gt; — Hacker News · 461 points · 320 comments · &lt;a href="https://news.ycombinator.com/item?id=50855390" rel="noopener"&gt;discussion&lt;/a&gt;
+  Claude suspected I was removing DRM from Kindle books I own and shut itself down&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3" rel="noopener"&gt;0.177.3&lt;/a&gt;&lt;/strong&gt; — Codex releases
+  New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/51bodila/awesome-chatgpt-trading" rel="noopener"&gt;51bodila/awesome-chatgpt-trading&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 589
+  Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/machina-exm/machinas-ugc-studio" rel="noopener"&gt;machina-exm/machinas-ugc-studio&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 245
+  Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage) · TypeScript · topics: ai-agents, ai-ugc, antigravity, claude-code, open-source, ugc&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/bubugx/lumo" rel="noopener"&gt;bubugx/lumo&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 195
+  Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署 · Rust · topics: ai-agents, claude-code, codex, desktop-app, local-first, mcp&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/MANMAY01-bug/local-llm-chat-ui" rel="noopener"&gt;MANMAY01-bug/local-llm-chat-ui&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 223
+  Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys. · topics: ai, artificial-intelligence…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.346" rel="noopener"&gt;v2.1.346&lt;/a&gt;&lt;/strong&gt; — Claude Code releases
+  What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/" rel="noopener"&gt;[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode&lt;/a&gt;&lt;/strong&gt; — Latent Space
+  December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/" rel="noopener"&gt;datasette-graphql 3.2a0&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video .…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Other&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2509.24372" rel="noopener"&gt;Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning&lt;/a&gt;&lt;/strong&gt; — Hacker News · 211 points · 40 comments · also on Lobsters · &lt;a href="https://news.ycombinator.com/item?id=50855968" rel="noopener"&gt;discussion&lt;/a&gt;
+  Comments&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on" rel="noopener"&gt;How US and Chinese LLMs Build on Each Other&lt;/a&gt;&lt;/strong&gt; — Ahead of AI
+  Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Fri 11 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-11.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-11.html</guid><pubDate>Fri, 11 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;PayPal MCP Gateway Handles 3.6M Tool Calls across Nearly 200 Servers&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
@@ -2014,75 +2085,4 @@ list I keep for that.
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.12762" rel="noopener"&gt;Sage-Taiyi: A Metacognitive Architecture for Scientific Discovery&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 32 upvotes
   We introduce Sage-Taiyi, a metacognition-inspired architecture that uses accumulated scientific understanding to guide what to investigate next and how to investigate it. Through explicit monitoring and control, the system revises its understanding of evidence, assumptions…&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Mon 09 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-09.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-09.html</guid><pubDate>Mon, 09 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/9/hn-50421091/" rel="noopener"&gt;The Web Is More Than Enough, by Paul Ford&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  My comment on The Web Is More Than Enough, by Paul Ford — Hacker News. OK, this comment convinced me to give that a shot. Here's a thing I made in Three.js this morning -…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/" rel="noopener"&gt;parse_number() as a SQLite extension: C vs Rust&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Research: parse_number() as a SQLite extension: C vs Rust I was out walking the dog when I got curious about how easy/difficult it would be to write a SQLite C extension that adds a parse_number()…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/11/pinterest-journey/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Pinterest Replaces Journey Clustering with 4B Qwen3 LLM, Reports Improved Engagement&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
-  Pinterest has moved its user-journey inference system from a multi-stage clustering pipeline to a fine-tuned 4-billion-parameter language model, reporting a 1.1% improvement in email click-through and 1.3% higher push opens. By Matt Foster&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.09065" rel="noopener"&gt;MongoBench: Do LLMs Know What a MongoDB Query Will Do?&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  arXiv:2611.09065v1 Announce Type: new Abstract: LLM agents increasingly operate databases on their own: they generate queries and run them against live data. Two checks are commonly used to judge such an agent - whether it…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/Nanoutrolley/roblox-studio-mcp" rel="noopener"&gt;Nanoutrolley/roblox-studio-mcp&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 279
-  Model Context Protocol (MCP) server for Roblox Studio. Connect AI assistants (Claude, Cursor, Cline) to read object trees, automate Lua scripting, and run playtests safely. Open-source AI bridge. · Python · topics: ai-tools, automation, claude…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/dabingfy-dot/solo-to-team-skills" rel="noopener"&gt;dabingfy-dot/solo-to-team-skills&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 383
-  Skills for human-led AI teams: delegate tasks, verify evidence, explain steps clearly, and learn from real cases. 一个人统筹 AI 团队：派活、核证、清楚说明、经验复用。 · topics: agent-skills, ai-agents, collaboration, human-in-the-loop, workflow&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/kubai087/kubai-icons" rel="noopener"&gt;kubai087/kubai-icons&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 479
-  An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse them.…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/gogoymh/auto-ontology-mcp" rel="noopener"&gt;gogoymh/auto-ontology-mcp&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 241
-  NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed. · Python · topics: chatgpt, claude, mcp, mcp-server, model-context-protocol…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/9/details-summary/" rel="noopener"&gt;Hide your slop PR descriptions behind&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Most of the changes I make to my projects these days come in the form of PRs opened for me by Claude Code or Codex. The PR is my unit of work - I use…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers" rel="noopener"&gt;Goldman Sachs is pulling Claude Code from its bankers and traders&lt;/a&gt;&lt;/strong&gt; — Hacker News · 798 points · 424 comments · &lt;a href="https://news.ycombinator.com/item?id=50415628" rel="noopener"&gt;discussion&lt;/a&gt;
-  Goldman Sachs is pulling Claude Code from its bankers and traders&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://lobste.rs/s/umsitb/what_can_i_realistically_do_with_local_ai" rel="noopener"&gt;What can I realistically do with local AI on a Mac mini M5 Pro (48GB)?&lt;/a&gt;&lt;/strong&gt; — Lobsters
-  I just got a Mac mini with an M5 Pro (base CPU config) and 48GB of unified memory. I want to run as much AI locally as makes sense, but it's hard to separate what…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.08933" rel="noopener"&gt;DRAFT-Bench: Evaluating Frontier Agents Across the Professional Design Lifecycle&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  arXiv:2611.08933v1 Announce Type: new Abstract: Can frontier general-purpose agents understand client intent, explore creative directions, execute revisions, and prepare production deliverables? We introduce DRAFT-Bench (Design Reliability Across Feedback and Tasks), a lifecycle-oriented evaluation of requirement…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://latent.space/p/one_million_ai_engineer_special_how_stanford_teaches_ai-native_engineering_mihail_eric_monaco/" rel="noopener"&gt;[One Million AI Engineer Special] How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco&lt;/a&gt;&lt;/strong&gt; — Latent Space
-  What do you assign when a coding agent can finish last year’s homework in one prompt? In the second run of Stanford’s CS146S, Mihail Eric brought open-source maintainers into the course. Students have to learn…&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Research&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.08931" rel="noopener"&gt;LLM-Augmented Flow for Project Conformation and Task Complexity Evaluation Based on the TLM Framework&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  arXiv:2611.08931v1 Announce Type: new Abstract: The software development process, from inception to a working product or solution, can be divided into two major phases: discovery (Discovery) and delivery (Delivery). The Discovery is further subdivided into…&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Other&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://www.polso.info/why-i-will-not-be-using-llms-coding" rel="noopener"&gt;Why I will not be using LLMs in my coding&lt;/a&gt;&lt;/strong&gt; — Hacker News · 116 points · 232 comments · &lt;a href="https://news.ycombinator.com/item?id=50412591" rel="noopener"&gt;discussion&lt;/a&gt;
-  Why I will not be using LLMs in my coding&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
