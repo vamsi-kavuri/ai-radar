@@ -2,7 +2,78 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Sat 12 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-12.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-12.html</guid><pubDate>Sat, 12 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Sun 13 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-13.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-13.html</guid><pubDate>Sun, 13 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50859956" rel="noopener"&gt;Ask HN: Why doesn't Anthropic ship a software factory?&lt;/a&gt;&lt;/strong&gt; — Hacker News · 100 points · 136 comments
+  A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success. Why doesn’t Anthropic release a…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" rel="noopener"&gt;datasette-auth-atproto 0.1&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://openai.com/business/customer-stories/mozilla-firefox-security" rel="noopener"&gt;How Mozilla used GPT-6 Cyber to find 146 Firefox bugs&lt;/a&gt;&lt;/strong&gt; — OpenAI news
+  Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5" rel="noopener"&gt;0.178.0-alpha.5&lt;/a&gt;&lt;/strong&gt; — Codex releases
+  Release 0.178.0-alpha.5&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4" rel="noopener"&gt;0.178.0-alpha.4&lt;/a&gt;&lt;/strong&gt; — Codex releases
+  Release 0.178.0-alpha.4&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/hejingzhouai/geminidock" rel="noopener"&gt;hejingzhouai/geminidock&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 629
+  GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp;amp; CLI · Python · topics: ai-coding…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/51bodila/jailbreak-ai" rel="noopener"&gt;51bodila/jailbreak-ai&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 242
+  Remove refusals, AI slop, or sycophancy from Claude &amp;amp; GPT &amp;amp; Gemini (currently working, but please read README) + any open weight model in one command &amp;amp; prompt. · Python · topics: abliteration, gguf, heretic…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/ThinkOffApp/tensorfold-iphone" rel="noopener"&gt;ThinkOffApp/tensorfold-iphone&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 366
+  TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0. · Swift · topics: apple-silicon, ios, iphone, llm, local-llm, metal&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://no-slop-ui.dev/" rel="noopener"&gt;Show HN: No Slop UI&lt;/a&gt;&lt;/strong&gt; — Hacker News · 180 points · 122 comments · &lt;a href="https://news.ycombinator.com/item?id=50865101" rel="noopener"&gt;discussion&lt;/a&gt;
+  My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://lucumr.pocoo.org/2026/12/12/debugging-routers/" rel="noopener"&gt;Debugging Routers&lt;/a&gt;&lt;/strong&gt; — Armin Ronacher
+  I have been using Pi quite excessively for things that are not coding. In particular, troubleshooting. Because it runs in a terminal, you can have it running on remote servers trivially and even in recovery…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Other&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/McFredward/TableTop-Beamer" rel="noopener"&gt;TableTop-Beamer: Atmospheric projection mapping for tabletop board games&lt;/a&gt;&lt;/strong&gt; — Hacker News · 349 points · 72 comments · &lt;a href="https://news.ycombinator.com/item?id=50867196" rel="noopener"&gt;discussion&lt;/a&gt;
+  TableTop-Beamer: Atmospheric projection mapping for tabletop board games&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.tunbury.org/2026/12/02/zinc-fpga/" rel="noopener"&gt;Zinc: An OCaml Bytecode CPU on FPGA&lt;/a&gt;&lt;/strong&gt; — Hacker News · 134 points · 5 comments · &lt;a href="https://news.ycombinator.com/item?id=50869674" rel="noopener"&gt;discussion&lt;/a&gt;
+  Zinc: An OCaml Bytecode CPU on FPGA&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://seangoedecke.com/software-bugs-are-socially-constructed/" rel="noopener"&gt;Software bugs are socially constructed&lt;/a&gt;&lt;/strong&gt; — Sean Goedecke
+  Software bugs are socially constructed. They’re not “real” in the sense that speed and memory usage are. The speed of a software program is a brute fact about that program, totally independent 1 from any…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" rel="noopener"&gt;Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to "Sign in with Bluesky", or…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/openai/codex/releases/tag/rust-v0.177.4" rel="noopener"&gt;0.177.4&lt;/a&gt;&lt;/strong&gt; — Codex releases
+  Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sat 12 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-12.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-12.html</guid><pubDate>Sat, 12 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" rel="noopener"&gt;GPT-6.3 Astra&lt;/a&gt;&lt;/strong&gt; — Simon Willison
@@ -2016,73 +2087,4 @@ list I keep for that.
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/languages-and-frameworks/summary/promptfoo" rel="noopener"&gt;Promptfoo&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Trial · Languages And Frameworks
   Trial (moved in) · Languages And Frameworks · Technology Radar Vol. 35, November 2026. We put Promptfoo in Assess in 2023 for testing prompts. We still use it for evals, including agent tool calls and…&lt;/p&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Tue 10 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-10.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-10.html</guid><pubDate>Tue, 10 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/10/muse-ember/" rel="noopener"&gt;Introducing Our Smallest, Most Efficient Model: Muse Ember&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Introducing Our Smallest, Most Efficient Model: Muse Ember Meta AI just launched their entry in the Claude Haiku/GPT Luna category: Muse Ember, which they describe as: [...] our smallest and most efficient model designed for…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/" rel="noopener"&gt;Quoting Prompting Claude Fable 5.2&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Claude Fable 5.2 responds closely to what the prompt says about who owns the code it works on. In Anthropic’s testing on small coding tasks, when a prompt said nothing about ownership or presented the…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/10/yonkers-rises/" rel="noopener"&gt;Yonkers Rises&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Tool: Yonkers Rises I realized I didn't know where Yonkers was, so I looked it up on Google Maps and then, to help embed its location and shape in my head (and to try out…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/9/llm-anthropic/" rel="noopener"&gt;llm-anthropic 0.31&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Release: llm-anthropic 0.31 Anthropic released Fable 5.2 and Mythos 5.2 today. Fable 5.2 is currently ranked first on Artificial Analysis . Anthropic say it "solved two open problems in the physics of black holes", so…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener"&gt;Claude Fable 5.2 and Mythos 5.2&lt;/a&gt;&lt;/strong&gt; — Hacker News · 978 points · 6 comments · &lt;a href="https://news.ycombinator.com/item?id=50429906" rel="noopener"&gt;discussion&lt;/a&gt;
-  Claude Fable 5.2 and Mythos 5.2&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://artificialanalysis.ai/models/claude-fable-5-2" rel="noopener"&gt;Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far&lt;/a&gt;&lt;/strong&gt; — Hacker News · 353 points · 255 comments · &lt;a href="https://news.ycombinator.com/item?id=50431144" rel="noopener"&gt;discussion&lt;/a&gt;
-  Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/Dodaios/ste80-humanizer" rel="noopener"&gt;Dodaios/ste80-humanizer&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 234
-  STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared. · Python · topics: agent-skills, ai-writing, asd-ste100, claude-code, claude-skills, codex&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50427934" rel="noopener"&gt;Show HN: DBDelve – Open-Source DB Client Made with Rust and GPUI&lt;/a&gt;&lt;/strong&gt; — Hacker News · 114 points · 41 comments
-  Hi HN, I’m Shayan and a few months ago I started building a DB Client DBDelve with a focus on performance and just making something that feels good to use (in the spirit of Zed…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/smokeeaasd/flawless-ui-ux" rel="noopener"&gt;smokeeaasd/flawless-ui-ux&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 208
-  A UI/UX skill for coding agents to build distinctive, usable interfaces. · JavaScript · topics: accessibility, agent-skills, ai-agents, anti-slop, codex, design-systems&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/dhruvthakur11/youtube-ai-video-editing-system" rel="noopener"&gt;dhruvthakur11/youtube-ai-video-editing-system&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 481
-  Eyeline teleprompter meets editing agents: JSON-driven animation and motion graphics workflow · HTML · topics: ai-agents, ai-video-editing, animation, claude-design, design, motion-graphics&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/nengong/download-anything" rel="noopener"&gt;nengong/download-anything&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 207
-  面向 AI Agent 与终端的全能下载与归档工具 / All-in-one CLI &amp;amp; Skill to download anything: videos, docs, cloud drives, music, papers &amp;amp; books · Python · topics: ai-agent, claude-code, cli, downloader, media-crawler, obsidian&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.321" rel="noopener"&gt;v2.1.321&lt;/a&gt;&lt;/strong&gt; — Claude Code releases
-  What's changed Added Claude Fable 5.2 ( claude-fable-5-2 ), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads Added --settings &amp;lt;file&amp;gt; to claude remote-control , which applies a settings…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.12886" rel="noopener"&gt;Reframe: Observation-Aligned Multi-Teacher On-Policy Distillation for Agentic Visual Reasoning&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 31 upvotes
-  Agentic reinforcement learning (RL) and multi-teacher on-policy distillation (MOPD) offer complementary routes to post-training. For visual agents, however, tool use presents two related challenges. Models may overlook useful tool-returned observations, while poorly grounded actions can…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/presentations/scaling-multi-agent-llm-batch/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Presentation: Batch Intelligence at Scale: Cost-Efficient Multi-Agent LLM Workflows with Built-In Resilience&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
-  Aditya Mulik explains how Walmart Global Tech deployed multi-agent LLM workflows across 4,700 stores for nightly batch inventory forecasting. He discusses tackling production hurdles - schema violations, cross-department data mismatches, and network drops - via…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Research&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.12762" rel="noopener"&gt;Sage-Taiyi: A Metacognitive Architecture for Scientific Discovery&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 32 upvotes
-  We introduce Sage-Taiyi, a metacognition-inspired architecture that uses accumulated scientific understanding to guide what to investigate next and how to investigate it. Through explicit monitoring and control, the system revises its understanding of evidence, assumptions…&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
