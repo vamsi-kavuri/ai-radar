@@ -2,7 +2,78 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Sun 13 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-13.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-13.html</guid><pubDate>Sun, 13 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Mon 14 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-14.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-14.html</guid><pubDate>Mon, 14 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" rel="noopener"&gt;GPT-6.3 Astra is a beast at video creation and 3D modeling&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and…&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/O2eg/prompt-and-agent-engineering" rel="noopener"&gt;O2eg/prompt-and-agent-engineering&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 604
+  A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review. · Python · topics: agent-skills, agentic-coding, ai-agents, code-review, context-engineering…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/Intelfy-Co/virality-skills" rel="noopener"&gt;Intelfy-Co/virality-skills&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 342
+  Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do. · Python · topics: agent-skills…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/AFangTeam/TriBody-Agents" rel="noopener"&gt;AFangTeam/TriBody-Agents&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 240
+  Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。 · Python · topics: 3d-visualization, ai-agents, claude, cockpit, codex, developer-tools&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/" rel="noopener"&gt;shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://vurt.org/articles/leaving-canonical/" rel="noopener"&gt;I’m leaving Canonical and planning to support open source software in Namibia&lt;/a&gt;&lt;/strong&gt; — Hacker News · 514 points · 125 comments · &lt;a href="https://news.ycombinator.com/item?id=50882876" rel="noopener"&gt;discussion&lt;/a&gt;
+  I’m leaving Canonical and planning to support open source software in Namibia&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://lasergrid.app/?from=rd-hn2" rel="noopener"&gt;Show HN: A logic puzzle game where you guide lasers with mirrors and portals&lt;/a&gt;&lt;/strong&gt; — Hacker News · 129 points · 73 comments · &lt;a href="https://news.ycombinator.com/item?id=50854572" rel="noopener"&gt;discussion&lt;/a&gt;
+  The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/" rel="noopener"&gt;AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors&lt;/a&gt;&lt;/strong&gt; — Hacker News · 637 points · 208 comments · &lt;a href="https://news.ycombinator.com/item?id=50869724" rel="noopener"&gt;discussion&lt;/a&gt;
+  AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.air.security/blog-posts/ai-hulud" rel="noopener"&gt;AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading&lt;/a&gt;&lt;/strong&gt; — Hacker News · 103 points · 67 comments · &lt;a href="https://news.ycombinator.com/item?id=50879674" rel="noopener"&gt;discussion&lt;/a&gt;
+  AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/" rel="noopener"&gt;A Language For Nobody&lt;/a&gt;&lt;/strong&gt; — Armin Ronacher · also on Lobsters
+  Earlier in the year I wrote about what a language for agents . The basic premise was that there would be languages for agents and probably that they take quite a bit of Go and…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.18255" rel="noopener"&gt;Beyond Performance: Evaluating LLM Explanations and Errors in CrowdRE Requirement Classification&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  arXiv:2612.18255v1 Announce Type: new Abstract: CrowdRE leverages digital platforms to collect requirements from diverse stakeholders, but the resulting heterogeneous and unstructured data make manual classification labor-intensive and prone to errors. Although LLMs have shown promise…&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Research&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.17523" rel="noopener"&gt;Decide Whether to Scan, Not Which Rules: A Cost Study of Selective Static Security Analysis and LLM Selectors in CI&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  arXiv:2612.17523v1 Announce Type: new Abstract: Static application security testing (SAST) tools are typically integrated into continuous integration (CI) pipelines and run all rules on every commit. Limiting execution to rules relevant to a specific change…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.18102" rel="noopener"&gt;CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  arXiv:2612.18102v1 Announce Type: cross Abstract: LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.18450" rel="noopener"&gt;ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  arXiv:2612.18450v1 Announce Type: cross Abstract: Large language models have been used for a variety of software engineering tasks. Existing benchmarks assess these models mostly based on the correctness of their answers. However, such an assessment…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Industry &amp;amp; adoption&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/" rel="noopener"&gt;AI cyberattacks will be good for software engineers&lt;/a&gt;&lt;/strong&gt; — Sean Goedecke
+  The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant that existing fortifications had to be completely redesigned and rebuilt. Thin stone walls were replaced with thick…&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sun 13 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-13.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-13.html</guid><pubDate>Sun, 13 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50859956" rel="noopener"&gt;Ask HN: Why doesn't Anthropic ship a software factory?&lt;/a&gt;&lt;/strong&gt; — Hacker News · 100 points · 136 comments
@@ -2016,75 +2087,4 @@ list I keep for that.
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://ghuntley.com/answer/" rel="noopener"&gt;the answer to ai is engineering&lt;/a&gt;&lt;/strong&gt; — Geoffrey Huntley
   I gave a talk at AI DevCon New York about why security take-off is the new normal, why you don't need most open-source libraries anymore, and how a Nix overlay lets you patch the whole…&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Wed 11 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-11.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-11.html</guid><pubDate>Wed, 11 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.14210" rel="noopener"&gt;Tree-Ising: Repairing Language Models with Bit-Level Ising Edits&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 37 upvotes
-  Weight-space programming, introduced in recent MIT work by Takehi et al., enables a frontier LLM agent to read a network's weights and write a repair. Their GPT-6 Astra agent corrected the reasoning loops of Qwen3.5-0.8B…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/10/llm-gemini/" rel="noopener"&gt;llm-gemini 0.36&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Release: llm-gemini 0.36 Gemini 4 Carbon was announced two weeks ago for "a subset of cyber defenders", but today it's available to everyone else . This is Google's best ever Gemini, priced at $2/million input…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/alexeyw/lot-map" rel="noopener"&gt;alexeyw/lot-map&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 205
-  A live map beside the chat that shows what Claude Code is doing: tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in five languages. · TypeScript · topics…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/TIGER-AI-Lab/WebsiteBench" rel="noopener"&gt;TIGER-AI-Lab/WebsiteBench&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 214
-  Can AI agents rebuild websites through browser exploration? · Python · topics: agent-evaluation, ai, ai-agents, benchmark, benchmarking, browser-automation&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/nishant-Tiwari24/cracked" rel="noopener"&gt;nishant-Tiwari24/cracked&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 224
-  Skills for getting hired. Company-wise mock interviews, OAs with hidden tests and brutal resume roasts for 470+ companies, straight from your terminal. · TypeScript · topics: agent-skills, ai-agents, ats, career, claude-code, claude-skills&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/tools/summary/openresearch-cli-orx" rel="noopener"&gt;OpenResearch CLI (orx)&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Assess · Tools
-  Assess (new) · Tools · Technology Radar Vol. 35, November 2026. OpenResearch CLI (orx) is an open-source harness that turns coding agents such as Claude Code into research agents that run experiments in parallel. Each…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/GoogleChrome/modern-web-guidance" rel="noopener"&gt;Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives&lt;/a&gt;&lt;/strong&gt; — Hacker News · 387 points · 121 comments · &lt;a href="https://news.ycombinator.com/item?id=50443812" rel="noopener"&gt;discussion&lt;/a&gt;
-  Browsers natively handle a lot of what used to take 50 lines of JS (or a dependency): &lt;code&gt;CSS.highlights&lt;/code&gt; for text range highlighting without &amp;lt;span&amp;gt;s everywhere, &lt;code&gt;&amp;amp;lt;dialog&amp;amp;gt;&lt;/code&gt; and showModal() give you backdrops and ideal focus management…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://martinfowler.com/fragments/2026-11-10.html" rel="noopener"&gt;Fragments: November 10&lt;/a&gt;&lt;/strong&gt; — Martin Fowler
-  It’s that time of the year when the November Thoughtworks Technology Radar appears. Again my colleagues have taken a sweep of the technologies that our teams have used in the field, and pulled together a…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.12885" rel="noopener"&gt;World In-Context Learning for Agentic Robot Manipulation&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 46 upvotes
-  Trained action policies write manipulation skill into network weights, tying what is learned to the distribution it is learned from. In-context learning (ICL) avoids this coupling but has not matched trained policies, because a demonstration…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.14320" rel="noopener"&gt;Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 41 upvotes
-  External memory enables LLM agents to improve from experience by distilling trajectories of past tasks into concise lessons for new tasks. However, memory can also lead to memory-induced degradation, where an agent fails on tasks…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/9/mysterious-beeps/" rel="noopener"&gt;Locating the source of a mysterious beep with Claude&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Our house has a box room, full of boxes that we still haven't unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping . The beeps were far…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://latent.space/p/resend/" rel="noopener"&gt;Designing for Agents — Zeno Rocha, Resend&lt;/a&gt;&lt;/strong&gt; — Latent Space
-  Where does answer engine optimization (AEO) end and agent experience begin? Inside Resend, from the docs that help Claude Code pick an email API to the tools it uses to send.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://seangoedecke.com/glue-work-is-still-harmful-in-the-age-of-ai/" rel="noopener"&gt;Glue work is still harmful in the age of AI&lt;/a&gt;&lt;/strong&gt; — Sean Goedecke
-  I am not a believer in glue work 1 . Processes that can only be sustained by the unrewarded sacrifice of engineers ought to die. Now that LLMs are writing most of our code, does…&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.12426" rel="noopener"&gt;dNaViT: Discrete Codes are General-Purpose Visual Representations&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 30 upvotes
-  Discrete autoregressive modeling, notably through next-token prediction, has become a cornerstone of modern language models. Extending this paradigm to vision allows visual and language models to converge on a unified framework, thereby fostering shared methodology…&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/radar/languages-and-frameworks/summary/promptfoo" rel="noopener"&gt;Promptfoo&lt;/a&gt;&lt;/strong&gt; — Thoughtworks Radar · Trial · Languages And Frameworks
-  Trial (moved in) · Languages And Frameworks · Technology Radar Vol. 35, November 2026. We put Promptfoo in Assess in 2023 for testing prompts. We still use it for evals, including agent tool calls and…&lt;/p&gt;
-&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
