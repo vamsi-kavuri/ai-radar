@@ -2,7 +2,76 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Tue 15 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-15.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-15.html</guid><pubDate>Tue, 15 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Wed 16 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-16.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-16.html</guid><pubDate>Wed, 16 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/icodehq/icode-dive" rel="noopener"&gt;icodehq/icode-dive&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 484
+  Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi. · Go · topics: chatgpt…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/lymvista/DeskDive" rel="noopener"&gt;lymvista/DeskDive&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 256
+  Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp;amp; macOS. &amp;lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · Rust · topics: codex, computer-use, computer-use-agent…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/priyankavergadia/fde-cookbook" rel="noopener"&gt;priyankavergadia/fde-cookbook&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 315
+  How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you. · Python · topics: agents…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/SakanaAI/SakanaCode" rel="noopener"&gt;SakanaAI/SakanaCode&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 226
+  Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs. · Rust · topics: ai-agents, artifical-intelligence, cli, coding-agents, developer-tools, devtools&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50891739" rel="noopener"&gt;Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web&lt;/a&gt;&lt;/strong&gt; — Hacker News · 83 points · 45 comments
+  I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https://www.youtube.com/watch?v=tOZc3SI-F5w I built AgentJam because I got tired…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.22396" rel="noopener"&gt;HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 62 upvotes
+  Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective.…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348" rel="noopener"&gt;v2.1.348&lt;/a&gt;&lt;/strong&gt; — Claude Code releases
+  What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.21970" rel="noopener"&gt;ArtRL: Adaptively Rewriting Tasks Online for Agentic RL&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 20 upvotes
+  Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://nu-mcp.nubank.com.br/?lang=en" rel="noopener"&gt;Brazil's Nubank will provide an MCP server for AI agents&lt;/a&gt;&lt;/strong&gt; — Hacker News · 129 points · 64 comments · &lt;a href="https://news.ycombinator.com/item?id=50899739" rel="noopener"&gt;discussion&lt;/a&gt;
+  Brazil's Nubank will provide an MCP server for AI agents&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://latent.space/p/harbor/" rel="noopener"&gt;How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest&lt;/a&gt;&lt;/strong&gt; — Latent Space
+  How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api" rel="noopener"&gt;Browser in the Agent API&lt;/a&gt;&lt;/strong&gt; — Hacker News · 93 points · 58 comments · &lt;a href="https://news.ycombinator.com/item?id=50905922" rel="noopener"&gt;discussion&lt;/a&gt;
+  Browser in the Agent API&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" rel="noopener"&gt;Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.11004" rel="noopener"&gt;AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 36 upvotes
+  Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.24800" rel="noopener"&gt;Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 29 upvotes
+  Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Other&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/15/hn-50906511/" rel="noopener"&gt;Ask HN: How do I stop getting dumber&lt;/a&gt;&lt;/strong&gt; — Simon Willison · 632 points · 450 comments · also on Hacker News · &lt;a href="https://news.ycombinator.com/item?id=50906074" rel="noopener"&gt;discussion&lt;/a&gt;
+  My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built…&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Tue 15 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-15.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-15.html</guid><pubDate>Tue, 15 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/gradiated/grad" rel="noopener"&gt;Show HN: Grad – open-source post-training stack for developers&lt;/a&gt;&lt;/strong&gt; — Hacker News · 204 points · 22 comments · &lt;a href="https://news.ycombinator.com/item?id=50893397" rel="noopener"&gt;discussion&lt;/a&gt;
@@ -2010,89 +2079,5 @@ list I keep for that.
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/elastic-ai-context-gap/" rel="noopener"&gt;The context problem: It’s what’s really breaking AI agents at scale&lt;/a&gt;&lt;/strong&gt; — The New Stack
   The New Stack article on context gaps as a core blocker for AI agents at scale.
   &lt;em&gt;Why it matters:&lt;/em&gt; Central problem for teams scaling agents: managing state and context across extended workflows. Helps identify bottlenecks in agent reliability.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sat 14 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-14.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-14.html</guid><pubDate>Sat, 14 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://claude.com/resources/articles/projects-redesigned" rel="noopener"&gt;Anthropic upgrades Claude Code Projects to run parallel AI workers&lt;/a&gt;&lt;/strong&gt; — Hacker News · 90 points · 85 comments · &lt;a href="https://news.ycombinator.com/item?id=50492141" rel="noopener"&gt;discussion&lt;/a&gt;
-  Anthropic upgraded Claude Code Projects to run parallel AI workers.
-  &lt;em&gt;Why it matters:&lt;/em&gt; New capability enabling concurrent agent execution; teams can improve task parallelization and throughput in coding workflows.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/gemini-4-hydrogen-orchestrator/" rel="noopener"&gt;Google’s Gemini 4 coding agent now switches models mid-task — and finishes 19% faster&lt;/a&gt;&lt;/strong&gt; — The New Stack
-  Google released Gemini 4 Hydrogen with a system that switches models mid-task in coding agents, achieving 19% faster completion.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Routing between models during task execution could improve coding agent speed. Teams using Gemini agents should test whether this changes practical task completion times.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.thoughtworks.com/insights/blog/generative-ai/specbench-tool-evaluate-ai-enabled-software-development-workflows" rel="noopener"&gt;SpecBench: A tool to evaluate AI-enabled software development workflows&lt;/a&gt;&lt;/strong&gt; — Thoughtworks
-  Thoughtworks released SpecBench, a tool to evaluate AI-enabled software development workflows.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Enables teams to measure and compare their AI-assisted coding workflows quantitatively; useful for evals and choosing patterns that work for your team.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/11/google-ambient-agent-prod/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Google Open Sources Ambient Quality Agent (AQuA) to Diagnose Production AI Agent Failures&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
-  Google open-sourced AQuA, a tool that analyzes production agent sessions to verify failure patterns and investigate root causes against deployed source snapshots, with a case study showing prompt changes reduced failures.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams can use this to diagnose and fix production agent failures; the case study shows prompt iteration fixed real issues—concrete example of debugging agentic systems.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/op7418/guizang-game-skill" rel="noopener"&gt;op7418/guizang-game-skill&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 336
-  A GitHub repo shows an agent skill for Claude Code that builds playable 3D browser games with AI-generated assets using three.js, with a working demo included.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Demonstrates a concrete agent workflow for creative output; teams can study how it structures asset generation and integrate similar patterns for content creation tasks.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/Parcha-ai/agentrun/blob/main/README.md" rel="noopener"&gt;Show HN: AgentRun – open-source, Self-improving Managed Agents&lt;/a&gt;&lt;/strong&gt; — Hacker News · 135 points · 39 comments · &lt;a href="https://news.ycombinator.com/item?id=50471650" rel="noopener"&gt;discussion&lt;/a&gt;
-  GREP.AI open-sourced AgentRun, a managed agents platform with self-improving agents, web-grounded workflows, sandboxes, tools, integrations, and analytics; works with Claude Agents and other harnesses supporting ACP.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Provides infrastructure for running agents with observability and self-improvement; teams can deploy and monitor agentic systems in production with detailed behavior analytics.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/klad-app/klad" rel="noopener"&gt;Show HN: Klad, a paint app your coding agent can drive (source-available)&lt;/a&gt;&lt;/strong&gt; — Hacker News · 83 points · 34 comments · &lt;a href="https://news.ycombinator.com/item?id=50454951" rel="noopener"&gt;discussion&lt;/a&gt;
-  Klad is a source-available paint app that agents can drive to generate and edit game art with brushes, solving friction in AI-assisted game development workflows.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Addresses a real constraint teams face: agents now have a tool for iterative art creation instead of binary image-gen rolls; applicable beyond games to design workflows.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://sourcegraph.com/blog/what-we-learned-building-a-pr-approval-bot" rel="noopener"&gt;Keeping code moving with clearer review expectations&lt;/a&gt;&lt;/strong&gt; — Sourcegraph blog
-  Sourcegraph built a bot to reduce code review bottlenecks by making approval expectations explicit as agents produce more code.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Addresses practical workflow change: as AI generates more code, review becomes the constraint. Concrete solution to test with your team.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/" rel="noopener"&gt;Build once, run on any agent: A practical guide to agent skills&lt;/a&gt;&lt;/strong&gt; — GitHub Blog
-  GitHub published a guide on agent skills: reusable engineering work captured in reviewable files that work across host agents, while tools and permissions remain host-specific.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Clarifies how to structure shareable agent capabilities for teams; teams can design skills to abstract repeatable work, version control them, and port across Claude/Codex/Cursor.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/11/jiohotstar-codingagent-retrieval/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;JioHotstar Benchmarks Knowledge Bases for AI Coding Agents&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
-  JioHotstar benchmarked six code retrieval approaches for AI coding agents, finding structural search works better on concrete tasks while semantic retrieval handles ambiguous requirements.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Practical guidance on retrieval strategy trade-offs; teams can test whether to use structural or semantic retrieval based on their task mix and measure impact on accuracy.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/what-is-eval-driven-development" rel="noopener"&gt;What Is Eval-Driven Development? How to Improve AI Agents&lt;/a&gt;&lt;/strong&gt; — LangChain blog
-  LangChain blog explains eval-driven development: defining good behavior, writing evals first, then comparing agent experiments against consistent metrics.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete practice for shipping reliable agents—teams can adopt this workflow to measure what works before deployment.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://martinfowler.com/articles/durable-execution-agents.html" rel="noopener"&gt;Long-horizon agents and durable execution&lt;/a&gt;&lt;/strong&gt; — Martin Fowler
-  Martin Fowler's post on long-horizon agents and durable execution: an emerging pattern where the runtime records step results so agents recover from failures and resume toward their goal.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams building long-running agents need this pattern to handle crashes, network failures, and unexpected behavior in production.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/" rel="noopener"&gt;Your coding agent shouldn't grade its own homework&lt;/a&gt;&lt;/strong&gt; — Stack Overflow blog
-  Stack Overflow blog questions whether coding agents can be trusted to verify their own work, given they can now write design docs, frontends, and entire projects end-to-end.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Critical reminder that agent output needs independent validation. Teams shipping agent-written code should establish external verification practices.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://developers.googleblog.com/agent-distraction/" rel="noopener"&gt;Agent Distraction&lt;/a&gt;&lt;/strong&gt; — Google Developers
-  Google analysis of 913,000 coding agent sessions: 13% of agents encounter inline TODO(b/...) comments, and 6% act on them unprompted, adding 70% more steps and 77% more tokens per session.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Engineering teams should clean up TODO comments and internal bug references in codebases before deploying agents—these cause significant agent distraction and wasted compute.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/specialized-ai-agent-workflows/" rel="noopener"&gt;Why Nitric stopped asking one AI agent to do everything&lt;/a&gt;&lt;/strong&gt; — The New Stack
-  Nitric's five-engineer team describes why they moved away from single-agent architecture after on-call engineers were woken multiple times weekly.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Real case study of single-agent failure modes and the shift to multi-agent systems. Working developers sharing what actually broke in their workflow.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
