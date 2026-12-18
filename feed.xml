@@ -2,7 +2,74 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Thu 17 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-17.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-17.html</guid><pubDate>Thu, 17 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Fri 18 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-18.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-18.html</guid><pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.29238" rel="noopener"&gt;WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 51 upvotes
+  World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.29408" rel="noopener"&gt;AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 23 upvotes
+  Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.27404" rel="noopener"&gt;COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 44 upvotes
+  Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.29160" rel="noopener"&gt;ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 39 upvotes
+  Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" rel="noopener"&gt;v2.1.352&lt;/a&gt;&lt;/strong&gt; — Claude Code releases
+  What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://hamel.dev/blog/posts/benchmarks/" rel="noopener"&gt;Lies, Damned Lies, and AI Benchmarks&lt;/a&gt;&lt;/strong&gt; — Hamel Husain
+  Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/" rel="noopener"&gt;llm-openai-via-codex 0.1a1&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/" rel="noopener"&gt;UK mountains in the Grand Canyon&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.anthropic.com/conjectures" rel="noopener"&gt;Claude Conjectures&lt;/a&gt;&lt;/strong&gt; — Hacker News · 614 points · 366 comments · &lt;a href="https://news.ycombinator.com/item?id=50938868" rel="noopener"&gt;discussion&lt;/a&gt;
+  Claude Conjectures&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/web-casa/divemakeup" rel="noopener"&gt;web-casa/divemakeup&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 454
+  Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp;amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp;amp; MCP. · Go · topics…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/A7s-AI/a7s-builder" rel="noopener"&gt;A7s-AI/a7s-builder&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 541
+  Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments &amp;amp; A7s Analytics. (MIT) · TypeScript · topics: ai-agents, claude-code, cloudflare-d1, cloudflare-workers, codex, mcp&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/rustyardorg/rustyard" rel="noopener"&gt;rustyardorg/rustyard&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 277
+  Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/witnesstodark/broken-sky" rel="noopener"&gt;witnesstodark/broken-sky&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 211
+  World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it. · C++ · topics: ai-agents, claude, game-development, mmorpg, multiplayer, open-source-game&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/18/hang-xu/" rel="noopener"&gt;Quoting Hang Xu&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of…&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/18/gilad-edelman/" rel="noopener"&gt;Quoting Gilad Edelman&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally…&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Thu 17 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-17.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-17.html</guid><pubDate>Thu, 17 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50927814" rel="noopener"&gt;I don't want your goddamn Claude output&lt;/a&gt;&lt;/strong&gt; — Hacker News · 1623 points · 730 comments
@@ -2038,59 +2105,5 @@ list I keep for that.
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://openai.com/business/customer-stories/revolut" rel="noopener"&gt;How Revolut raises ambition without lowering the bar&lt;/a&gt;&lt;/strong&gt; — OpenAI news
   Revolut published a case study showing how they use OpenAI models and Codex to cut coding time by 30-60%, scale financial crime investigations, and maintain security standards.
   &lt;em&gt;Why it matters:&lt;/em&gt; Real fintech example with concrete metrics shows what code velocity gains are possible with AI tools and how to maintain security alongside adoption.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Mon 16 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-16.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-16.html</guid><pubDate>Mon, 16 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/11/aws-emulator-agents/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;AWS Open-Sources Emulator for Local Testing of 200+ Services by Coding Agents&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
-  AWS released an open-source emulator for local testing against 200+ AWS services without an account, with fidelity scores and documented limits, designed for coding agents.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Enables teams to test agentic code against realistic AWS APIs locally before deployment, reducing friction in agent development and testing workflows.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/15/datasette-agent/" rel="noopener"&gt;datasette-agent 0.6a0&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Simon Willison released datasette-agent 0.6a0, adding agent prompt to Datasette homepage with table and query hash-mentions.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Data-driven agents can now ask questions about structured data via CLI or web interface; useful for teams exploring agent patterns.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.producthunt.com/products/stateweave" rel="noopener"&gt;StateWeave&lt;/a&gt;&lt;/strong&gt; — Product Hunt AI
-  StateWeave is a tool for testing AI agents against working clones of applications they interact with.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Provides realistic testing environment for agent behavior without hitting production systems; teams can validate agentic workflows before deployment.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/15/datasette-apps/" rel="noopener"&gt;datasette-apps 0.4a0&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Datasette Apps 0.4a0 adds URL fragment linking and scheme reporting, letting sandboxed apps query data and reference each other.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Demonstrates composable AI-generated applications that can link and coordinate—useful pattern for multi-step agent tasks.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2609.11728" rel="noopener"&gt;Reproducibility in the Age of Agentic AI: Context Engineering at the Timescale of a Codebase&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  Argues that reproducible research practices constitute context engineering for AI coding agents. Claims agents reduce costs of maintaining tests, commit histories, repository structure, and decision records while enabling immediate verification.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Reframes reproducibility as a productivity lever for agent teams; suggests concrete artifacts (tests, commit histories, decision records) that agents can maintain at lower cost than humans.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/11/uber-secure-ai-framework/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Uber's Secure AI Framework Governs Autonomous AI Agents across Their Lifecycle&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
-  Uber Engineering describes a framework to govern autonomous AI agent actions by validating whether an agent's action aligns with user intent, purpose, permissions, and context.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Practical approach to controlling agent behavior in production; teams can evaluate whether their own agents have similar safeguards against unintended actions.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Research&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.17440" rel="noopener"&gt;Interpreting Coding Agents Through Their Behavioral Trajectories&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  Analysis of 143,209 agent execution trajectories across 125 configurations mapping low-level traces to high-level actions—repository search, file edit, test execution.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Reveals what behaviors agents actually perform; useful for diagnosing why agents succeed or fail and optimizing prompts and workflows.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2503.22821" rel="noopener"&gt;Identifying and Mitigating API Misuse in Large Language Models&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  Large-scale study identifying and categorizing API misuse patterns in LLM-generated code across Python and Java using StarCoder, Qwen, and other models.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Reveals systematic failures in how code models use library APIs; teams can use findings to improve prompting, testing, and vetting of agent-generated code.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2610.00890" rel="noopener"&gt;Cross-Benchmark Transfer from RL on Agentic Coding Tasks&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  Studies whether reinforcement learning on expert-built agentic coding tasks improves performance on tasks where models typically fail in the last mile, testing transfer across benchmarks with Kimi K2.7 Code.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Demonstrates that RL can close gaps in agent reliability on incomplete features and missed requirements; teams can explore similar post-training approaches to improve agent quality.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
