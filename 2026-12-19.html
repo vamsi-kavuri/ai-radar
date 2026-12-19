@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Radar · Sat 19 Dec 2026</title><link rel="alternate" type="application/rss+xml" title="AI Engineering Radar" href="feed.xml"><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--link:#1f5fbf;--rule:#e4e2dc}
+@media (prefers-color-scheme: dark){:root{--bg:#141416;--fg:#ececef;--muted:#a1a1a8;--link:#8ab4ff;--rule:#2c2c31}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
+a{color:var(--link)}h1{font-size:1.6rem;line-height:1.25;margin:.2rem 0 1rem}
+h2,h3{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--rule)}
+li{margin:0 0 1rem}ul{padding-left:1.2rem}nav,footer,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem}
+code{font-size:.85em;word-break:break-word}
+</style></head><body><main>
+<nav><a href="index.html">All days</a> <a href="2026-12-18.html">← 2026-12-18</a></nav>
+<h1>AI Engineering Radar · Sat 19 Dec 2026</h1>
+<p class="muted">15 links worth a look</p>
+<h2>Models &amp; releases</h2>
+<ul>
+<li><strong><a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/" rel="noopener">datasette-unsafe-root-for-all 0.1a0</a></strong> — Simon Willison
+  Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { "id" : "root" } I found myself wanting this for my…</li>
+</ul>
+<h2>Tools &amp; repos</h2>
+<ul>
+<li><strong><a href="https://github.com/xuliang2024/lowb" rel="noopener">xuliang2024/lowb</a></strong> — GitHub new repos · ★ 681
+  AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription &amp; API relay price comparison tracker. · TypeScript · topics: ai, ai-agent, ai-pricing, ai-subscription, api-relay…</li>
+</ul>
+<h2>Agentic coding &amp; workflows</h2>
+<ul>
+<li>
+<p><strong><a href="https://huggingface.co/papers/2612.29005" rel="noopener">Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction</a></strong> — HF Daily Papers · 42 upvotes
+  In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing…</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" rel="noopener">v2.1.353</a></strong> — Claude Code releases
+  What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a…</p>
+</li>
+<li>
+<p><strong><a href="https://latent.space/p/databricks-unity-ontology/" rel="noopener">The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology</a></strong> — Latent Space
+  Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.</p>
+</li>
+<li>
+<p><strong><a href="https://www.langchain.com/blog/august-2026-langchain-newsletter" rel="noopener">August 2026: LangChain Newsletter — Managed Agents, LLM Gateway, and More</a></strong> — LangChain blog
+  Managed Agents and LLM Gateway hit public beta, plus Deep Agents v0.7, Tuned Evaluators, Bring Your Own Cloud on AWS, and LangSmith Engine upgrades.</p>
+</li>
+<li>
+<p><strong><a href="https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/" rel="noopener">Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents</a></strong> — Google Developers
+  Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow…</p>
+</li>
+<li>
+<p><strong><a href="https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/" rel="noopener">Evaluating sandbox agents with Harbor on Gemini platform</a></strong> — Google Developers
+  When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service…</p>
+</li>
+<li>
+<p><strong><a href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/" rel="noopener">datasette-enrichments-re2 0.2a0</a></strong> — Simon Willison
+  Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected…</p>
+</li>
+</ul>
+<h2>Practices &amp; patterns</h2>
+<ul>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=50953555" rel="noopener">Ask HN: Intentional Typos on HN?</a></strong> — Hacker News · 87 points · 168 comments
+  Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due…</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/papers/2612.29132" rel="noopener">Recurva: Explicit Recursive Self-Improvement via Nested Loops</a></strong> — HF Daily Papers · 48 upvotes
+  Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish…</p>
+</li>
+<li>
+<p><strong><a href="https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/" rel="noopener">Self evolving AI in practice: Six emerging enterprise patterns</a></strong> — Google Developers
+  This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for…</p>
+</li>
+</ul>
+<h2>Research</h2>
+<ul>
+<li>
+<p><strong><a href="https://huggingface.co/papers/2612.28817" rel="noopener">ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</a></strong> — HF Daily Papers · 78 upvotes
+  How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two…</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/papers/2612.29072" rel="noopener">PEAR-Go: Learning to Use Robots Efficiently</a></strong> — HF Daily Papers · 42 upvotes
+  Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward.…</p>
+</li>
+</ul>
+<h2>Other</h2>
+<ul>
+<li><strong><a href="https://github.com/V3sr/chonk.cpp" rel="noopener">Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</a></strong> — Hacker News · 329 points · 100 comments · <a href="https://news.ycombinator.com/item?id=50956530" rel="noopener">discussion</a>
+  Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</li>
+</ul>
+<footer>Summaries are AI-assisted; every link goes to the original. <a href="feed.xml">RSS feed</a></footer>
+</main></body></html>
