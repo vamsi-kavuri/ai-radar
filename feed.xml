@@ -2,7 +2,76 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Sat 19 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-19.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-19.html</guid><pubDate>Sat, 19 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Sun 20 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-20.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-20.html</guid><pubDate>Sun, 20 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/the-shop/mitnc" rel="noopener"&gt;MIT + NO CLAUDE License (MITNC-1.0)&lt;/a&gt;&lt;/strong&gt; — Hacker News · 1965 points · 457 comments · &lt;a href="https://news.ycombinator.com/item?id=50966598" rel="noopener"&gt;discussion&lt;/a&gt;
+  MIT + NO CLAUDE License (MITNC-1.0)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50968353" rel="noopener"&gt;Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code&lt;/a&gt;&lt;/strong&gt; — Hacker News · 1545 points · 476 comments
+  I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" rel="noopener"&gt;Don't pay Claude API rates&lt;/a&gt;&lt;/strong&gt; — Hacker News · 818 points · 384 comments · &lt;a href="https://news.ycombinator.com/item?id=50971112" rel="noopener"&gt;discussion&lt;/a&gt;
+  Don't pay Claude API rates&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/Bndrwe/bob" rel="noopener"&gt;Bndrwe/bob&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 1,974
+  3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies. · Python · topics: 3d, agents, ai-agents, cad, llm-tools, mcp&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner" rel="noopener"&gt;Google releases an open-source tool that reduces coding agent token usage&lt;/a&gt;&lt;/strong&gt; — Hacker News · 107 points · 31 comments · &lt;a href="https://news.ycombinator.com/item?id=50967147" rel="noopener"&gt;discussion&lt;/a&gt;
+  Google releases an open-source tool that reduces coding agent token usage&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/ZSeven-W/craft-flow" rel="noopener"&gt;ZSeven-W/craft-flow&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 424
+  AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://addyo.substack.com/p/testing-for-coding-agents" rel="noopener"&gt;Testing for coding agents&lt;/a&gt;&lt;/strong&gt; — Addy Osmani
+  The most effective thing you can do to improve agent performance is to give it a way to check its work.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/human-oversight-of-ai-research" rel="noopener"&gt;Staying in the loop: Measuring human oversight of agent-mediated AI research&lt;/a&gt;&lt;/strong&gt; — OpenAI news
+  OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/perplexity-engineering-coding-agent/" rel="noopener"&gt;Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  Perplexity is the latest company to throw its hat in the AI coding agent ring with Thursday’s launch of Perplexity The post Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/" rel="noopener"&gt;Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs&lt;/a&gt;&lt;/strong&gt; — Google Developers
+  This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/" rel="noopener"&gt;Beyond the chat window: Calling Gemini Enterprise agents with A2A&lt;/a&gt;&lt;/strong&gt; — Google Developers
+  Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/blog/qwen4-harness-adapters" rel="noopener"&gt;The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level&lt;/a&gt;&lt;/strong&gt; — Hugging Face Blog
+  The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories" rel="noopener"&gt;raven-1: a model for evaluating agent trajectories&lt;/a&gt;&lt;/strong&gt; — LangChain blog
+  raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/context-engineering-challenges-late-2026" rel="noopener"&gt;New context engineering challenges in late 2026&lt;/a&gt;&lt;/strong&gt; — LangChain blog
+  LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://martinfowler.com/articles/never-send-slides/owning-the-story.html" rel="noopener"&gt;Owning the story and outsourcing visuals to AI&lt;/a&gt;&lt;/strong&gt; — Martin Fowler
+  AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same…&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sat 19 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-19.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-19.html</guid><pubDate>Sat, 19 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/" rel="noopener"&gt;datasette-unsafe-root-for-all 0.1a0&lt;/a&gt;&lt;/strong&gt; — Simon Willison
   Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { "id" : "root" } I found myself wanting this for my…&lt;/li&gt;
@@ -1999,92 +2068,5 @@ list I keep for that.
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews" rel="noopener"&gt;Software factories and code reviews with Harjot Gill&lt;/a&gt;&lt;/strong&gt; — Pragmatic Engineer
   Pragmatic Engineer interview with CodeRabbit CEO Harjot Gill on shipping 5,000 PRs in a month, why human code review is obsolete, and spending $250,000 monthly on AI.
   &lt;em&gt;Why it matters:&lt;/em&gt; Hands-on account of extreme-scale AI-assisted code review workflow; concrete metrics on cost and velocity tradeoffs.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Wed 18 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-18.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-18.html</guid><pubDate>Wed, 18 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/" rel="noopener"&gt;MAI Code 2 and Code 2 Flash&lt;/a&gt;&lt;/strong&gt; — Hacker News · 377 points · 155 comments · &lt;a href="https://news.ycombinator.com/item?id=50535885" rel="noopener"&gt;discussion&lt;/a&gt;
-  Hacker News discussion title only; MAI Code 2 and Code 2 Flash released but content not provided.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Major AI coding model release; details unknown from text provided.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/" rel="noopener"&gt;GPT‑6.2 Astra and GPT‑6.2 Sol&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  OpenAI released GPT-6.2 Astra and GPT-6.2 Sol; Astra costs 80 percent of GPT-6 Astra and Sol is positioned for everyday work.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Major pricing shift affecting model selection economics for teams; Astra cache pricing dropped from $1M to $0.4M per million tokens.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/introducing-gpt-6-2-astra-sol" rel="noopener"&gt;Introducing GPT-6.2 Astra and Sol&lt;/a&gt;&lt;/strong&gt; — OpenAI news
-  OpenAI released GPT-6.2 Astra and Sol with improvements to coding, computer use, and cost efficiency across ChatGPT Work, Codex, and the API.
-  &lt;em&gt;Why it matters:&lt;/em&gt; New model release affects what coding tasks become practical and cost-effective for engineering teams to automate.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/coding-agent-harness-costs/" rel="noopener"&gt;Your AI coding agent could cost 5x more depending on the harness, benchmark finds&lt;/a&gt;&lt;/strong&gt; — The New Stack
-  A benchmark found that the same AI model can cost five times more to run depending on the coding agent harness used.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete finding on how harness choice affects agent cost; teams can measure and optimize harness selection before scaling coding agents.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.21845" rel="noopener"&gt;EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  EmbedGym lets coding agents develop and debug embedded firmware without physical hardware, providing simulation for GPIO, timing, and networking bugs.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Opens embedded systems development to agentic coding by breaking the feedback loop problem; teams can now have agents iterate on firmware tasks.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/erkamyaman/rust-anything" rel="noopener"&gt;erkamyaman/rust-anything&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 2,437
-  rust-anything lets you rewrite applications in Rust piece by piece, testing each component against recorded behavior from the original TypeScript, Python, C, Go, Ruby or Java version.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Practical tool for teams doing gradual migrations to Rust with safety guarantees; directly applicable to incremental rewrites.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/" rel="noopener"&gt;Agents are sessions, not requests: size GKE node pools for AI agent sessions&lt;/a&gt;&lt;/strong&gt; — Google Developers
-  Google shows how to run AI agent sessions on GKE by parking idle sessions in object storage, reducing node costs by up to 40% while maintaining state.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Practical pattern for running agent workloads in production Kubernetes; directly addresses cost and resource efficiency concerns for teams deploying agents at scale.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/" rel="noopener"&gt;How the Claude Code team thinks about verification&lt;/a&gt;&lt;/strong&gt; — Hacker News · 283 points · 227 comments · &lt;a href="https://news.ycombinator.com/item?id=50529612" rel="noopener"&gt;discussion&lt;/a&gt;
-  Hacker News discussion title only; no content to evaluate about Claude Code team's verification approach.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Title suggests insights on verification practices for coding agents; substance unknown from text provided.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.21623" rel="noopener"&gt;The Software Engineering Factory: Engineering Accountability and Control in the Age of Abundant Code&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  Paper argues the Software Engineering Factory model must move control into the process producing code, using deterministic protocol engines instead of relying on final code review as the primary control.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Fundamental shift for teams scaling agents: final review cannot scale; must enforce protocols and evidence requirements before code proceeds.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://sourcegraph.com/blog/big-code-report-2026" rel="noopener"&gt;AI writes the code. Engineers still have to understand it.&lt;/a&gt;&lt;/strong&gt; — Sourcegraph blog
-  Sourcegraph's 2026 Big Code report surveyed 1,028 people on how teams understand, review, and change large codebases when AI writes more code.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Direct empirical data on code review practices and comprehension challenges when AI generates code at scale—actionable for teams building review workflows.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/" rel="noopener"&gt;External sandboxes for coding agents&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Simon Willison describes the external sandbox pattern for safer coding agent execution, where the agent runs outside a dedicated sandbox containing the code it executes.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Practical safety pattern for local models and prompt-injection resilience; directly applicable pattern for agent deployments.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers" rel="noopener"&gt;Inference engineering for software engineers&lt;/a&gt;&lt;/strong&gt; — Pragmatic Engineer
-  Pragmatic Engineer article covers inference engineering decisions: when to drop frontier APIs, model and provider selection, caching strategies, and GPU allocation.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Practical guide for model and infra decisions; directly applicable to choosing between frontiers, local models, and caching.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Research&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/" rel="noopener"&gt;Harvard researchers find AI coding agents shifted the bottleneck to code review&lt;/a&gt;&lt;/strong&gt; — Hacker News · 207 points · 287 comments · &lt;a href="https://news.ycombinator.com/item?id=50538303" rel="noopener"&gt;discussion&lt;/a&gt;
-  Harvard researchers found that AI coding agents shifted the bottleneck from code writing to code review in development workflows.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Major finding: teams scaling agents must invest in code review capacity and tooling; directly changes how to allocate resources.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.21614" rel="noopener"&gt;Does Your Agent Need to Know Its Budget? A Placebo-Controlled Experiment on LLM Coding Agents&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  Placebo-controlled experiment showing token budget enforcement reduced task resolution by 20 percentage points but cut tokens-per-task by 12x, and that disclosing budgets to agents affected performance.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Empirical evidence on budget constraints for agents; teams can measure trade-offs between cost control and task success rates.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.21797" rel="noopener"&gt;Can Coding Agents Write and Transpile Unit Tests&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  Benchmark evaluating three popular coding agents on writing unit tests reliably and translating tests between languages, using frontier models and high reasoning effort.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Direct comparison of agent capabilities on test generation and transpilation—critical for teams relying on agents to write and migrate tests.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
