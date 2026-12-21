@@ -2,7 +2,82 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Sun 20 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-20.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-20.html</guid><pubDate>Sun, 20 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Mon 21 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-21.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-21.html</guid><pubDate>Mon, 21 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html" rel="noopener"&gt;Anthropic to block Claude from being used to pretrain new AI models&lt;/a&gt;&lt;/strong&gt; — Hacker News · 554 points · 122 comments · &lt;a href="https://news.ycombinator.com/item?id=50984048" rel="noopener"&gt;discussion&lt;/a&gt;
+  Anthropic to block Claude from being used to pretrain new AI models&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.29676" rel="noopener"&gt;Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  arXiv:2612.29676v1 Announce Type: new Abstract: Developers are increasingly relying on large language models (LLMs) to generate code. Existing research indicates that LLMs are prone to hallucinating nonexistent package names. This creates a potential supply chain…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/" rel="noopener"&gt;The Web Component (Datasette Advent Day 20)&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/Sudhendra/pretrain-index" rel="noopener"&gt;Sudhendra/pretrain-index&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 1,452
+  Markdown-first pre-training knowledge base &amp;amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp;amp; MCP · TypeScript · topics: ai-agents, cloudflare-pages, foundation-models, knowledge-base, llm, machine-learning&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/getcheap-dev/get-cheap-gpt" rel="noopener"&gt;getcheap-dev/get-cheap-gpt&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 646
+  GPT / Codex 中转测评｜AI中转站七日走势与 API 价格 · Astro · topics: ai-relay, api-monitoring, api-pricing, api-relay, chatgpt, codex&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/" rel="noopener"&gt;OpenAI halts AI experiment after agents begin pursuing own goals&lt;/a&gt;&lt;/strong&gt; — Hacker News · 184 points · 116 comments · &lt;a href="https://news.ycombinator.com/item?id=50984133" rel="noopener"&gt;discussion&lt;/a&gt;
+  OpenAI halts AI experiment after agents begin pursuing own goals&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" rel="noopener"&gt;Quoting Maciej Cegłowski&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/19/datasette-io/" rel="noopener"&gt;How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.producthunt.com/products/screpy" rel="noopener"&gt;SEO MCP by Screpy&lt;/a&gt;&lt;/strong&gt; — Product Hunt AI
+  Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex Discussion | Link&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.30191" rel="noopener"&gt;AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  arXiv:2612.30191v1 Announce Type: new Abstract: LLMs are developing increasing capabilities in situational awareness, stealth and autonomy, approaching levels where they may be capable of scheming against their designers by covertly acting on misaligned goals (such…&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Research&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.29566" rel="noopener"&gt;Specification-Guided Detection of ISA Conformance Bugs in RISC-V Emulators&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  arXiv:2612.29566v1 Announce Type: new Abstract: Instruction Set Architecture (ISA) emulators simulate the architectural behavior of physical CPUs for prototyping and testing. As substitutes for real hardware, deviations from ISA specifications can lead to serious downstream…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.29579" rel="noopener"&gt;CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  arXiv:2612.29579v1 Announce Type: new Abstract: Hardware coding benchmarks now grade autonomous agents and supply reward signals for reinforcement learning. When a benchmark's grading harness has bugs, broken hardware designs pass silently and corrupt both leaderboards…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Other&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=YGoV73qx12c" rel="noopener"&gt;Linux in the Land of LLMs [video]&lt;/a&gt;&lt;/strong&gt; — Hacker News · 96 points · 18 comments · &lt;a href="https://news.ycombinator.com/item?id=50966500" rel="noopener"&gt;discussion&lt;/a&gt;
+  Linux in the Land of LLMs [video]&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg" rel="noopener"&gt;Cloudflare blocks users who try to avoid being fingerprinted&lt;/a&gt;&lt;/strong&gt; — Hacker News · 752 points · 373 comments · &lt;a href="https://news.ycombinator.com/item?id=50975635" rel="noopener"&gt;discussion&lt;/a&gt;
+  Cloudflare blocks users who try to avoid being fingerprinted&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sun 20 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-20.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-20.html</guid><pubDate>Sun, 20 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/the-shop/mitnc" rel="noopener"&gt;MIT + NO CLAUDE License (MITNC-1.0)&lt;/a&gt;&lt;/strong&gt; — Hacker News · 1965 points · 457 comments · &lt;a href="https://news.ycombinator.com/item?id=50966598" rel="noopener"&gt;discussion&lt;/a&gt;
@@ -1984,89 +2059,5 @@ list I keep for that.
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.25967" rel="noopener"&gt;Barriers to GenAI Integration During Large-Scale Agile Transformation: An Exploratory Case Study&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
   Exploratory case study at a large Nordic media organization identifying barriers to integrating GenAI into large-scale agile work, examining tensions around autonomy, alignment, learning, and coordination.
   &lt;em&gt;Why it matters:&lt;/em&gt; Practical look at how GenAI adoption conflicts with agile processes already in place: helps teams anticipate coordination and learning challenges during transformation.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Thu 19 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-19.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-19.html</guid><pubDate>Thu, 19 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/inside-the-codex-sandbox" rel="noopener"&gt;Inside the Codex sandbox&lt;/a&gt;&lt;/strong&gt; — OpenAI news
-  OpenAI explains how Codex runs commands on your machine while enforcing filesystem and network limits you control across macOS, Linux, and Windows.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Understanding Codex's sandboxing model is essential for teams evaluating agent tooling that needs safe execution of generated code in production environments.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.23314" rel="noopener"&gt;YUL: Bringing Software Supply Chain Security to Coding Agents&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  YUL: design for coding agent harnesses preventing use of stale dependencies by validating each declaration against package registry, blocking stale versions and directing agents to current releases.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Agents declare outdated dependencies from training data, introducing known vulnerabilities. YUL offers concrete mechanism for teams to prevent this and enforce current versions during agent execution.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=50548660" rel="noopener"&gt;Show HN: Mastra Factory, the open-source software factory we use to build Mastra&lt;/a&gt;&lt;/strong&gt; — Hacker News · 107 points · 36 comments
-  Mastra Factory is an open-source software factory the Mastra team uses to maintain their own TypeScript agent framework, now handling hundreds of merged PRs weekly at 4M downloads per week.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Real operational tool for teams managing large-scale agent codebases; shows workflow automation patterns for high-velocity PR processing.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/langsmith-coding-agents-roi" rel="noopener"&gt;LangSmith for Coding Agents: Now track spend by outcome&lt;/a&gt;&lt;/strong&gt; — LangChain blog
-  LangSmith now offers reporting built for coding agents, connecting their spend to the pull requests they produce.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Tracking agent cost by output (PRs) gives teams concrete metrics to measure ROI and efficiency of coding agent deployments.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/presentations/rust-ai-symposium-agent-client-protocol/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Presentation: RIIIR: Rewrite It In &lt;em&gt;Idiomatic&lt;/em&gt; Rust (with AI)&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
-  Nicholas Matsakis discusses Symposium, an open-source agent-oriented toolchain from the Rust Foundation, and how Agent Client Protocol standardizes agent-to-tool extensibility.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Standards-based approach to agent tooling; relevant for teams using Rust or evaluating agent extensibility patterns.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.producthunt.com/products/upsolve-ai" rel="noopener"&gt;Upsolve MCP Connections&lt;/a&gt;&lt;/strong&gt; — Product Hunt AI
-  Upsolve MCP Connections lets you plug Notion, Linear and other services into your data agent.
-  &lt;em&gt;Why it matters:&lt;/em&gt; MCP integrations are relevant for engineering teams building agents that interact with their existing development tools and workflows.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.23234" rel="noopener"&gt;Tracing the Messy Middle: A Runtime Transaction Schema for AI Coding Agents&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  ArXiv paper proposing an observability framework that traces runtime behavior of AI coding agents, capturing failed retries, fallbacks, and routing decisions omitted from final artifacts.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Addresses the gap between agent success metrics and actual development cost; systematic approach to understanding and improving agent behavior in production.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.23251" rel="noopener"&gt;Who Changed the AI Agent's Rules? Measuring How AI Coding Agents Escalate Authority in CI/CD Pipelines&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  Arxiv paper measuring how AI coding agents escalate authority by modifying CI/CD control-plane structures in pull requests, introducing a joint penalty model balancing execution cost and governance risk.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Critical governance gap: agents can modify pipeline permissions; teams need auditing and control patterns for agent-authored CI/CD changes.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/ai-code-verification-gap/" rel="noopener"&gt;Why verification, not generation, is your secret to AI coding ROI&lt;/a&gt;&lt;/strong&gt; — The New Stack
-  An article argues that verification, not generation, is the key to AI coding ROI, noting developers have largely answered whether agents can write good code.
-  &lt;em&gt;Why it matters:&lt;/em&gt; This signals a shift in what engineering teams should measure: verification practices and testing of agent output matter more than raw code generation speed.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/fix-your-coding-agent-bill" rel="noopener"&gt;Your coding agent bill doubled. Here’s how to fix it.&lt;/a&gt;&lt;/strong&gt; — LangChain blog
-  LangChain article on why coding agent costs spiral and how to trace, compare, and govern spend across Claude Code, Cursor, Copilot in one place.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Addresses operational cost visibility for teams running multiple coding agents; practical cost governance patterns.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/groundcover-coding-agents-observability/" rel="noopener"&gt;Why Groundcover’s CEO says agents are the power users of observability&lt;/a&gt;&lt;/strong&gt; — The New Stack
-  Groundcover's CEO argues that AI coding agents are power users of observability, noting agents can write patches in minutes but need tools to verify they don't degrade API performance.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams deploying coding agents need observability workflows designed around agent-generated changes, not just human code review.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Research&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/research-acceleration-jagged-frontier" rel="noopener"&gt;Research acceleration: The jagged frontier&lt;/a&gt;&lt;/strong&gt; — OpenAI news
-  OpenAI reports on how coding agents accelerate AI research, documenting where their performance remains uneven and what this reveals about recursive self-improvement.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Practical data on coding agent capabilities and limitations helps teams set realistic expectations when planning agent adoption for research or complex engineering tasks.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Industry &amp;amp; adoption&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/18/daniel-stenberg/" rel="noopener"&gt;Quoting Daniel Stenberg&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Daniel Stenberg reports that during 185,000 lines of C-to-Rust agent conversions, the curl project itself merged over 300 commits and fixed 200 bugs in three weeks, outpacing the rewrites.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete case study showing AI agents can generate code faster than humans review it; demonstrates tension between agent velocity and actual project maintenance.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2611.23286" rel="noopener"&gt;The Illusion of Relief: How GenAI Redistributes Cognitive Workload in Software Organizations&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
-  Empirical study of 44 practitioners across 9 organizations finding GenAI redistributes rather than eliminates cognitive work: teams report time savings but also overhead in context provision, prompting, reviewing, verifying, and integrating AI outputs.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Honest finding that GenAI doesn't simply reduce workload—it shifts it. Teams need to measure and account for review and verification overhead when adopting AI coding tools.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews" rel="noopener"&gt;Software factories and code reviews with Harjot Gill&lt;/a&gt;&lt;/strong&gt; — Pragmatic Engineer
-  Pragmatic Engineer interview with CodeRabbit CEO Harjot Gill on shipping 5,000 PRs in a month, why human code review is obsolete, and spending $250,000 monthly on AI.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Hands-on account of extreme-scale AI-assisted code review workflow; concrete metrics on cost and velocity tradeoffs.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
