@@ -2,7 +2,78 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Tue 22 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-22.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-22.html</guid><pubDate>Tue, 22 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Wed 23 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-23.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-23.html</guid><pubDate>Wed, 23 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51010557" rel="noopener"&gt;Anthropic is speedrunning the "trust" problem&lt;/a&gt;&lt;/strong&gt; — Hacker News · 328 points · 173 comments
+  Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51016411" rel="noopener"&gt;Cloudflare's Responsible AI page stops saying they don't train LLMs on your data&lt;/a&gt;&lt;/strong&gt; — Hacker News · 604 points · 64 comments
+  On December 8, the page said: &amp;gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/" rel="noopener"&gt;llm-anthropic 0.32&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://claude.com/changelog/claude-opus-5-6-data-retention" rel="noopener"&gt;Claude Opus 5.6 requires data retention by default&lt;/a&gt;&lt;/strong&gt; — Hacker News · 652 points · 273 comments · &lt;a href="https://news.ycombinator.com/item?id=51009951" rel="noopener"&gt;discussion&lt;/a&gt;
+  Claude Opus 5.6 requires data retention by default&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/khang99kl/orca" rel="noopener"&gt;khang99kl/orca&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 512
+  orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view. · Python · topics: agent-ide, ai-agents, automation, bot-fleet, claude-code, codex&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/vunokfertoas/artex" rel="noopener"&gt;vunokfertoas/artex&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 512
+  artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy. · Python · topics: ai-pentest, artex, autonomous-agents, docker, golang, mcp&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/bharinosha/t3code" rel="noopener"&gt;bharinosha/t3code&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 460
+  t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds. · Python · topics: ai-agents, claude-code, codex, mobile, remote-control, t3code&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/thom-heinrich/piratecontextprotocol" rel="noopener"&gt;thom-heinrich/piratecontextprotocol&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 344
+  A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/23/boris-cherny/" rel="noopener"&gt;Quoting Boris Cherny&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.36899" rel="noopener"&gt;WorkX: A Privacy-first and Cost-efficient AI Assistant&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 88 upvotes
+  As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.35514" rel="noopener"&gt;Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 74 upvotes
+  We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/" rel="noopener"&gt;Fetching and streaming user-provided URLs with safehttpx&lt;/a&gt;&lt;/strong&gt; — Simon Willison
+  Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51017485" rel="noopener"&gt;Ask HN: AI Labs, are there adults in the room?&lt;/a&gt;&lt;/strong&gt; — Hacker News · 81 points · 106 comments
+  Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Research&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.35593" rel="noopener"&gt;MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 79 upvotes
+  Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are…&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2612.36998" rel="noopener"&gt;Looping Can Improve LLM Self-Assessment&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 33 upvotes
+  Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere…&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Tue 22 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-22.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-22.html</guid><pubDate>Tue, 22 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" rel="noopener"&gt;Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you&lt;/a&gt;&lt;/strong&gt; — Simon Willison · 537 points · 83 comments · also on Hacker News · &lt;a href="https://news.ycombinator.com/item?id=50999634" rel="noopener"&gt;discussion&lt;/a&gt;
@@ -1994,66 +2065,4 @@ list I keep for that.
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/nvidia-droid-harness-nemotron/" rel="noopener"&gt;Nvidia used 20,000 training examples to fix its AI’s mistakes. Its coding score jumped.&lt;/a&gt;&lt;/strong&gt; — The New Stack
   Nvidia generated 20,000 post-training examples using Factory's Droid coding-agent harness to improve Nemotron 3 Ultra's coding performance.
   &lt;em&gt;Why it matters:&lt;/em&gt; Teams can apply this post-training data generation approach with coding agents to improve their own models' performance on coding tasks.&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sat 21 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-21.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-21.html</guid><pubDate>Sat, 21 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/diggerhq/opencomputer" rel="noopener"&gt;Show HN: OpenComputer – an open source alternative to Devin&lt;/a&gt;&lt;/strong&gt; — Hacker News · 107 points · 32 comments · &lt;a href="https://news.ycombinator.com/item?id=50581403" rel="noopener"&gt;discussion&lt;/a&gt;
-  OpenComputer is an open source cloud coding agent that runs in AWS, GCP, or Azure with a reported first commit time of 24 seconds versus 53-72 seconds for competitors.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams evaluating self-hosted coding agents can test this architecture and benchmark its cold-start performance against existing solutions in their own cloud accounts.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.producthunt.com/products/stitch-loop" rel="noopener"&gt;Stitch Loop&lt;/a&gt;&lt;/strong&gt; — Product Hunt AI
-  Stitch Loop is Google's AI agent that ships code fixes and monitors metrics.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Automated code-to-production workflow worth evaluating. Check whether team can safely integrate metric monitoring into agent decision-making.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/" rel="noopener"&gt;Check what your AI agents do before they do it, with Semantic governance policies&lt;/a&gt;&lt;/strong&gt; — Google Developers
-  Google's Semantic Governance Policies enable developers to evaluate every proposed agent tool call against natural-language rules before execution via Agent Gateway.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams running agentic systems can use this pattern to prevent unauthorized data sharing and prompt injection by enforcing guardrails inline before actions execute.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://martinfowler.com/fragments/2026-11-20.html" rel="noopener"&gt;Fragments: November 20&lt;/a&gt;&lt;/strong&gt; — Martin Fowler
-  Marcus Borg's experiment found agents spent 22-35% more time and tokens reviewing unhealthy code than healthy code across five agents and 465 pull requests on 246 repositories.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams can prioritize code health investments knowing healthier code reduces agent review costs; the study identifies Complex Method and Complex Conditional as highest-impact smells to refactor.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://eugeneyan.com/writing/public-evals" rel="noopener"&gt;How Public Evals Work and Fail, and What Should Change&lt;/a&gt;&lt;/strong&gt; — Eugene Yan
-  Eugene Yan provides a teardown of 12 benchmarks, explaining how to read eval scores and what questions to ask about their reliability.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams comparing model performance on coding tasks should read this before trusting benchmark claims; understand common failure modes in public evals.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/anthropic-claude-code-verification/" rel="noopener"&gt;Anthropic says Claude writes and reviews 90% of its team’s code. The catch is how it checks the work.&lt;/a&gt;&lt;/strong&gt; — The New Stack
-  Anthropic reports that Claude writes and reviews roughly 90% of code produced by the Claude Code team, with details on how they verify the work.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Real-world case study of a shipping team using AI for end-to-end code writing and review. Understand their quality gates and verification process to inform your team's adoption strategy.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://seangoedecke.com/why-output-caching-doesnt-work/" rel="noopener"&gt;Why output caching doesn't work&lt;/a&gt;&lt;/strong&gt; — Sean Goedecke
-  Sean Goedecke explains why caching LLM outputs is ineffective despite caching inputs being essential, with examples from agent-driven PR writing.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Understanding when caching helps versus hurts helps teams optimize prompt engineering and agent workflows to reduce unnecessary token spending on redundant reasoning.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/opensearch-ai-agent-observability/" rel="noopener"&gt;“We are not querying like humans anymore”: OpenSearch’s Bianca Lewis on why AI agent mistakes look like successes&lt;/a&gt;&lt;/strong&gt; — The New Stack
-  Bianca Lewis from OpenSearch discusses how AI agents can call the wrong API and produce results that superficially appear correct, masking underlying mistakes.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams using AI agents for infrastructure or search need to understand that agents can make plausible but incorrect decisions. Test agent outputs against expected behavior, not just result formatting.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://latent.space/p/formal-verification/" rel="noopener"&gt;The War Against Slop and an Emerging Weapon to Fight it: Formal Verification&lt;/a&gt;&lt;/strong&gt; — Latent Space
-  Latent Space describes using formal verification and Lean to automatically prove software correct, positioning it as a tool against unreliable AI-generated code.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams dealing with AI-generated code can explore formal verification as a way to catch bugs that tests miss, though specialist effort may still be needed.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/" rel="noopener"&gt;Agent Anomaly Detection: Safeguarding agents across other clouds&lt;/a&gt;&lt;/strong&gt; — Google Developers
-  Google's Agent Anomaly Detection monitors ADK agents across AWS, Azure, and on-premises by analyzing OpenTelemetry traces and logs for behavioral drift and tool misuse.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams operating agents in multi-cloud environments can use this monitoring to detect rogue behaviors and resource exhaustion without accessing the agent runtime.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Research&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://huggingface.co/papers/2611.26073" rel="noopener"&gt;AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators&lt;/a&gt;&lt;/strong&gt; — HF Daily Papers · 22 upvotes
-  AltRA-Test proposes a statistical method to validate using LLMs as judges when different annotators evaluate different items, without requiring uniform annotation coverage.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams running evals with LLM judges on large-scale annotation tasks can use this method to verify their judge's reliability without full re-annotation.&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
