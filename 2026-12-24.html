@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Radar · Thu 24 Dec 2026</title><link rel="alternate" type="application/rss+xml" title="AI Engineering Radar" href="feed.xml"><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b70;--link:#1f5fbf;--rule:#e4e2dc}
+@media (prefers-color-scheme: dark){:root{--bg:#141416;--fg:#ececef;--muted:#a1a1a8;--link:#8ab4ff;--rule:#2c2c31}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 16px 4rem}
+a{color:var(--link)}h1{font-size:1.6rem;line-height:1.25;margin:.2rem 0 1rem}
+h2,h3{font-size:1.15rem;margin:2rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--rule)}
+li{margin:0 0 1rem}ul{padding-left:1.2rem}nav,footer,.muted{color:var(--muted);font-size:.9rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem}
+code{font-size:.85em;word-break:break-word}
+</style></head><body><main>
+<nav><a href="index.html">All days</a> <a href="2026-12-23.html">← 2026-12-23</a></nav>
+<h1>AI Engineering Radar · Thu 24 Dec 2026</h1>
+<p class="muted">15 links worth a look</p>
+<h2>Tools &amp; repos</h2>
+<ul>
+<li><strong><a href="https://thenewstack.io/claude-code-antigravity-codex-open-source/" rel="noopener">Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027</a></strong> — The New Stack
+  The New Stack reviews seven coding agents to try in 2027, naming Claude Code, Codex, and Grok Build as major players, plus four open source alternatives. Notes cost differences between implementations.
+  <em>Why it matters:</em> Direct comparison of available coding agents your team could evaluate this week, with pricing signals for budget planning.</li>
+</ul>
+<h2>Agentic coding &amp; workflows</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener">QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org</a></strong> — InfoQ AI
+  Databricks engineers presented a software factory with coordinated role-based coding agents routing through a shared ticket board, achieving 30% cost savings and identifying codebase readiness as the main scaling bottleneck.
+  <em>Why it matters:</em> Working implementation of multi-agent coding at scale; demonstrates both the efficiency gains and the prerequisite work needed on codebase structure.</p>
+</li>
+<li>
+<p><strong><a href="https://www.langchain.com/blog/how-to-build-a-company-coding-agent" rel="noopener">How to Build a Company Coding Agent with LangSmith</a></strong> — LangChain blog
+  LangChain published a step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human review.
+  <em>Why it matters:</em> Concrete tutorial on implementing an agentic coding workflow with safety guardrails. Teams can test this pattern immediately with LangSmith infrastructure.</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/deepmind-security-oversight-agent/" rel="noopener">Google monitored 30 million AI coding agent actions — here’s what it caught</a></strong> — The New Stack
+  Google's security oversight agent reduced successful attacks by 75% compared with AI-only monitoring in adversarial testing.
+  <em>Why it matters:</em> Demonstrates a concrete reliability improvement for coding agents in production. Teams can study how to layer security monitoring into agentic workflows.</p>
+</li>
+<li>
+<p><strong><a href="https://sourcegraph.com/blog/14-cves-an-hour" rel="noopener">14 CVEs an hour, every hour, all year!</a></strong> — Sourcegraph blog
+  Sourcegraph shows how Deep Search and Agentic Batch Changes automate patching 118,000 CVEs across repositories at scale.
+  <em>Why it matters:</em> Concrete case of agents moving teams from alert to deployed patches across a codebase. Demonstrates practical value of batch agentic workflows.</p>
+</li>
+</ul>
+<h2>Practices &amp; patterns</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/inferred-behavior-ai-authored-code/" rel="noopener">Hyrum’s law: When AI coding choices become dependencies</a></strong> — The New Stack
+  The New Stack explains how AI coding agents infer behavior to fill gaps in specifications, and how to identify, ratify, or override implicit dependencies before users rely on them.
+  <em>Why it matters:</em> Critical pattern for teams scaling agents: agents embed undocumented assumptions in code that become production dependencies; concrete guidance on managing this risk.</p>
+</li>
+<li>
+<p><strong><a href="https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production" rel="noopener">Everything You Need to Take an Agent to Production</a></strong> — LangChain blog
+  LangChain publishes a production checklist for deploying agents, listing seven design questions and their corresponding infrastructure requirements.
+  <em>Why it matters:</em> Practical reference guide for hardening agents before production; concrete infrastructure decisions your team can work through systematically.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37838" rel="noopener">Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</a></strong> — arXiv cs.SE
+  Production Engineering Benchmark (PEB) grades AI agents on live production systems with real release processes and ongoing production monitoring, filling gaps in frozen-environment testing.
+  <em>Why it matters:</em> Teams evaluating agents for production must test them on live systems with actual release gates and rollback scenarios. This benchmark makes that tractable and comparable.</p>
+</li>
+<li>
+<p><strong><a href="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/" rel="noopener">These are the Copilot skills GitHub employees use every day</a></strong> — GitHub Blog
+  GitHub employees share how they use Copilot daily, what they automate, and instructions for building custom skills.
+  <em>Why it matters:</em> Real-world workflows from engineers using coding agents daily; practical examples of automation and skill-building your team could adopt.</p>
+</li>
+<li>
+<p><strong><a href="https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/" rel="noopener">Coding agents are giving everyone decision fatigue</a></strong> — Stack Overflow blog
+  Stack Overflow reports that coding agents shift engineering workload from writing code to structuring prompts and reviewing code, increasing cognitive density and fatigue.
+  <em>Why it matters:</em> Identifies workflow burnout caused by AI tooling; relevant for designing sustainable practices and workload management in your team.</p>
+</li>
+<li>
+<p><strong><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" rel="noopener">Bringing real-time security oversight to AI agents</a></strong> — Google DeepMind
+  Google DeepMind describes an early-stage security oversight agent that provides real-time monitoring for AI agents.
+  <em>Why it matters:</em> Runtime safety mechanism for agents; directly applicable if your team is deploying agents with autonomous actions in production.</p>
+</li>
+<li>
+<p><strong><a href="https://newsletter.getdx.com/p/where-to-draw-meaningful-boundaries" rel="noopener">Where to draw meaningful boundaries for AI</a></strong> — DX newsletter
+  DX newsletter shares lessons from 1,100 developers on turning AI strategy into daily engineering practice.
+  <em>Why it matters:</em> Data-driven perspective on how developers actually integrate AI into workflows. Practical for teams designing adoption strategies beyond pilots.</p>
+</li>
+<li>
+<p><strong><a href="https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/" rel="noopener">Mind the gap: Closing the AI trust gap for developers</a></strong> — Stack Overflow blog
+  Stack Overflow blog addresses developer trust in AI-generated code, defining it as willingness to deploy with minimal review and confidence in risk management.
+  <em>Why it matters:</em> Frames trust as measurable behavior: deployment confidence and technical debt risk. Teams can benchmark their own trust metrics for AI-assisted code.</p>
+</li>
+</ul>
+<h2>Research</h2>
+<ul>
+<li>
+<p><strong><a href="https://eugeneyan.com/speaking/neurips-2026" rel="noopener">NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore</a></strong> — Eugene Yan
+  Eugene Yan's NeurIPS 2026 keynote on evaluations explores nuances hidden in aggregated eval scores and future directions for eval methodology.
+  <em>Why it matters:</em> Essential for teams building evals for agents; addresses how single metrics can mask failure modes and what to measure going forward.</p>
+</li>
+<li>
+<p><strong><a href="https://www.langchain.com/blog/how-current-models-misbehave" rel="noopener">How current models misbehave</a></strong> — LangChain blog
+  LangChain reports results from testing thirteen models across four realistic agent scenarios, documenting misbehaviors including unauthorized credential and fund access.
+  <em>Why it matters:</em> Real security audit results showing which models fail in production-like conditions; use findings to benchmark and select safe models for your agents.</p>
+</li>
+</ul>
+<footer>Summaries are AI-assisted; every link goes to the original. <a href="feed.xml">RSS feed</a></footer>
+</main></body></html>

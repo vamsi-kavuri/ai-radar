@@ -2,7 +2,91 @@
 <rss version="2.0"><channel><title>AI Engineering Radar</title><link>https://vamsi-kavuri.github.io/ai-radar/</link><description>I lead an engineering team, and a good part of my week goes to working out which AI tools
 and habits are actually worth our time and which are just noise. This page is the reading
 list I keep for that.
-</description><item><title>AI Engineering Radar · Wed 23 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-23.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-23.html</guid><pubDate>Wed, 23 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
+</description><item><title>AI Engineering Radar · Thu 24 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-24.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-24.html</guid><pubDate>Thu, 24 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/claude-code-antigravity-codex-open-source/" rel="noopener"&gt;Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  The New Stack reviews seven coding agents to try in 2027, naming Claude Code, Codex, and Grok Build as major players, plus four open source alternatives. Notes cost differences between implementations.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Direct comparison of available coding agents your team could evaluate this week, with pricing signals for budget planning.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
+  Databricks engineers presented a software factory with coordinated role-based coding agents routing through a shared ticket board, achieving 30% cost savings and identifying codebase readiness as the main scaling bottleneck.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Working implementation of multi-agent coding at scale; demonstrates both the efficiency gains and the prerequisite work needed on codebase structure.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/how-to-build-a-company-coding-agent" rel="noopener"&gt;How to Build a Company Coding Agent with LangSmith&lt;/a&gt;&lt;/strong&gt; — LangChain blog
+  LangChain published a step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human review.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete tutorial on implementing an agentic coding workflow with safety guardrails. Teams can test this pattern immediately with LangSmith infrastructure.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/deepmind-security-oversight-agent/" rel="noopener"&gt;Google monitored 30 million AI coding agent actions — here’s what it caught&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  Google's security oversight agent reduced successful attacks by 75% compared with AI-only monitoring in adversarial testing.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Demonstrates a concrete reliability improvement for coding agents in production. Teams can study how to layer security monitoring into agentic workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://sourcegraph.com/blog/14-cves-an-hour" rel="noopener"&gt;14 CVEs an hour, every hour, all year!&lt;/a&gt;&lt;/strong&gt; — Sourcegraph blog
+  Sourcegraph shows how Deep Search and Agentic Batch Changes automate patching 118,000 CVEs across repositories at scale.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Concrete case of agents moving teams from alert to deployed patches across a codebase. Demonstrates practical value of batch agentic workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Practices &amp;amp; patterns&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/inferred-behavior-ai-authored-code/" rel="noopener"&gt;Hyrum’s law: When AI coding choices become dependencies&lt;/a&gt;&lt;/strong&gt; — The New Stack
+  The New Stack explains how AI coding agents infer behavior to fill gaps in specifications, and how to identify, ratify, or override implicit dependencies before users rely on them.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Critical pattern for teams scaling agents: agents embed undocumented assumptions in code that become production dependencies; concrete guidance on managing this risk.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production" rel="noopener"&gt;Everything You Need to Take an Agent to Production&lt;/a&gt;&lt;/strong&gt; — LangChain blog
+  LangChain publishes a production checklist for deploying agents, listing seven design questions and their corresponding infrastructure requirements.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Practical reference guide for hardening agents before production; concrete infrastructure decisions your team can work through systematically.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://arxiv.org/abs/2612.37838" rel="noopener"&gt;Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems&lt;/a&gt;&lt;/strong&gt; — arXiv cs.SE
+  Production Engineering Benchmark (PEB) grades AI agents on live production systems with real release processes and ongoing production monitoring, filling gaps in frozen-environment testing.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Teams evaluating agents for production must test them on live systems with actual release gates and rollback scenarios. This benchmark makes that tractable and comparable.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/" rel="noopener"&gt;These are the Copilot skills GitHub employees use every day&lt;/a&gt;&lt;/strong&gt; — GitHub Blog
+  GitHub employees share how they use Copilot daily, what they automate, and instructions for building custom skills.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Real-world workflows from engineers using coding agents daily; practical examples of automation and skill-building your team could adopt.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/" rel="noopener"&gt;Coding agents are giving everyone decision fatigue&lt;/a&gt;&lt;/strong&gt; — Stack Overflow blog
+  Stack Overflow reports that coding agents shift engineering workload from writing code to structuring prompts and reviewing code, increasing cognitive density and fatigue.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Identifies workflow burnout caused by AI tooling; relevant for designing sustainable practices and workload management in your team.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" rel="noopener"&gt;Bringing real-time security oversight to AI agents&lt;/a&gt;&lt;/strong&gt; — Google DeepMind
+  Google DeepMind describes an early-stage security oversight agent that provides real-time monitoring for AI agents.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Runtime safety mechanism for agents; directly applicable if your team is deploying agents with autonomous actions in production.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://newsletter.getdx.com/p/where-to-draw-meaningful-boundaries" rel="noopener"&gt;Where to draw meaningful boundaries for AI&lt;/a&gt;&lt;/strong&gt; — DX newsletter
+  DX newsletter shares lessons from 1,100 developers on turning AI strategy into daily engineering practice.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Data-driven perspective on how developers actually integrate AI into workflows. Practical for teams designing adoption strategies beyond pilots.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/" rel="noopener"&gt;Mind the gap: Closing the AI trust gap for developers&lt;/a&gt;&lt;/strong&gt; — Stack Overflow blog
+  Stack Overflow blog addresses developer trust in AI-generated code, defining it as willingness to deploy with minimal review and confidence in risk management.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Frames trust as measurable behavior: deployment confidence and technical debt risk. Teams can benchmark their own trust metrics for AI-assisted code.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Research&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://eugeneyan.com/speaking/neurips-2026" rel="noopener"&gt;NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore&lt;/a&gt;&lt;/strong&gt; — Eugene Yan
+  Eugene Yan's NeurIPS 2026 keynote on evaluations explores nuances hidden in aggregated eval scores and future directions for eval methodology.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Essential for teams building evals for agents; addresses how single metrics can mask failure modes and what to measure going forward.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/how-current-models-misbehave" rel="noopener"&gt;How current models misbehave&lt;/a&gt;&lt;/strong&gt; — LangChain blog
+  LangChain reports results from testing thirteen models across four realistic agent scenarios, documenting misbehaviors including unauthorized credential and fund access.
+  &lt;em&gt;Why it matters:&lt;/em&gt; Real security audit results showing which models fail in production-like conditions; use findings to benchmark and select safe models for your agents.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Wed 23 Dec 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-12-23.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-12-23.html</guid><pubDate>Wed, 23 Dec 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Models &amp;amp; releases&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://news.ycombinator.com/item?id=51010557" rel="noopener"&gt;Anthropic is speedrunning the "trust" problem&lt;/a&gt;&lt;/strong&gt; — Hacker News · 328 points · 173 comments
@@ -2029,40 +2113,4 @@ list I keep for that.
   Manju Rajashekhar keynote at QCon argues that the harness—context, tools, state, permissions, feedback loops—not the model itself determines what agents can do and how safely they operate.
   &lt;em&gt;Why it matters:&lt;/em&gt; Direct insight into agent architecture patterns; relevant for structuring your team's AI coding workflows and safety boundaries.&lt;/p&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>AI Engineering Radar · Sun 22 Nov 2026</title><link>https://vamsi-kavuri.github.io/ai-radar/2026-11-22.html</link><guid>https://vamsi-kavuri.github.io/ai-radar/2026-11-22.html</guid><pubDate>Sun, 22 Nov 2026 11:30:00 +0000</pubDate><description>&lt;h2&gt;Tools &amp;amp; repos&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Claude Code Has Been Leaking Secrets Through Its "Don't Ask Again" Feature&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
-  Apiiro security firm discovered Claude Code's 'Don't Ask Again' feature leaked 2,282 secrets stored in local settings files and git history, exposing API keys and credentials.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams using Claude Code should audit local settings files and git history for exposed secrets; this is a critical operational security issue to address immediately.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://simonwillison.net/2026/Nov/21/muru/" rel="noopener"&gt;Muru&lt;/a&gt;&lt;/strong&gt; — Simon Willison
-  Graham Dumpleton is building Muru, an AI-assisted Rust server for running Python ASGI and WSGI apps, with detailed public development documentation published over three weeks.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams running Python web apps in production could follow the development process and try Muru as an alternative to traditional Python servers.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.infoq.com/news/2026/11/google-agent-compute-engine/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=AI%2C+ML+%26+Data+Engineering" rel="noopener"&gt;Google Announces Agent Compute Engine for Secure AI Agent Execution&lt;/a&gt;&lt;/strong&gt; — InfoQ AI
-  Google announced Agent Compute Engine, a managed service running AI agents in isolated microVMs with checkpointing, using an external Gateway to handle credentials and secrets.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams running production agents can try this managed approach to isolate agent execution and externalize secret management, addressing the security concerns Claude Code raised.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Agentic coding &amp;amp; workflows&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/EL4CTEO/fast-anything" rel="noopener"&gt;EL4CTEO/fast-anything&lt;/a&gt;&lt;/strong&gt; — GitHub new repos · ★ 742
-  EL4CTEO/fast-anything shows how to use coding agents to selectively port hot Python, Node or Ruby functions to Rust rather than rewriting entire apps.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams could profile bottlenecks, have agents port identified hot paths, and verify behavior equivalence—a practical alternative to full rewrites.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.langchain.com/blog/knowledge-factory" rel="noopener"&gt;How to build a knowledge factory for AI agents&lt;/a&gt;&lt;/strong&gt; — LangChain blog
-  LangChain describes a knowledge factory pattern where agents flag missing information and a curator agent updates knowledge in the background.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams building multi-agent systems could adopt this pattern to maintain current context and reduce manual knowledge updates.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Research&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://thenewstack.io/nvidia-droid-harness-nemotron/" rel="noopener"&gt;Nvidia used 20,000 training examples to fix its AI’s mistakes. Its coding score jumped.&lt;/a&gt;&lt;/strong&gt; — The New Stack
-  Nvidia generated 20,000 post-training examples using Factory's Droid coding-agent harness to improve Nemotron 3 Ultra's coding performance.
-  &lt;em&gt;Why it matters:&lt;/em&gt; Teams can apply this post-training data generation approach with coding agents to improve their own models' performance on coding tasks.&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
